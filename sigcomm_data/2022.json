@@ -1,0 +1,1910 @@
+[
+  {
+    "title": "Predictable vFabric on informative data plane.",
+    "authors": [
+      {
+        "@pid": "42/1503-28",
+        "text": "Shuai Wang 0028"
+      },
+      {
+        "@pid": "249/7745",
+        "text": "Kaihui Gao"
+      },
+      {
+        "@pid": "77/2062-21",
+        "text": "Kun Qian 0021"
+      },
+      {
+        "@pid": "48/4185-1",
+        "text": "Dan Li 0001"
+      },
+      {
+        "@pid": "62/675-1",
+        "text": "Rui Miao 0001"
+      },
+      {
+        "@pid": "50/3402-61",
+        "text": "Bo Li 0061"
+      },
+      {
+        "@pid": "36/2728-8",
+        "text": "Yu Zhou 0008"
+      },
+      {
+        "@pid": "23/7560",
+        "text": "Ennan Zhai"
+      },
+      {
+        "@pid": "01/6072-5",
+        "text": "Chen Sun 0005"
+      },
+      {
+        "@pid": "125/2840",
+        "text": "Jiaqi Gao"
+      },
+      {
+        "@pid": "03/10352",
+        "text": "Dai Zhang"
+      },
+      {
+        "@pid": "60/7673",
+        "text": "Binzhang Fu"
+      },
+      {
+        "@pid": "32/3722",
+        "text": "Frank Kelly"
+      },
+      {
+        "@pid": "130/8438",
+        "text": "Dennis Cai"
+      },
+      {
+        "@pid": "117/4311",
+        "text": "Hongqiang Harry Liu"
+      },
+      {
+        "@pid": "73/1844-5",
+        "text": "Ming Zhang 0005"
+      }
+    ],
+    "year": "2022",
+    "doi": "10.1145/3544216.3544241"
+  },
+  {
+    "title": "ABM: active buffer management in datacenters.",
+    "authors": [
+      {
+        "@pid": "224/2167",
+        "text": "Vamsi Addanki"
+      },
+      {
+        "@pid": "180/5502",
+        "text": "Maria Apostolaki"
+      },
+      {
+        "@pid": "37/1704",
+        "text": "Manya Ghobadi"
+      },
+      {
+        "@pid": "58/3289-1",
+        "text": "Stefan Schmid 0001"
+      },
+      {
+        "@pid": "51/7546",
+        "text": "Laurent Vanbever"
+      }
+    ],
+    "year": "2022",
+    "doi": "10.1145/3544216.3544252"
+  },
+  {
+    "title": "Network entitlement: contract-based network sharing with agility and SLO guarantees.",
+    "authors": [
+      {
+        "@pid": "17/1069",
+        "text": "Satyajeet Singh Ahuja"
+      },
+      {
+        "@pid": "95/11344",
+        "text": "Vinayak Dangui"
+      },
+      {
+        "@pid": "141/1141",
+        "text": "Kirtesh Patil"
+      },
+      {
+        "@pid": "28/8397",
+        "text": "Manikandan Somasundaram"
+      },
+      {
+        "@pid": "19/4180",
+        "text": "Varun Gupta"
+      },
+      {
+        "@pid": "49/9975",
+        "text": "Mario A. S\u00e1nchez"
+      },
+      {
+        "@pid": "291/3833",
+        "text": "Guanqing Yan"
+      },
+      {
+        "@pid": "133/8418",
+        "text": "Max Noormohammadpour"
+      },
+      {
+        "@pid": "201/9073",
+        "text": "Alaleh Razmjoo"
+      },
+      {
+        "@pid": "91/7533",
+        "text": "Grace Smith"
+      },
+      {
+        "@pid": "06/5514",
+        "text": "Hao Zhong"
+      },
+      {
+        "@pid": "326/3847",
+        "text": "Abhinav Triguna"
+      },
+      {
+        "@pid": "47/5394",
+        "text": "Soshant Bali"
+      },
+      {
+        "@pid": "326/3770",
+        "text": "Yuxiang Xiang"
+      },
+      {
+        "@pid": "86/2531",
+        "text": "Yilun Chen"
+      },
+      {
+        "@pid": "326/3649",
+        "text": "Prabhakaran Ganesan"
+      },
+      {
+        "@pid": "326/4377",
+        "text": "Mikel Jimenez Fernandez"
+      },
+      {
+        "@pid": "197/7152",
+        "text": "Petr Lapukhov"
+      },
+      {
+        "@pid": "151/5134",
+        "text": "Guyue Liu"
+      },
+      {
+        "@pid": "13/6769-22",
+        "text": "Ying Zhang 0022"
+      }
+    ],
+    "year": "2022",
+    "doi": "10.1145/3544216.3544245"
+  },
+  {
+    "title": "SwitchV: automated SDN switch validation with P4 models.",
+    "authors": [
+      {
+        "@pid": "207/2188",
+        "text": "Kinan Dak Albab"
+      },
+      {
+        "@pid": "127/3104",
+        "text": "Jonathan DiLorenzo"
+      },
+      {
+        "@pid": "124/8937",
+        "text": "Stefan Heule"
+      },
+      {
+        "@pid": "195/6135",
+        "text": "Ali Kheradmand"
+      },
+      {
+        "@pid": "164/5888",
+        "text": "Steffen Smolka"
+      },
+      {
+        "@pid": "132/8683",
+        "text": "Konstantin Weitz"
+      },
+      {
+        "@pid": "326/3756",
+        "text": "Muhammad Timarzi"
+      },
+      {
+        "@pid": "125/2840",
+        "text": "Jiaqi Gao"
+      },
+      {
+        "@pid": "89/6345",
+        "text": "Minlan Yu"
+      }
+    ],
+    "year": "2022",
+    "doi": "10.1145/3544216.3544220"
+  },
+  {
+    "title": "Aggregate-based congestion control for pulse-wave DDoS defense.",
+    "authors": [
+      {
+        "@pid": "263/3687",
+        "text": "Albert Gran Alcoz"
+      },
+      {
+        "@pid": "117/8959",
+        "text": "Martin Strohmeier"
+      },
+      {
+        "@pid": "75/5939",
+        "text": "Vincent Lenders"
+      },
+      {
+        "@pid": "51/7546",
+        "text": "Laurent Vanbever"
+      }
+    ],
+    "year": "2022",
+    "doi": "10.1145/3544216.3544263"
+  },
+  {
+    "title": "Starvation in end-to-end congestion control.",
+    "authors": [
+      {
+        "@pid": "204/3448",
+        "text": "Venkat Arun"
+      },
+      {
+        "@pid": "37/8397",
+        "text": "Mohammad Alizadeh"
+      },
+      {
+        "@pid": "b/HariBalakrishnan",
+        "text": "Hari Balakrishnan"
+      }
+    ],
+    "year": "2022",
+    "doi": "10.1145/3544216.3544223"
+  },
+  {
+    "title": "SurgeProtector: mitigating temporal algorithmic complexity attacks using adversarial scheduling.",
+    "authors": [
+      {
+        "@pid": "271/9553",
+        "text": "Nirav Atre"
+      },
+      {
+        "@pid": "222/2437",
+        "text": "Hugo Sadok"
+      },
+      {
+        "@pid": "326/4421",
+        "text": "Erica Chiang"
+      },
+      {
+        "@pid": "88/2200",
+        "text": "Weina Wang 0001"
+      },
+      {
+        "@pid": "37/8465",
+        "text": "Justine Sherry"
+      }
+    ],
+    "year": "2022",
+    "doi": "10.1145/3544216.3544250"
+  },
+  {
+    "title": "dcPIM: near-optimal proactive datacenter transport.",
+    "authors": [
+      {
+        "@pid": "217/1009",
+        "text": "Qizhe Cai"
+      },
+      {
+        "@pid": "173/5006",
+        "text": "Mina Tahmasbi Arashloo"
+      },
+      {
+        "@pid": "41/5447-1",
+        "text": "Rachit Agarwal 0001"
+      }
+    ],
+    "year": "2022",
+    "doi": "10.1145/3544216.3544235"
+  },
+  {
+    "title": "Towards \u03bcs tail latency and terabit ethernet: disaggregating the host network stack.",
+    "authors": [
+      {
+        "@pid": "217/1009",
+        "text": "Qizhe Cai"
+      },
+      {
+        "@pid": "237/0851",
+        "text": "Midhul Vuppalapati"
+      },
+      {
+        "@pid": "58/3121",
+        "text": "Jaehyun Hwang"
+      },
+      {
+        "@pid": "k/ChristoforosEKozyrakis",
+        "text": "Christos Kozyrakis"
+      },
+      {
+        "@pid": "41/5447-1",
+        "text": "Rachit Agarwal 0001"
+      }
+    ],
+    "year": "2022",
+    "doi": "10.1145/3544216.3544230"
+  },
+  {
+    "title": "Underwater messaging using mobile devices.",
+    "authors": [
+      {
+        "@pid": "273/7711",
+        "text": "Tuochao Chen"
+      },
+      {
+        "@pid": "161/8406",
+        "text": "Justin Chan"
+      },
+      {
+        "@pid": "63/3113",
+        "text": "Shyamnath Gollakota"
+      }
+    ],
+    "year": "2022",
+    "doi": "10.1145/3544216.3544258"
+  },
+  {
+    "title": "Software-defined network assimilation: bridging the last mile towards centralized network configuration management with NAssim.",
+    "authors": [
+      {
+        "@pid": "202/8474",
+        "text": "Huangxun Chen"
+      },
+      {
+        "@pid": "204/0178",
+        "text": "Yukai Miao"
+      },
+      {
+        "@pid": "c/LiChen8",
+        "text": "Li Chen 0008"
+      },
+      {
+        "@pid": "00/11044-1",
+        "text": "Haifeng Sun 0001"
+      },
+      {
+        "@pid": "01/5265-1",
+        "text": "Hong Xu 0001"
+      },
+      {
+        "@pid": "59/8294-1",
+        "text": "Libin Liu 0001"
+      },
+      {
+        "@pid": "77/6324-1",
+        "text": "Gong Zhang 0001"
+      },
+      {
+        "@pid": "w/WeiWang11",
+        "text": "Wei Wang 0011"
+      }
+    ],
+    "year": "2022",
+    "doi": "10.1145/3544216.3544244"
+  },
+  {
+    "title": "Time-division TCP for reconfigurable data center networks.",
+    "authors": [
+      {
+        "@pid": "291/4612",
+        "text": "Shawn Shuoshuo Chen"
+      },
+      {
+        "@pid": "145/9134",
+        "text": "Weiyang Wang"
+      },
+      {
+        "@pid": "204/3768",
+        "text": "Christopher Canel"
+      },
+      {
+        "@pid": "s/SrinivasanSeshan",
+        "text": "Srinivasan Seshan"
+      },
+      {
+        "@pid": "s/AlexCSnoeren",
+        "text": "Alex C. Snoeren"
+      },
+      {
+        "@pid": "s/PeterSteenkiste",
+        "text": "Peter Steenkiste"
+      }
+    ],
+    "year": "2022",
+    "doi": "10.1145/3544216.3544254"
+  },
+  {
+    "title": "Empowering smart buildings with self-sensing concrete for structural health monitoring.",
+    "authors": [
+      {
+        "@pid": "85/5448",
+        "text": "Zheng Gong"
+      },
+      {
+        "@pid": "176/5824",
+        "text": "Lubing Han"
+      },
+      {
+        "@pid": "203/8833",
+        "text": "Zhenlin An"
+      },
+      {
+        "@pid": "50/2484-25",
+        "text": "Lei Yang 0025"
+      },
+      {
+        "@pid": "27/7757",
+        "text": "Siqi Ding"
+      },
+      {
+        "@pid": "00/6716",
+        "text": "Yu Xiang"
+      }
+    ],
+    "year": "2022",
+    "doi": "10.1145/3544216.3544270"
+  },
+  {
+    "title": "Elasticity detection: a building block for internet congestion control.",
+    "authors": [
+      {
+        "@pid": "153/2265",
+        "text": "Prateesh Goyal"
+      },
+      {
+        "@pid": "71/11357-1",
+        "text": "Akshay Narayan 0001"
+      },
+      {
+        "@pid": "169/8809",
+        "text": "Frank Cangialosi"
+      },
+      {
+        "@pid": "03/1245",
+        "text": "Srinivas Narayana"
+      },
+      {
+        "@pid": "37/8397",
+        "text": "Mohammad Alizadeh"
+      },
+      {
+        "@pid": "b/HariBalakrishnan",
+        "text": "Hari Balakrishnan"
+      }
+    ],
+    "year": "2022",
+    "doi": "10.1145/3544216.3544221"
+  },
+  {
+    "title": "Flash: fast, consistent data plane verification for large-scale network settings.",
+    "authors": [
+      {
+        "@pid": "93/10014",
+        "text": "Dong Guo"
+      },
+      {
+        "@pid": "184/0252",
+        "text": "Shenshen Chen"
+      },
+      {
+        "@pid": "12/4000-1",
+        "text": "Kai Gao 0001"
+      },
+      {
+        "@pid": "77/7791",
+        "text": "Qiao Xiang"
+      },
+      {
+        "@pid": "13/6769-22",
+        "text": "Ying Zhang 0022"
+      },
+      {
+        "@pid": "y/YangRichardYang",
+        "text": "Y. Richard Yang"
+      }
+    ],
+    "year": "2022",
+    "doi": "10.1145/3544216.3544246"
+  },
+  {
+    "title": "Cyclops: an FSO-based wireless link for VR headsets.",
+    "authors": [
+      {
+        "@pid": "g/HimanshuGupta",
+        "text": "Himanshu Gupta 0001"
+      },
+      {
+        "@pid": "183/1778",
+        "text": "Max Curran"
+      },
+      {
+        "@pid": "149/9254",
+        "text": "Jon P. Longtin"
+      },
+      {
+        "@pid": "326/4170",
+        "text": "Torin Rockwell"
+      },
+      {
+        "@pid": "73/3928-17",
+        "text": "Kai Zheng 0017"
+      },
+      {
+        "@pid": "154/8616",
+        "text": "Mallesham Dasari"
+      }
+    ],
+    "year": "2022",
+    "doi": "10.1145/3544216.3544255"
+  },
+  {
+    "title": "Vivisecting mobility management in 5G cellular networks.",
+    "authors": [
+      {
+        "@pid": "162/5148-4",
+        "text": "Ahmad Hassan 0004"
+      },
+      {
+        "@pid": "08/3080",
+        "text": "Arvind Narayanan"
+      },
+      {
+        "@pid": "244/1644",
+        "text": "Anlan Zhang"
+      },
+      {
+        "@pid": "09/5394-9",
+        "text": "Wei Ye 0009"
+      },
+      {
+        "@pid": "299/2248",
+        "text": "Ruiyang Zhu"
+      },
+      {
+        "@pid": "246/2987",
+        "text": "Shuowei Jin"
+      },
+      {
+        "@pid": "249/2309",
+        "text": "Jason Carpenter"
+      },
+      {
+        "@pid": "91/584",
+        "text": "Z. Morley Mao"
+      },
+      {
+        "@pid": "54/476-1",
+        "text": "Feng Qian 0001"
+      },
+      {
+        "@pid": "07/5905",
+        "text": "Zhi-Li Zhang"
+      }
+    ],
+    "year": "2022",
+    "doi": "10.1145/3544216.3544217"
+  },
+  {
+    "title": "Predicting IPv4 services across all ports.",
+    "authors": [
+      {
+        "@pid": "227/0738",
+        "text": "Liz Izhikevich"
+      },
+      {
+        "@pid": "64/4885",
+        "text": "Renata Teixeira"
+      },
+      {
+        "@pid": "143/5673",
+        "text": "Zakir Durumeric"
+      }
+    ],
+    "year": "2022",
+    "doi": "10.1145/3544216.3544249"
+  },
+  {
+    "title": "L25GC: a low latency 5G core network based on high-performance NFV platforms.",
+    "authors": [
+      {
+        "@pid": "281/6046",
+        "text": "Vivek A. Jain"
+      },
+      {
+        "@pid": "326/3946",
+        "text": "Hao-Tse Chu"
+      },
+      {
+        "@pid": "189/8941",
+        "text": "Shixiong Qi"
+      },
+      {
+        "@pid": "213/5105",
+        "text": "Chia-An Lee"
+      },
+      {
+        "@pid": "179/7452",
+        "text": "Hung-Cheng Chang"
+      },
+      {
+        "@pid": "199/9778",
+        "text": "Cheng-Ying Hsieh"
+      },
+      {
+        "@pid": "r/KKRamakrishnan",
+        "text": "K. K. Ramakrishnan"
+      },
+      {
+        "@pid": "81/797",
+        "text": "Jyh-Cheng Chen"
+      }
+    ],
+    "year": "2022",
+    "doi": "10.1145/3544216.3544267"
+  },
+  {
+    "title": "PrintQueue: performance diagnosis via queue measurement in the data plane.",
+    "authors": [
+      {
+        "@pid": "309/5634",
+        "text": "Yiran Lei"
+      },
+      {
+        "@pid": "227/7188",
+        "text": "Liangcheng Yu"
+      },
+      {
+        "@pid": "22/9263-1",
+        "text": "Vincent Liu 0001"
+      },
+      {
+        "@pid": "18/6055",
+        "text": "Mingwei Xu"
+      }
+    ],
+    "year": "2022",
+    "doi": "10.1145/3544216.3544257"
+  },
+  {
+    "title": "LiveNet: a low-latency video transport network for large-scale live streaming.",
+    "authors": [
+      {
+        "@pid": "79/572-9",
+        "text": "Jinyang Li 0009"
+      },
+      {
+        "@pid": "58/5750-1",
+        "text": "Zhenyu Li 0001"
+      },
+      {
+        "@pid": "326/4642",
+        "text": "Ri Lu"
+      },
+      {
+        "@pid": "04/2721",
+        "text": "Kai Xiao"
+      },
+      {
+        "@pid": "122/3880",
+        "text": "Songlin Li"
+      },
+      {
+        "@pid": "270/0371",
+        "text": "Jufeng Chen"
+      },
+      {
+        "@pid": "65/2850",
+        "text": "Jingyu Yang"
+      },
+      {
+        "@pid": "326/4655",
+        "text": "Chunli Zong"
+      },
+      {
+        "@pid": "270/9261",
+        "text": "Aiyun Chen"
+      },
+      {
+        "@pid": "48/86-4",
+        "text": "Qinghua Wu 0004"
+      },
+      {
+        "@pid": "01/6072",
+        "text": "Chen Sun"
+      },
+      {
+        "@pid": "85/85",
+        "text": "Gareth Tyson"
+      },
+      {
+        "@pid": "117/4311",
+        "text": "Hongqiang Harry Liu"
+      }
+    ],
+    "year": "2022",
+    "doi": "10.1145/3544216.3544236"
+  },
+  {
+    "title": "SimBricks: end-to-end network system evaluation with modular simulation.",
+    "authors": [
+      {
+        "@pid": "163/6830",
+        "text": "Hejing Li"
+      },
+      {
+        "@pid": "75/4924-1",
+        "text": "Jialin Li 0001"
+      },
+      {
+        "@pid": "145/5081",
+        "text": "Antoine Kaufmann"
+      }
+    ],
+    "year": "2022",
+    "doi": "10.1145/3544216.3544253"
+  },
+  {
+    "title": "A case for stateless mobile core network functions in space.",
+    "authors": [
+      {
+        "@pid": "75/10258",
+        "text": "Yuanjie Li"
+      },
+      {
+        "@pid": "51/8276",
+        "text": "Hewu Li"
+      },
+      {
+        "@pid": "49/3283-192",
+        "text": "Wei Liu 0192"
+      },
+      {
+        "@pid": "72/7623",
+        "text": "Lixin Liu"
+      },
+      {
+        "@pid": "60/5212",
+        "text": "Yimei Chen"
+      },
+      {
+        "@pid": "82/4905",
+        "text": "Jianping Wu"
+      },
+      {
+        "@pid": "61/591-1",
+        "text": "Qian Wu 0001"
+      },
+      {
+        "@pid": "95/3736-63",
+        "text": "Jun Liu 0063"
+      },
+      {
+        "@pid": "148/1959",
+        "text": "Zeqi Lai"
+      }
+    ],
+    "year": "2022",
+    "doi": "10.1145/3544216.3544233"
+  },
+  {
+    "title": "GSO-simulcast: global stream orchestration in simulcast video conferencing systems.",
+    "authors": [
+      {
+        "@pid": "224/2312",
+        "text": "Xianshang Lin"
+      },
+      {
+        "@pid": "80/7673",
+        "text": "Yunfei Ma"
+      },
+      {
+        "@pid": "326/3744",
+        "text": "Junshao Zhang"
+      },
+      {
+        "@pid": "152/4845",
+        "text": "Yao Cui"
+      },
+      {
+        "@pid": "181/2820",
+        "text": "Jing Li"
+      },
+      {
+        "@pid": "25/4561",
+        "text": "Shi Bai"
+      },
+      {
+        "@pid": "202/8855",
+        "text": "Ziyue Zhang"
+      },
+      {
+        "@pid": "130/8438",
+        "text": "Dennis Cai"
+      },
+      {
+        "@pid": "117/4311",
+        "text": "Hongqiang Harry Liu"
+      },
+      {
+        "@pid": "73/1844-5",
+        "text": "Ming Zhang 0005"
+      }
+    ],
+    "year": "2022",
+    "doi": "10.1145/3544216.3544228"
+  },
+  {
+    "title": "TIPSY: predicting where traffic will ingress a WAN.",
+    "authors": [
+      {
+        "@pid": "142/2901",
+        "text": "Michael Markovitch"
+      },
+      {
+        "@pid": "32/4165",
+        "text": "Sharad Agarwal"
+      },
+      {
+        "@pid": "f/RFonseca",
+        "text": "Rodrigo Fonseca"
+      },
+      {
+        "@pid": "161/6041",
+        "text": "Ryan Beckett"
+      },
+      {
+        "@pid": "176/5816",
+        "text": "Chuanji Zhang"
+      },
+      {
+        "@pid": "63/3591",
+        "text": "Irena Atov"
+      },
+      {
+        "@pid": "217/3866",
+        "text": "Somesh Chaturmohta"
+      }
+    ],
+    "year": "2022",
+    "doi": "10.1145/3544216.3544234"
+  },
+  {
+    "title": "Achieving consistent low latency for wireless real-time communications with the shortest control loop.",
+    "authors": [
+      {
+        "@pid": "198/8304",
+        "text": "Zili Meng"
+      },
+      {
+        "@pid": "246/3723",
+        "text": "Yaning Guo"
+      },
+      {
+        "@pid": "01/6072-5",
+        "text": "Chen Sun 0005"
+      },
+      {
+        "@pid": "72/6811-66",
+        "text": "Bo Wang 0066"
+      },
+      {
+        "@pid": "37/8465",
+        "text": "Justine Sherry"
+      },
+      {
+        "@pid": "117/4311",
+        "text": "Hongqiang Harry Liu"
+      },
+      {
+        "@pid": "18/6055-1",
+        "text": "Mingwei Xu 0001"
+      }
+    ],
+    "year": "2022",
+    "doi": "10.1145/3544216.3544225"
+  },
+  {
+    "title": "From luna to solar: the evolutions of the compute-to-storage networks in Alibaba cloud.",
+    "authors": [
+      {
+        "@pid": "62/675-1",
+        "text": "Rui Miao 0001"
+      },
+      {
+        "@pid": "129/1811",
+        "text": "Lingjun Zhu"
+      },
+      {
+        "@pid": "171/5006",
+        "text": "Shu Ma"
+      },
+      {
+        "@pid": "77/2062-21",
+        "text": "Kun Qian 0021"
+      },
+      {
+        "@pid": "268/1477",
+        "text": "Shujun Zhuang"
+      },
+      {
+        "@pid": "50/3402-61",
+        "text": "Bo Li 0061"
+      },
+      {
+        "@pid": "326/4680",
+        "text": "Shuguang Cheng"
+      },
+      {
+        "@pid": "125/2840",
+        "text": "Jiaqi Gao"
+      },
+      {
+        "@pid": "02/5194",
+        "text": "Yan Zhuang"
+      },
+      {
+        "@pid": "84/6775",
+        "text": "Pengcheng Zhang"
+      },
+      {
+        "@pid": "68/437",
+        "text": "Rong Liu"
+      },
+      {
+        "@pid": "27/5694",
+        "text": "Chao Shi"
+      },
+      {
+        "@pid": "60/7673",
+        "text": "Binzhang Fu"
+      },
+      {
+        "@pid": "51/5073",
+        "text": "Jiaji Zhu"
+      },
+      {
+        "@pid": "64/2146",
+        "text": "Jiesheng Wu"
+      },
+      {
+        "@pid": "130/8438",
+        "text": "Dennis Cai"
+      },
+      {
+        "@pid": "117/4311",
+        "text": "Hongqiang Harry Liu"
+      }
+    ],
+    "year": "2022",
+    "doi": "10.1145/3544216.3544238"
+  },
+  {
+    "title": "FAst in-network GraY failure detection for ISPs.",
+    "authors": [
+      {
+        "@pid": "167/5914",
+        "text": "Edgar Costa Molero"
+      },
+      {
+        "@pid": "29/7759",
+        "text": "Stefano Vissicchio"
+      },
+      {
+        "@pid": "51/7546",
+        "text": "Laurent Vanbever"
+      }
+    ],
+    "year": "2022",
+    "doi": "10.1145/3544216.3544242"
+  },
+  {
+    "title": "Higher-order modulation for acoustic backscatter communication in metals.",
+    "authors": [
+      {
+        "@pid": "223/8394",
+        "text": "Peter Oppermann"
+      },
+      {
+        "@pid": "67/9143",
+        "text": "Christian Renner"
+      }
+    ],
+    "year": "2022",
+    "doi": "10.1145/3544216.3544261"
+  },
+  {
+    "title": "Jupiter evolving: transforming google&apos;s datacenter network via optical circuit switches and software-defined networking.",
+    "authors": [
+      {
+        "@pid": "52/518",
+        "text": "Leon Poutievski"
+      },
+      {
+        "@pid": "36/9507",
+        "text": "Omid Mashayekhi"
+      },
+      {
+        "@pid": "132/8490",
+        "text": "Joon Ong"
+      },
+      {
+        "@pid": "17/1437",
+        "text": "Arjun Singh"
+      },
+      {
+        "@pid": "85/1309",
+        "text": "Muhammad Mukarram Bin Tariq"
+      },
+      {
+        "@pid": "06/2293-25",
+        "text": "Rui Wang 0025"
+      },
+      {
+        "@pid": "69/10223",
+        "text": "Jianan Zhang"
+      },
+      {
+        "@pid": "326/4137",
+        "text": "Virginia Beauregard"
+      },
+      {
+        "@pid": "326/4483",
+        "text": "Patrick Conner"
+      },
+      {
+        "@pid": "g/StevenDGribble",
+        "text": "Steve D. Gribble"
+      },
+      {
+        "@pid": "52/7997",
+        "text": "Rishi Kapoor"
+      },
+      {
+        "@pid": "326/3755",
+        "text": "Stephen Kratzer"
+      },
+      {
+        "@pid": "38/8966",
+        "text": "Nanfang Li"
+      },
+      {
+        "@pid": "29/5010",
+        "text": "Hong Liu"
+      },
+      {
+        "@pid": "78/8178",
+        "text": "Karthik Nagaraj"
+      },
+      {
+        "@pid": "326/4134",
+        "text": "Jason Ornstein"
+      },
+      {
+        "@pid": "297/2033",
+        "text": "Samir Sawhney"
+      },
+      {
+        "@pid": "145/5531",
+        "text": "Ryohei Urata"
+      },
+      {
+        "@pid": "93/167",
+        "text": "Lorenzo Vicisano"
+      },
+      {
+        "@pid": "326/4236",
+        "text": "Kevin Yasumura"
+      },
+      {
+        "@pid": "26/7136",
+        "text": "Shidong Zhang"
+      },
+      {
+        "@pid": "65/1532",
+        "text": "Junlan Zhou"
+      },
+      {
+        "@pid": "v/AminVahdat",
+        "text": "Amin Vahdat"
+      }
+    ],
+    "year": "2022",
+    "doi": "10.1145/3544216.3544265"
+  },
+  {
+    "title": "SPRIGHT: extracting the server from serverless computing! high-performance eBPF-based event-driven, shared-memory processing.",
+    "authors": [
+      {
+        "@pid": "189/8941",
+        "text": "Shixiong Qi"
+      },
+      {
+        "@pid": "245/6790",
+        "text": "Leslie Monis"
+      },
+      {
+        "@pid": "325/9033",
+        "text": "Ziteng Zeng"
+      },
+      {
+        "@pid": "307/4180",
+        "text": "Ian-Chin Wang"
+      },
+      {
+        "@pid": "r/KKRamakrishnan",
+        "text": "K. K. Ramakrishnan"
+      }
+    ],
+    "year": "2022",
+    "doi": "10.1145/3544216.3544259"
+  },
+  {
+    "title": "PLB: congestion signals are simple and effective for network load balancing.",
+    "authors": [
+      {
+        "@pid": "115/5150",
+        "text": "Mubashir Adnan Qureshi"
+      },
+      {
+        "@pid": "85/8634",
+        "text": "Yuchung Cheng"
+      },
+      {
+        "@pid": "142/5421",
+        "text": "Qianwen Yin"
+      },
+      {
+        "@pid": "149/9210",
+        "text": "Qiaobin Fu"
+      },
+      {
+        "@pid": "78/6715-1",
+        "text": "Gautam Kumar 0001"
+      },
+      {
+        "@pid": "134/3932",
+        "text": "Masoud Moshref"
+      },
+      {
+        "@pid": "157/9079",
+        "text": "Junhua Yan"
+      },
+      {
+        "@pid": "50/2038",
+        "text": "Van Jacobson"
+      },
+      {
+        "@pid": "w/DavidWetherall",
+        "text": "David Wetherall"
+      },
+      {
+        "@pid": "91/4608",
+        "text": "Abdul Kabbani"
+      }
+    ],
+    "year": "2022",
+    "doi": "10.1145/3544216.3544226"
+  },
+  {
+    "title": "Continuous in-network round-trip time monitoring.",
+    "authors": [
+      {
+        "@pid": "124/3530",
+        "text": "Satadal Sengupta"
+      },
+      {
+        "@pid": "02/8397",
+        "text": "Hyojoon Kim"
+      },
+      {
+        "@pid": "r/JenniferRexford",
+        "text": "Jennifer Rexford"
+      }
+    ],
+    "year": "2022",
+    "doi": "10.1145/3544216.3544222"
+  },
+  {
+    "title": "RF-protect: privacy against device-free human tracking.",
+    "authors": [
+      {
+        "@pid": "254/5683",
+        "text": "Jayanth Shenoy"
+      },
+      {
+        "@pid": "172/9824-2",
+        "text": "Zikun Liu 0002"
+      },
+      {
+        "@pid": "326/3825",
+        "text": "Bill Tao"
+      },
+      {
+        "@pid": "150/3429",
+        "text": "Zachary Kabelac"
+      },
+      {
+        "@pid": "149/9280",
+        "text": "Deepak Vasisht"
+      }
+    ],
+    "year": "2022",
+    "doi": "10.1145/3544216.3544256"
+  },
+  {
+    "title": "Programmable multi-dimensional table filters for line rate network functions.",
+    "authors": {
+      "@pid": "139/9079",
+      "text": "Vishal Shrivastav"
+    },
+    "year": "2022",
+    "doi": "10.1145/3544216.3544266"
+  },
+  {
+    "title": "Stateful multi-pipelined programmable switches.",
+    "authors": {
+      "@pid": "139/9079",
+      "text": "Vishal Shrivastav"
+    },
+    "year": "2022",
+    "doi": "10.1145/3544216.3544269"
+  },
+  {
+    "title": "Design and evaluation of IPFS: a storage layer for the decentralized web.",
+    "authors": [
+      {
+        "@pid": "294/8712",
+        "text": "Dennis Trautwein"
+      },
+      {
+        "@pid": "141/9377",
+        "text": "Aravindh Raman"
+      },
+      {
+        "@pid": "85/85",
+        "text": "Gareth Tyson"
+      },
+      {
+        "@pid": "99/11343",
+        "text": "Ignacio Castro"
+      },
+      {
+        "@pid": "121/4072",
+        "text": "Will Scott"
+      },
+      {
+        "@pid": "127/0435",
+        "text": "Moritz Schubotz"
+      },
+      {
+        "@pid": "12/6082",
+        "text": "Bela Gipp"
+      },
+      {
+        "@pid": "269/9979",
+        "text": "Yiannis Psaras"
+      }
+    ],
+    "year": "2022",
+    "doi": "10.1145/3544216.3544232"
+  },
+  {
+    "title": "SDN in the stratosphere: loon&apos;s aerospace mesh network.",
+    "authors": [
+      {
+        "@pid": "326/4428",
+        "text": "Frank Uyeda"
+      },
+      {
+        "@pid": "326/4346",
+        "text": "Marc Alvidrez"
+      },
+      {
+        "@pid": "26/7708",
+        "text": "Erik Kline"
+      },
+      {
+        "@pid": "326/4500",
+        "text": "Bryce Petrini"
+      },
+      {
+        "@pid": "326/4563",
+        "text": "Brian Barritt"
+      },
+      {
+        "@pid": "326/4557",
+        "text": "David Mandle"
+      },
+      {
+        "@pid": "326/3807",
+        "text": "Aswin Chandy Alexander"
+      }
+    ],
+    "year": "2022",
+    "doi": "10.1145/3544216.3544231"
+  },
+  {
+    "title": "Retina: analyzing 100GbE traffic on commodity hardware.",
+    "authors": [
+      {
+        "@pid": "248/0261",
+        "text": "Gerry Wan"
+      },
+      {
+        "@pid": "297/1521",
+        "text": "Fengchen Gong"
+      },
+      {
+        "@pid": "162/5287",
+        "text": "Tom Barbette"
+      },
+      {
+        "@pid": "143/5673",
+        "text": "Zakir Durumeric"
+      }
+    ],
+    "year": "2022",
+    "doi": "10.1145/3544216.3544227"
+  },
+  {
+    "title": "IXP scrubber: learning from blackholing traffic for ML-driven DDoS detection at scale.",
+    "authors": [
+      {
+        "@pid": "120/4535",
+        "text": "Matthias Wichtlhuber"
+      },
+      {
+        "@pid": "301/8890",
+        "text": "Eric Strehle"
+      },
+      {
+        "@pid": "198/8297",
+        "text": "Daniel Kopp"
+      },
+      {
+        "@pid": "326/4786",
+        "text": "Lars Prepens"
+      },
+      {
+        "@pid": "326/4842",
+        "text": "Stefan Stegmueller"
+      },
+      {
+        "@pid": "154/6127",
+        "text": "Alina Rubina"
+      },
+      {
+        "@pid": "177/6606",
+        "text": "Christoph Dietzel"
+      },
+      {
+        "@pid": "75/6403",
+        "text": "Oliver Hohlfeld"
+      }
+    ],
+    "year": "2022",
+    "doi": "10.1145/3544216.3544268"
+  },
+  {
+    "title": "Genet: automatic curriculum generation for learning adaptation in networking.",
+    "authors": [
+      {
+        "@pid": "229/1943",
+        "text": "Zhengxu Xia"
+      },
+      {
+        "@pid": "20/770",
+        "text": "Yajie Zhou"
+      },
+      {
+        "@pid": "223/0843",
+        "text": "Francis Y. Yan"
+      },
+      {
+        "@pid": "49/8398",
+        "text": "Junchen Jiang"
+      }
+    ],
+    "year": "2022",
+    "doi": "10.1145/3544216.3544243"
+  },
+  {
+    "title": "Using trio: juniper networks&apos; programmable chipset - for emerging in-network applications.",
+    "authors": [
+      {
+        "@pid": "277/6504",
+        "text": "Mingran Yang"
+      },
+      {
+        "@pid": "326/4599",
+        "text": "Alex Baban"
+      },
+      {
+        "@pid": "326/4182",
+        "text": "Valery Kugel"
+      },
+      {
+        "@pid": "200/7506",
+        "text": "Jeff Libby"
+      },
+      {
+        "@pid": "212/6329",
+        "text": "Scott Mackie"
+      },
+      {
+        "@pid": "326/4861",
+        "text": "Swamy Sadashivaiah Renu Kananda"
+      },
+      {
+        "@pid": "44/8864",
+        "text": "Chang-Hong Wu"
+      },
+      {
+        "@pid": "37/1704",
+        "text": "Manya Ghobadi"
+      }
+    ],
+    "year": "2022",
+    "doi": "10.1145/3544216.3544262"
+  },
+  {
+    "title": "Mobile access bandwidth in practice: measurement, analysis, and implications.",
+    "authors": [
+      {
+        "@pid": "252/1188",
+        "text": "Xinlei Yang"
+      },
+      {
+        "@pid": "89/3472-5",
+        "text": "Hao Lin 0005"
+      },
+      {
+        "@pid": "61/1951-1",
+        "text": "Zhenhua Li 0001"
+      },
+      {
+        "@pid": "54/476-1",
+        "text": "Feng Qian 0001"
+      },
+      {
+        "@pid": "314/2527",
+        "text": "Xingyao Li"
+      },
+      {
+        "@pid": "69/8455",
+        "text": "Zhiming He"
+      },
+      {
+        "@pid": "47/6768",
+        "text": "Xudong Wu"
+      },
+      {
+        "@pid": "54/10133-3",
+        "text": "Xianlong Wang 0003"
+      },
+      {
+        "@pid": "27/2403",
+        "text": "Yunhao Liu 0001"
+      },
+      {
+        "@pid": "02/8454",
+        "text": "Zhi Liao"
+      },
+      {
+        "@pid": "326/3780",
+        "text": "Daqiang Hu"
+      },
+      {
+        "@pid": "90/7566",
+        "text": "Tianyin Xu"
+      }
+    ],
+    "year": "2022",
+    "doi": "10.1145/3544216.3544237"
+  },
+  {
+    "title": "DeepQueueNet: towards scalable and generalized network performance estimation with packet-level visibility.",
+    "authors": [
+      {
+        "@pid": "49/10304",
+        "text": "Qingqing Yang"
+      },
+      {
+        "@pid": "149/7762-6",
+        "text": "Xi Peng 0006"
+      },
+      {
+        "@pid": "c/LiChen8",
+        "text": "Li Chen 0008"
+      },
+      {
+        "@pid": "59/8294-1",
+        "text": "Libin Liu 0001"
+      },
+      {
+        "@pid": "159/3839",
+        "text": "Jingze Zhang"
+      },
+      {
+        "@pid": "01/5265-1",
+        "text": "Hong Xu 0001"
+      },
+      {
+        "@pid": "l/BaochunLi",
+        "text": "Baochun Li"
+      },
+      {
+        "@pid": "77/6324-1",
+        "text": "Gong Zhang 0001"
+      }
+    ],
+    "year": "2022",
+    "doi": "10.1145/3544216.3544248"
+  },
+  {
+    "title": "NeuroScaler: neural video enhancement at scale.",
+    "authors": [
+      {
+        "@pid": "209/8653",
+        "text": "Hyunho Yeo"
+      },
+      {
+        "@pid": "187/0217",
+        "text": "Hwijoon Lim"
+      },
+      {
+        "@pid": "75/3644-2",
+        "text": "Jaehong Kim 0002"
+      },
+      {
+        "@pid": "228/0277",
+        "text": "Youngmok Jung"
+      },
+      {
+        "@pid": "271/5952",
+        "text": "Juncheol Ye"
+      },
+      {
+        "@pid": "12/5388",
+        "text": "Dongsu Han"
+      }
+    ],
+    "year": "2022",
+    "doi": "10.1145/3544216.3544218"
+  },
+  {
+    "title": "Practical GAN-based synthetic IP header trace generation using NetShare.",
+    "authors": [
+      {
+        "@pid": "224/2470",
+        "text": "Yucheng Yin"
+      },
+      {
+        "@pid": "64/237-1",
+        "text": "Zinan Lin 0001"
+      },
+      {
+        "@pid": "262/0711",
+        "text": "Minhao Jin"
+      },
+      {
+        "@pid": "141/9910",
+        "text": "Giulia Fanti"
+      },
+      {
+        "@pid": "45/4044",
+        "text": "Vyas Sekar"
+      }
+    ],
+    "year": "2022",
+    "doi": "10.1145/3544216.3544251"
+  },
+  {
+    "title": "Cebinae: scalable in-network fairness augmentation.",
+    "authors": [
+      {
+        "@pid": "227/7188",
+        "text": "Liangcheng Yu"
+      },
+      {
+        "@pid": "145/2967",
+        "text": "John Sonchack"
+      },
+      {
+        "@pid": "22/9263-1",
+        "text": "Vincent Liu 0001"
+      }
+    ],
+    "year": "2022",
+    "doi": "10.1145/3544216.3544240"
+  },
+  {
+    "title": "Understanding 5G performance for real-world services: a content provider&apos;s perspective.",
+    "authors": [
+      {
+        "@pid": "161/3653",
+        "text": "Xinjie Yuan"
+      },
+      {
+        "@pid": "326/4498",
+        "text": "Mingzhou Wu"
+      },
+      {
+        "@pid": "95/6543-1",
+        "text": "Zhi Wang 0001"
+      },
+      {
+        "@pid": "174/2169-1",
+        "text": "Yifei Zhu 0001"
+      },
+      {
+        "@pid": "20/1028",
+        "text": "Ming Ma"
+      },
+      {
+        "@pid": "302/6995",
+        "text": "Junjian Guo"
+      },
+      {
+        "@pid": "07/5905",
+        "text": "Zhi-Li Zhang"
+      },
+      {
+        "@pid": "97/6308-1",
+        "text": "Wenwu Zhu 0001"
+      }
+    ],
+    "year": "2022",
+    "doi": "10.1145/3544216.3544219"
+  },
+  {
+    "title": "Aequitas: admission control for performance-critical RPCs in datacenters.",
+    "authors": [
+      {
+        "@pid": "56/5142-8",
+        "text": "Yiwen Zhang 0008"
+      },
+      {
+        "@pid": "78/6715-1",
+        "text": "Gautam Kumar 0001"
+      },
+      {
+        "@pid": "74/5250",
+        "text": "Nandita Dukkipati"
+      },
+      {
+        "@pid": "03/5595-1",
+        "text": "Xian Wu 0001"
+      },
+      {
+        "@pid": "285/9409",
+        "text": "Priyaranjan Jha"
+      },
+      {
+        "@pid": "42/1518",
+        "text": "Mosharaf Chowdhury"
+      },
+      {
+        "@pid": "v/AminVahdat",
+        "text": "Amin Vahdat"
+      }
+    ],
+    "year": "2022",
+    "doi": "10.1145/3544216.3544271"
+  },
+  {
+    "title": "Symbolic router execution.",
+    "authors": [
+      {
+        "@pid": "21/1048-11",
+        "text": "Peng Zhang 0011"
+      },
+      {
+        "@pid": "23/2060",
+        "text": "Dan Wang"
+      },
+      {
+        "@pid": "07/9556",
+        "text": "Aaron Gember-Jacobson"
+      }
+    ],
+    "year": "2022",
+    "doi": "10.1145/3544216.3544264"
+  },
+  {
+    "title": "LiteFlow: towards high-performance adaptive neural networks for kernel datapath.",
+    "authors": [
+      {
+        "@pid": "155/4434",
+        "text": "Junxue Zhang 0001"
+      },
+      {
+        "@pid": "257/6290",
+        "text": "Chaoliang Zeng"
+      },
+      {
+        "@pid": "24/6914-25",
+        "text": "Hong Zhang 0025"
+      },
+      {
+        "@pid": "143/8245",
+        "text": "Shuihai Hu"
+      },
+      {
+        "@pid": "c/KaiChen5",
+        "text": "Kai Chen 0005"
+      }
+    ],
+    "year": "2022",
+    "doi": "10.1145/3544216.3544229"
+  },
+  {
+    "title": "Multi-resource interleaving for deep learning training.",
+    "authors": [
+      {
+        "@pid": "245/8001",
+        "text": "Yihao Zhao"
+      },
+      {
+        "@pid": "232/2330",
+        "text": "Yuanqiang Liu"
+      },
+      {
+        "@pid": "195/5934",
+        "text": "Yanghua Peng"
+      },
+      {
+        "@pid": "65/8854-1",
+        "text": "Yibo Zhu 0001"
+      },
+      {
+        "@pid": "08/2161",
+        "text": "Xuanzhe Liu"
+      },
+      {
+        "@pid": "68/3340-8",
+        "text": "Xin Jin 0008"
+      }
+    ],
+    "year": "2022",
+    "doi": "10.1145/3544216.3544224"
+  },
+  {
+    "title": "SEED: a SIM-based solution to 5G failures.",
+    "authors": [
+      {
+        "@pid": "207/7548",
+        "text": "Jinghao Zhao"
+      },
+      {
+        "@pid": "177/7011",
+        "text": "Zhaowei Tan"
+      },
+      {
+        "@pid": "11/504",
+        "text": "Yifei Xu"
+      },
+      {
+        "@pid": "183/1913",
+        "text": "Zhehui Zhang"
+      },
+      {
+        "@pid": "55/758",
+        "text": "Songwu Lu"
+      }
+    ],
+    "year": "2022",
+    "doi": "10.1145/3544216.3544260"
+  },
+  {
+    "title": "FlyMon: enabling on-the-fly task reconfiguration for network measurement.",
+    "authors": [
+      {
+        "@pid": "31/6916",
+        "text": "Hao Zheng"
+      },
+      {
+        "@pid": "94/1247-1",
+        "text": "Chen Tian 0001"
+      },
+      {
+        "@pid": "44/7710-3",
+        "text": "Tong Yang 0003"
+      },
+      {
+        "@pid": "28/7827",
+        "text": "Huiping Lin"
+      },
+      {
+        "@pid": "52/5716-1",
+        "text": "Chang Liu 0001"
+      },
+      {
+        "@pid": "156/2393",
+        "text": "Zhaochen Zhang"
+      },
+      {
+        "@pid": "57/5595",
+        "text": "Wanchun Dou"
+      },
+      {
+        "@pid": "51/1742",
+        "text": "Guihai Chen"
+      }
+    ],
+    "year": "2022",
+    "doi": "10.1145/3544216.3544239"
+  },
+  {
+    "title": "Meissa: scalable network testing for programmable data planes.",
+    "authors": [
+      {
+        "@pid": "291/3762",
+        "text": "Naiqian Zheng"
+      },
+      {
+        "@pid": "239/5467",
+        "text": "Mengqi Liu 0001"
+      },
+      {
+        "@pid": "23/7560",
+        "text": "Ennan Zhai"
+      },
+      {
+        "@pid": "117/4311",
+        "text": "Hongqiang Harry Liu"
+      },
+      {
+        "@pid": "43/5611",
+        "text": "Yifan Li"
+      },
+      {
+        "@pid": "118/4505-1",
+        "text": "Kaicheng Yang 0001"
+      },
+      {
+        "@pid": "08/2161",
+        "text": "Xuanzhe Liu"
+      },
+      {
+        "@pid": "68/3340-8",
+        "text": "Xin Jin 0008"
+      }
+    ],
+    "year": "2022",
+    "doi": "10.1145/3544216.3544247"
+  },
+  {
+    "title": "SIGCOMM &apos;22: ACM SIGCOMM 2022 Conference, Amsterdam, The Netherlands, August 22 - 26, 2022",
+    "authors": [
+      {
+        "@pid": "55/2512",
+        "text": "Fernando Kuipers"
+      },
+      {
+        "@pid": "65/1175",
+        "text": "Ariel Orda"
+      }
+    ],
+    "year": "2022",
+    "doi": "10.1145/3544216"
+  }
+]

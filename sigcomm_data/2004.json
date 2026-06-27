@@ -1,0 +1,725 @@
+[
+  {
+    "title": "Link-level measurements from an 802.11b mesh network.",
+    "authors": [
+      {
+        "@pid": "71/5719",
+        "text": "Daniel Aguayo"
+      },
+      {
+        "@pid": "92/6961",
+        "text": "John C. Bicket"
+      },
+      {
+        "@pid": "41/6079",
+        "text": "Sanjit Biswas"
+      },
+      {
+        "@pid": "19/3966",
+        "text": "Glenn Judd"
+      },
+      {
+        "@pid": "82/11191",
+        "text": "Robert Morris 0005"
+      }
+    ],
+    "year": "2004",
+    "doi": "10.1145/1015467.1015482"
+  },
+  {
+    "title": "A comparison of overlay routing and multihoming route control.",
+    "authors": [
+      {
+        "@pid": "a/AdityaAkella",
+        "text": "Aditya Akella"
+      },
+      {
+        "@pid": "17/2705",
+        "text": "Jeffrey Pang"
+      },
+      {
+        "@pid": "m/BruceMMaggs",
+        "text": "Bruce M. Maggs"
+      },
+      {
+        "@pid": "s/SrinivasanSeshan",
+        "text": "Srinivasan Seshan"
+      },
+      {
+        "@pid": "55/654",
+        "text": "Anees Shaikh"
+      }
+    ],
+    "year": "2004",
+    "doi": "10.1145/1015467.1015479"
+  },
+  {
+    "title": "Sizing router buffers.",
+    "authors": [
+      {
+        "@pid": "12/84",
+        "text": "Guido Appenzeller"
+      },
+      {
+        "@pid": "68/2276",
+        "text": "Isaac Keslassy"
+      },
+      {
+        "@pid": "m/NickMcKeown",
+        "text": "Nick McKeown"
+      }
+    ],
+    "year": "2004",
+    "doi": "10.1145/1015467.1015499"
+  },
+  {
+    "title": "A layered naming architecture for the internet.",
+    "authors": [
+      {
+        "@pid": "b/HariBalakrishnan",
+        "text": "Hari Balakrishnan"
+      },
+      {
+        "@pid": "06/5099",
+        "text": "Karthik Lakshminarayanan"
+      },
+      {
+        "@pid": "68/5579",
+        "text": "Sylvia Ratnasamy"
+      },
+      {
+        "@pid": "34/5593",
+        "text": "Scott Shenker"
+      },
+      {
+        "@pid": "s/IonStoica",
+        "text": "Ion Stoica"
+      },
+      {
+        "@pid": "00/2879",
+        "text": "Michael Walfish"
+      }
+    ],
+    "year": "2004",
+    "doi": "10.1145/1015467.1015505"
+  },
+  {
+    "title": "Mercury: supporting scalable multi-attribute range queries.",
+    "authors": [
+      {
+        "@pid": "90/6506",
+        "text": "Ashwin R. Bharambe"
+      },
+      {
+        "@pid": "98/664-2",
+        "text": "Mukesh Agrawal 0002"
+      },
+      {
+        "@pid": "s/SrinivasanSeshan",
+        "text": "Srinivasan Seshan"
+      }
+    ],
+    "year": "2004",
+    "doi": "10.1145/1015467.1015507"
+  },
+  {
+    "title": "An algebraic approach to practical and scalable overlay network monitoring.",
+    "authors": [
+      {
+        "@pid": "88/2827-4",
+        "text": "Yan Chen 0004"
+      },
+      {
+        "@pid": "96/6719",
+        "text": "David Bindel"
+      },
+      {
+        "@pid": "52/2373",
+        "text": "Han Hee Song"
+      },
+      {
+        "@pid": "k/RandyHKatz",
+        "text": "Randy H. Katz"
+      }
+    ],
+    "year": "2004",
+    "doi": "10.1145/1015467.1015475"
+  },
+  {
+    "title": "Vivaldi: a decentralized network coordinate system.",
+    "authors": [
+      {
+        "@pid": "19/6590",
+        "text": "Frank Dabek"
+      },
+      {
+        "@pid": "83/6032",
+        "text": "Russ Cox"
+      },
+      {
+        "@pid": "k/MFransKaashoek",
+        "text": "M. Frans Kaashoek"
+      },
+      {
+        "@pid": "82/11191",
+        "text": "Robert Morris 0005"
+      }
+    ],
+    "year": "2004",
+    "doi": "10.1145/1015467.1015471"
+  },
+  {
+    "title": "Comparison of routing metrics for static multi-hop wireless networks.",
+    "authors": [
+      {
+        "@pid": "09/5874",
+        "text": "Richard Draves"
+      },
+      {
+        "@pid": "p/JPadhye",
+        "text": "Jitendra Padhye"
+      },
+      {
+        "@pid": "26/1494",
+        "text": "Brian Zill"
+      }
+    ],
+    "year": "2004",
+    "doi": "10.1145/1015467.1015483"
+  },
+  {
+    "title": "Building a better NetFlow.",
+    "authors": [
+      {
+        "@pid": "e/CristianEstan",
+        "text": "Cristian Estan"
+      },
+      {
+        "@pid": "39/70",
+        "text": "Ken Keys"
+      },
+      {
+        "@pid": "55/1310-1",
+        "text": "David Moore 0001"
+      },
+      {
+        "@pid": "v/GeorgeVarghese",
+        "text": "George Varghese"
+      }
+    ],
+    "year": "2004",
+    "doi": "10.1145/1015467.1015495"
+  },
+  {
+    "title": "Locating internet routing instabilities.",
+    "authors": [
+      {
+        "@pid": "f/AnjaFeldmann",
+        "text": "Anja Feldmann"
+      },
+      {
+        "@pid": "62/3841",
+        "text": "Olaf Maennel"
+      },
+      {
+        "@pid": "91/584",
+        "text": "Zhuoqing Morley Mao"
+      },
+      {
+        "@pid": "46/4345",
+        "text": "Arthur W. Berger"
+      },
+      {
+        "@pid": "m/BruceMMaggs",
+        "text": "Bruce M. Maggs"
+      }
+    ],
+    "year": "2004",
+    "doi": "10.1145/1015467.1015491"
+  },
+  {
+    "title": "Optimizing cost and performance for multihoming.",
+    "authors": [
+      {
+        "@pid": "55/2594",
+        "text": "David Kiyoshi Goldenberg"
+      },
+      {
+        "@pid": "54/4031",
+        "text": "Lili Qiu"
+      },
+      {
+        "@pid": "30/6562",
+        "text": "Haiyong Xie 0001"
+      },
+      {
+        "@pid": "y/YangRichardYang",
+        "text": "Yang Richard Yang"
+      },
+      {
+        "@pid": "91/3045-1",
+        "text": "Yin Zhang 0001"
+      }
+    ],
+    "year": "2004",
+    "doi": "10.1145/1015467.1015478"
+  },
+  {
+    "title": "Locating internet bottlenecks: algorithms, measurements, and implications.",
+    "authors": [
+      {
+        "@pid": "03/3174",
+        "text": "Ningning Hu"
+      },
+      {
+        "@pid": "l/ErranLLi",
+        "text": "Li (Erran) Li"
+      },
+      {
+        "@pid": "91/584",
+        "text": "Zhuoqing Morley Mao"
+      },
+      {
+        "@pid": "s/PeterSteenkiste",
+        "text": "Peter Steenkiste"
+      },
+      {
+        "@pid": "58/6299-1",
+        "text": "Jia Wang 0001"
+      }
+    ],
+    "year": "2004",
+    "doi": "10.1145/1015467.1015474"
+  },
+  {
+    "title": "SPV: secure path vector routing for securing BGP.",
+    "authors": [
+      {
+        "@pid": "51/6805",
+        "text": "Yih-Chun Hu"
+      },
+      {
+        "@pid": "16/6873",
+        "text": "Adrian Perrig"
+      },
+      {
+        "@pid": "k/MarvinASirbu",
+        "text": "Marvin A. Sirbu"
+      }
+    ],
+    "year": "2004",
+    "doi": "10.1145/1015467.1015488"
+  },
+  {
+    "title": "Routing in a delay tolerant network.",
+    "authors": [
+      {
+        "@pid": "69/1905",
+        "text": "Sushant Jain"
+      },
+      {
+        "@pid": "38/3635",
+        "text": "Kevin R. Fall"
+      },
+      {
+        "@pid": "05/824",
+        "text": "Rabin K. Patra"
+      }
+    ],
+    "year": "2004",
+    "doi": "10.1145/1015467.1015484"
+  },
+  {
+    "title": "CapProbe: a simple and accurate capacity estimation technique.",
+    "authors": [
+      {
+        "@pid": "32/1892",
+        "text": "Rohit Kapoor"
+      },
+      {
+        "@pid": "34/6553",
+        "text": "Ling-Jyh Chen"
+      },
+      {
+        "@pid": "05/5316",
+        "text": "Li Lao"
+      },
+      {
+        "@pid": "g/MarioGerla",
+        "text": "Mario Gerla"
+      },
+      {
+        "@pid": "s/MYSanadidi",
+        "text": "M. Y. Sanadidi"
+      }
+    ],
+    "year": "2004",
+    "doi": "10.1145/1015467.1015476"
+  },
+  {
+    "title": "A wavelet-based approach to detect shared congestion.",
+    "authors": [
+      {
+        "@pid": "74/6759",
+        "text": "Min Sik Kim"
+      },
+      {
+        "@pid": "88/6384",
+        "text": "Taekhyun Kim"
+      },
+      {
+        "@pid": "64/7513",
+        "text": "YongJune Shin"
+      },
+      {
+        "@pid": "l/SimonSLam",
+        "text": "Simon S. Lam"
+      },
+      {
+        "@pid": "94/6772",
+        "text": "Edward J. Powers"
+      }
+    ],
+    "year": "2004",
+    "doi": "10.1145/1015467.1015500"
+  },
+  {
+    "title": "Diagnosing network-wide traffic anomalies.",
+    "authors": [
+      {
+        "@pid": "53/2640",
+        "text": "Anukool Lakhina"
+      },
+      {
+        "@pid": "c/MarkCrovella",
+        "text": "Mark Crovella"
+      },
+      {
+        "@pid": "98/739",
+        "text": "Christophe Diot"
+      }
+    ],
+    "year": "2004",
+    "doi": "10.1145/1015467.1015492"
+  },
+  {
+    "title": "Back to the future part 4: the internet.",
+    "authors": {
+      "@pid": "l/SimonSLam",
+      "text": "Simon S. Lam"
+    },
+    "year": "2004",
+    "doi": "10.1145/1015467.1015468"
+  },
+  {
+    "title": "A first-principles approach to understanding the internet&apos;s router-level topology.",
+    "authors": [
+      {
+        "@pid": "05/1542-1",
+        "text": "Lun Li 0001"
+      },
+      {
+        "@pid": "98/7266",
+        "text": "David L. Alderson"
+      },
+      {
+        "@pid": "w/WalterWillinger",
+        "text": "Walter Willinger"
+      },
+      {
+        "@pid": "d/JohnDoyle",
+        "text": "John Doyle 0001"
+      }
+    ],
+    "year": "2004",
+    "doi": "10.1145/1015467.1015470"
+  },
+  {
+    "title": "Impact of configuration errors on DNS robustness.",
+    "authors": [
+      {
+        "@pid": "31/1336",
+        "text": "Vasileios Pappas"
+      },
+      {
+        "@pid": "99/5969",
+        "text": "Zhiguo Xu"
+      },
+      {
+        "@pid": "55/758",
+        "text": "Songwu Lu"
+      },
+      {
+        "@pid": "70/1616",
+        "text": "Daniel Massey"
+      },
+      {
+        "@pid": "12/6664",
+        "text": "Andreas Terzis"
+      },
+      {
+        "@pid": "z/LixiaZhang1",
+        "text": "Lixia Zhang 0001"
+      }
+    ],
+    "year": "2004",
+    "doi": "10.1145/1015467.1015503"
+  },
+  {
+    "title": "Work-conserving distributed schedulers for Terabit routers.",
+    "authors": [
+      {
+        "@pid": "44/453",
+        "text": "Prashanth Pappu"
+      },
+      {
+        "@pid": "t/JonathanSTurner",
+        "text": "Jonathan S. Turner"
+      },
+      {
+        "@pid": "33/4675",
+        "text": "Kenneth Wong"
+      }
+    ],
+    "year": "2004",
+    "doi": "10.1145/1015467.1015496"
+  },
+  {
+    "title": "Modeling and performance analysis of BitTorrent-like peer-to-peer networks.",
+    "authors": [
+      {
+        "@pid": "69/4388",
+        "text": "Dongyu Qiu"
+      },
+      {
+        "@pid": "s/RSrikant",
+        "text": "Rayadurgam Srikant"
+      }
+    ],
+    "year": "2004",
+    "doi": "10.1145/1015467.1015508"
+  },
+  {
+    "title": "A system for authenticated policy-compliant routing.",
+    "authors": [
+      {
+        "@pid": "22/3604",
+        "text": "Barath Raghavan"
+      },
+      {
+        "@pid": "s/AlexCSnoeren",
+        "text": "Alex C. Snoeren"
+      }
+    ],
+    "year": "2004",
+    "doi": "10.1145/1015467.1015487"
+  },
+  {
+    "title": "The design and implementation of a next generation name service for the internet.",
+    "authors": [
+      {
+        "@pid": "85/4250",
+        "text": "Venugopalan Ramasubramanian"
+      },
+      {
+        "@pid": "s/EminGunSirer",
+        "text": "Emin G\u00fcn Sirer"
+      }
+    ],
+    "year": "2004",
+    "doi": "10.1145/1015467.1015504"
+  },
+  {
+    "title": "The feasibility of supporting large-scale live streaming applications with dynamic application end-points.",
+    "authors": [
+      {
+        "@pid": "52/709",
+        "text": "Kunwadee Sripanidkulchai"
+      },
+      {
+        "@pid": "86/6881",
+        "text": "Aditya Ganjam"
+      },
+      {
+        "@pid": "m/BruceMMaggs",
+        "text": "Bruce M. Maggs"
+      },
+      {
+        "@pid": "z/HuiZhang1",
+        "text": "Hui Zhang 0001"
+      }
+    ],
+    "year": "2004",
+    "doi": "10.1145/1015467.1015480"
+  },
+  {
+    "title": "Network sensitivity to hot-potato disruptions.",
+    "authors": [
+      {
+        "@pid": "64/4885",
+        "text": "Renata Teixeira"
+      },
+      {
+        "@pid": "s/AmanShaikh",
+        "text": "Aman Shaikh"
+      },
+      {
+        "@pid": "g/TimothyGGriffin",
+        "text": "Timothy Griffin"
+      },
+      {
+        "@pid": "v/GeoffreyMVoelker",
+        "text": "Geoffrey M. Voelker"
+      }
+    ],
+    "year": "2004",
+    "doi": "10.1145/1015467.1015493"
+  },
+  {
+    "title": "Exact GPS simulation with logarithmic complexity, and its application to an optimally fair scheduler.",
+    "authors": {
+      "@pid": "93/2381",
+      "text": "Paolo Valente"
+    },
+    "year": "2004",
+    "doi": "10.1145/1015467.1015497"
+  },
+  {
+    "title": "Shield: vulnerability-driven network filters for preventing known vulnerability exploits.",
+    "authors": [
+      {
+        "@pid": "w/HelenJWang",
+        "text": "Helen J. Wang"
+      },
+      {
+        "@pid": "95/4962",
+        "text": "Chuanxiong Guo"
+      },
+      {
+        "@pid": "92/908",
+        "text": "Daniel R. Simon"
+      },
+      {
+        "@pid": "92/4012",
+        "text": "Alf Zugenmaier"
+      }
+    ],
+    "year": "2004",
+    "doi": "10.1145/1015467.1015489"
+  },
+  {
+    "title": "Turning the postal system into a generic digital communication mechanism.",
+    "authors": [
+      {
+        "@pid": "69/1132",
+        "text": "Randolph Y. Wang"
+      },
+      {
+        "@pid": "42/5920",
+        "text": "Sumeet Sobti"
+      },
+      {
+        "@pid": "85/2042",
+        "text": "Nitin Garg"
+      },
+      {
+        "@pid": "01/5710",
+        "text": "Elisha Ziskind"
+      },
+      {
+        "@pid": "85/6379",
+        "text": "Junwen Lai"
+      },
+      {
+        "@pid": "k/AKrishnamurthy",
+        "text": "Arvind Krishnamurthy"
+      }
+    ],
+    "year": "2004",
+    "doi": "10.1145/1015467.1015485"
+  },
+  {
+    "title": "Routing design in operational networks: a look from the inside.",
+    "authors": [
+      {
+        "@pid": "96/5793",
+        "text": "Geoffrey G. Xie"
+      },
+      {
+        "@pid": "12/1819",
+        "text": "Jibin Zhan"
+      },
+      {
+        "@pid": "65/1459",
+        "text": "David A. Maltz"
+      },
+      {
+        "@pid": "z/HuiZhang1",
+        "text": "Hui Zhang 0001"
+      },
+      {
+        "@pid": "g/AlbertGGreenberg",
+        "text": "Albert G. Greenberg"
+      },
+      {
+        "@pid": "h/GisliHjalmtysson",
+        "text": "G\u00edsli Hj\u00e1lmt\u00fdsson"
+      }
+    ],
+    "year": "2004",
+    "doi": "10.1145/1015467.1015472"
+  },
+  {
+    "title": "A scalable distributed information management system.",
+    "authors": [
+      {
+        "@pid": "66/3044",
+        "text": "Praveen Yalagandula"
+      },
+      {
+        "@pid": "d/MDahlin",
+        "text": "Michael Dahlin"
+      }
+    ],
+    "year": "2004",
+    "doi": "10.1145/1015467.1015509"
+  },
+  {
+    "title": "Delayed stability and performance of distributed congestion control.",
+    "authors": [
+      {
+        "@pid": "67/4581",
+        "text": "Yueping Zhang"
+      },
+      {
+        "@pid": "63/2977",
+        "text": "Seong-ryong Kang"
+      },
+      {
+        "@pid": "l/DmitriLoguinov",
+        "text": "Dmitri Loguinov"
+      }
+    ],
+    "year": "2004",
+    "doi": "10.1145/1015467.1015501"
+  },
+  {
+    "title": "Proceedings of the ACM SIGCOMM 2004 Conference on Applications, Technologies, Architectures, and Protocols for Computer Communication, August 30 - September 3, 2004, Portland, Oregon, USA",
+    "authors": [
+      {
+        "@pid": "58/6723",
+        "text": "Raj Yavatkar"
+      },
+      {
+        "@pid": "z/EllenWZegura",
+        "text": "Ellen W. Zegura"
+      },
+      {
+        "@pid": "r/JenniferRexford",
+        "text": "Jennifer Rexford"
+      }
+    ],
+    "year": "2004",
+    "doi": "10.1145/1015467"
+  }
+]

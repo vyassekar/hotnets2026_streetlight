@@ -1,0 +1,2147 @@
+[
+  {
+    "title": "Privacy-Aware Infrastructure for Managing Personal Data.",
+    "authors": [
+      {
+        "@pid": "173/6000",
+        "text": "Yousef Amar"
+      },
+      {
+        "@pid": "33/5454-1",
+        "text": "Hamed Haddadi 0001"
+      },
+      {
+        "@pid": "28/5155",
+        "text": "Richard Mortier"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2959054"
+  },
+  {
+    "title": "SNAP: Stateful Network-Wide Abstractions for Packet Processing.",
+    "authors": [
+      {
+        "@pid": "173/5006",
+        "text": "Mina Tahmasbi Arashloo"
+      },
+      {
+        "@pid": "04/7891",
+        "text": "Yaron Koral"
+      },
+      {
+        "@pid": "06/4387",
+        "text": "Michael Greenberg 0002"
+      },
+      {
+        "@pid": "r/JenniferRexford",
+        "text": "Jennifer Rexford"
+      },
+      {
+        "@pid": "53/5714-1",
+        "text": "David Walker 0001"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2934892"
+  },
+  {
+    "title": "Taking the Blame Game out of Data Centers Operations with NetPoirot.",
+    "authors": [
+      {
+        "@pid": "126/1063",
+        "text": "Behnaz Arzani"
+      },
+      {
+        "@pid": "62/306",
+        "text": "Selim Ciraci"
+      },
+      {
+        "@pid": "75/3108",
+        "text": "Boon Thau Loo"
+      },
+      {
+        "@pid": "s/AssafSchuster",
+        "text": "Assaf Schuster"
+      },
+      {
+        "@pid": "151/3220",
+        "text": "Geoff Outhred"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2934884"
+  },
+  {
+    "title": "Modeling Native Software Components as Virtual Network Functions.",
+    "authors": [
+      {
+        "@pid": "58/874",
+        "text": "Mario Baldi"
+      },
+      {
+        "@pid": "163/5447",
+        "text": "Roberto Bonafiglia"
+      },
+      {
+        "@pid": "49/1360",
+        "text": "Fulvio Risso"
+      },
+      {
+        "@pid": "155/9504",
+        "text": "Amedeo Sapio"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2959069"
+  },
+  {
+    "title": "Don&apos;t Mind the Gap: Bridging Network-wide Objectives and Device-level Configurations.",
+    "authors": [
+      {
+        "@pid": "161/6041",
+        "text": "Ryan Beckett"
+      },
+      {
+        "@pid": "81/6327",
+        "text": "Ratul Mahajan"
+      },
+      {
+        "@pid": "93/4679",
+        "text": "Todd D. Millstein"
+      },
+      {
+        "@pid": "p/JPadhye",
+        "text": "Jitendra Padhye"
+      },
+      {
+        "@pid": "53/5714-1",
+        "text": "David Walker 0001"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2934909"
+  },
+  {
+    "title": "A Transparent Highway for inter-Virtual Network Function Communication with Open vSwitch.",
+    "authors": [
+      {
+        "@pid": "184/0426",
+        "text": "Mauricio V\u00e1squez Bernal"
+      },
+      {
+        "@pid": "142/4849",
+        "text": "Ivano Cerrato"
+      },
+      {
+        "@pid": "49/1360",
+        "text": "Fulvio Risso"
+      },
+      {
+        "@pid": "170/6849",
+        "text": "David Verbeiren"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2959068"
+  },
+  {
+    "title": "OpenBox: A Software-Defined Framework for Developing, Deploying, and Managing Network Functions.",
+    "authors": [
+      {
+        "@pid": "b/ABremlerBarr",
+        "text": "Anat Bremler-Barr"
+      },
+      {
+        "@pid": "08/9995",
+        "text": "Yotam Harchol"
+      },
+      {
+        "@pid": "97/2867",
+        "text": "David Hay"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2934875"
+  },
+  {
+    "title": "TafLoc: Time-adaptive and Fine-grained Device-free Localization with Little Cost.",
+    "authors": [
+      {
+        "@pid": "146/7897",
+        "text": "Liqiong Chang"
+      },
+      {
+        "@pid": "75/198-1",
+        "text": "Jie Xiong 0001"
+      },
+      {
+        "@pid": "95/10521",
+        "text": "Xiaojiang Chen"
+      },
+      {
+        "@pid": "65/4124-3",
+        "text": "Ju Wang 0003"
+      },
+      {
+        "@pid": "05/3941",
+        "text": "Junhao Hu"
+      },
+      {
+        "@pid": "80/3909",
+        "text": "Dingyi Fang"
+      },
+      {
+        "@pid": "35/7092-56",
+        "text": "Wei Wang 0056"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2959051"
+  },
+  {
+    "title": "ARTEMIS: Real-Time Detection and Automatic Mitigation for BGP Prefix Hijacking.",
+    "authors": [
+      {
+        "@pid": "184/0551",
+        "text": "Gavriil Chaviaras"
+      },
+      {
+        "@pid": "159/4596",
+        "text": "Petros Gigis"
+      },
+      {
+        "@pid": "128/5106",
+        "text": "Pavlos Sermpezis"
+      },
+      {
+        "@pid": "88/3080",
+        "text": "Xenofontas A. Dimitropoulos"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2959078"
+  },
+  {
+    "title": "Scheduling Mix-flows in Commodity Datacenters with Karuna.",
+    "authors": [
+      {
+        "@pid": "c/LiChen8",
+        "text": "Li Chen 0008"
+      },
+      {
+        "@pid": "c/KaiChen5",
+        "text": "Kai Chen 0005"
+      },
+      {
+        "@pid": "45/661-1",
+        "text": "Wei Bai 0001"
+      },
+      {
+        "@pid": "37/8397",
+        "text": "Mohammad Alizadeh"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2934888"
+  },
+  {
+    "title": "The Good, the Bad, and the Differences: Better Network Diagnostics with Differential Provenance.",
+    "authors": [
+      {
+        "@pid": "59/146-1",
+        "text": "Ang Chen 0001"
+      },
+      {
+        "@pid": "56/1428",
+        "text": "Yang Wu"
+      },
+      {
+        "@pid": "60/4358",
+        "text": "Andreas Haeberlen"
+      },
+      {
+        "@pid": "72/1077",
+        "text": "Wenchao Zhou"
+      },
+      {
+        "@pid": "75/3108",
+        "text": "Boon Thau Loo"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2934910"
+  },
+  {
+    "title": "Application-specific Acceleration Framework for Mobile Applications.",
+    "authors": [
+      {
+        "@pid": "162/5250",
+        "text": "Byungkwon Choi"
+      },
+      {
+        "@pid": "82/5577",
+        "text": "Jeongmin Kim"
+      },
+      {
+        "@pid": "12/5388",
+        "text": "Dongsu Han"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2959049"
+  },
+  {
+    "title": "Jumpstarting BGP Security with Path-End Validation.",
+    "authors": [
+      {
+        "@pid": "69/3629",
+        "text": "Avichai Cohen"
+      },
+      {
+        "@pid": "84/7357",
+        "text": "Yossi Gilad"
+      },
+      {
+        "@pid": "62/3150",
+        "text": "Amir Herzberg"
+      },
+      {
+        "@pid": "15/5634",
+        "text": "Michael Schapira"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2934883"
+  },
+  {
+    "title": "Virtualized Congestion Control.",
+    "authors": [
+      {
+        "@pid": "136/0927",
+        "text": "Bryce W. Cronkite-Ratcliff"
+      },
+      {
+        "@pid": "56/4995",
+        "text": "Aran Bergman"
+      },
+      {
+        "@pid": "183/0710",
+        "text": "Shay Vargaftik"
+      },
+      {
+        "@pid": "184/0444",
+        "text": "Madhusudhan Ravi"
+      },
+      {
+        "@pid": "m/NickMcKeown",
+        "text": "Nick McKeown"
+      },
+      {
+        "@pid": "36/5720",
+        "text": "Ittai Abraham"
+      },
+      {
+        "@pid": "68/2276",
+        "text": "Isaac Keslassy"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2934889"
+  },
+  {
+    "title": "Roaming Edge vNFs using Glasgow Network Functions.",
+    "authors": [
+      {
+        "@pid": "154/8209",
+        "text": "Richard Cziva"
+      },
+      {
+        "@pid": "139/1448",
+        "text": "Simon Jouet"
+      },
+      {
+        "@pid": "49/1051",
+        "text": "Dimitrios P. Pezaros"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2959067"
+  },
+  {
+    "title": "A First Look into Transnational Routing Detours.",
+    "authors": [
+      {
+        "@pid": "126/2313",
+        "text": "Anne Edmundson"
+      },
+      {
+        "@pid": "24/973",
+        "text": "Roya Ensafi"
+      },
+      {
+        "@pid": "87/840",
+        "text": "Nick Feamster"
+      },
+      {
+        "@pid": "r/JenniferRexford",
+        "text": "Jennifer Rexford"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2959081"
+  },
+  {
+    "title": "Efficient Remapping of Internet Routing Events.",
+    "authors": [
+      {
+        "@pid": "119/6754",
+        "text": "Elverton C. Fazzion"
+      },
+      {
+        "@pid": "80/186",
+        "text": "\u00cdtalo Cunha"
+      },
+      {
+        "@pid": "n/DorgivalOlavoGuedesNeto",
+        "text": "Dorgival O. Guedes"
+      },
+      {
+        "@pid": "m/WagnerMeiraJr",
+        "text": "Wagner Meira Jr."
+      },
+      {
+        "@pid": "64/4885",
+        "text": "Renata Teixeira"
+      },
+      {
+        "@pid": "05/226",
+        "text": "Darryl Veitch"
+      },
+      {
+        "@pid": "98/739",
+        "text": "Christophe Diot"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2959052"
+  },
+  {
+    "title": "Horse: towards an SDN traffic dynamics simulator for large scale networks.",
+    "authors": [
+      {
+        "@pid": "157/3032",
+        "text": "Eder Le\u00e3o Fernandes"
+      },
+      {
+        "@pid": "00/4948",
+        "text": "Gianni Antichi"
+      },
+      {
+        "@pid": "99/11343",
+        "text": "Ignacio Castro"
+      },
+      {
+        "@pid": "87/6218",
+        "text": "Steve Uhlig"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2959082"
+  },
+  {
+    "title": "An Internet-Wide Analysis of Traffic Policing.",
+    "authors": [
+      {
+        "@pid": "62/10521",
+        "text": "Tobias Flach"
+      },
+      {
+        "@pid": "57/7540",
+        "text": "Pavlos Papageorge"
+      },
+      {
+        "@pid": "12/6664",
+        "text": "Andreas Terzis"
+      },
+      {
+        "@pid": "41/7401",
+        "text": "Luis Pedrosa"
+      },
+      {
+        "@pid": "85/8634",
+        "text": "Yuchung Cheng"
+      },
+      {
+        "@pid": "374/8548",
+        "text": "Tayeb A Karim"
+      },
+      {
+        "@pid": "66/2080",
+        "text": "Ethan Katz-Bassett"
+      },
+      {
+        "@pid": "g/RameshGovindan",
+        "text": "Ramesh Govindan"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2934873"
+  },
+  {
+    "title": "Mininet-WiFi: A Platform for Hybrid Physical-Virtual Software-Defined Wireless Networking Research.",
+    "authors": [
+      {
+        "@pid": "170/5555",
+        "text": "Ramon dos Reis Fontes"
+      },
+      {
+        "@pid": "70/2654",
+        "text": "Christian Esteve Rothenberg"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2959070"
+  },
+  {
+    "title": "Capture and Replay: Reproducible Network Experiments in Mininet.",
+    "authors": [
+      {
+        "@pid": "150/5452",
+        "text": "Alexander Fr\u00f6mmgen"
+      },
+      {
+        "@pid": "156/5430",
+        "text": "Denny Stohr"
+      },
+      {
+        "@pid": "184/0259",
+        "text": "Jan Fornoff"
+      },
+      {
+        "@pid": "e/WEffelsberg",
+        "text": "Wolfgang Effelsberg"
+      },
+      {
+        "@pid": "b/APBuchmann",
+        "text": "Alejandro P. Buchmann"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2959076"
+  },
+  {
+    "title": "FAST: A Simple Programming Abstraction for Complex State-Dependent SDN Programming.",
+    "authors": [
+      {
+        "@pid": "12/4000-1",
+        "text": "Kai Gao 0001"
+      },
+      {
+        "@pid": "30/433",
+        "text": "Chen Gu"
+      },
+      {
+        "@pid": "77/7791",
+        "text": "Qiao Xiang"
+      },
+      {
+        "@pid": "y/YangRichardYang",
+        "text": "Yang Richard Yang"
+      },
+      {
+        "@pid": "79/3662",
+        "text": "Jun Bi"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2960424"
+  },
+  {
+    "title": "Fast Control Plane Analysis Using an Abstract Representation.",
+    "authors": [
+      {
+        "@pid": "07/9556",
+        "text": "Aaron Gember-Jacobson"
+      },
+      {
+        "@pid": "44/8262",
+        "text": "Raajay Viswanathan"
+      },
+      {
+        "@pid": "a/AdityaAkella",
+        "text": "Aditya Akella"
+      },
+      {
+        "@pid": "81/6327",
+        "text": "Ratul Mahajan"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2934876"
+  },
+  {
+    "title": "ProjecToR: Agile Reconfigurable Data Center Interconnect.",
+    "authors": [
+      {
+        "@pid": "37/1704",
+        "text": "Monia Ghobadi"
+      },
+      {
+        "@pid": "81/6327",
+        "text": "Ratul Mahajan"
+      },
+      {
+        "@pid": "14/877",
+        "text": "Amar Phanishayee"
+      },
+      {
+        "@pid": "48/3493",
+        "text": "Nikhil R. Devanur"
+      },
+      {
+        "@pid": "54/1978",
+        "text": "Janardhan Kulkarni"
+      },
+      {
+        "@pid": "60/11151",
+        "text": "Gireeja Ranade"
+      },
+      {
+        "@pid": "184/0464",
+        "text": "Pierre-Alexandre Blanche"
+      },
+      {
+        "@pid": "19/7911",
+        "text": "Houman Rastegarfar"
+      },
+      {
+        "@pid": "80/3204",
+        "text": "Madeleine Glick"
+      },
+      {
+        "@pid": "39/367",
+        "text": "Daniel C. Kilper"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2934911"
+  },
+  {
+    "title": "Cases for Including a Reference Monitor to SDN.",
+    "authors": [
+      {
+        "@pid": "156/0162",
+        "text": "Dimitrios Gkounis"
+      },
+      {
+        "@pid": "27/6182",
+        "text": "Felix Klaedtke"
+      },
+      {
+        "@pid": "81/8239",
+        "text": "Roberto Bifulco"
+      },
+      {
+        "@pid": "36/1531",
+        "text": "Ghassan O. Karame"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2959066"
+  },
+  {
+    "title": "Evolve or Die: High-Availability Design Principles Drawn from Googles Network Infrastructure.",
+    "authors": [
+      {
+        "@pid": "g/RameshGovindan",
+        "text": "Ramesh Govindan"
+      },
+      {
+        "@pid": "138/3651",
+        "text": "Ina Minei"
+      },
+      {
+        "@pid": "10/4018",
+        "text": "Mahesh Kallahalla"
+      },
+      {
+        "@pid": "50/10924",
+        "text": "Bikash Koley"
+      },
+      {
+        "@pid": "v/AminVahdat",
+        "text": "Amin Vahdat"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2934891"
+  },
+  {
+    "title": "RDMA over Commodity Ethernet at Scale.",
+    "authors": [
+      {
+        "@pid": "95/4962",
+        "text": "Chuanxiong Guo"
+      },
+      {
+        "@pid": "96/1582",
+        "text": "Haitao Wu"
+      },
+      {
+        "@pid": "47/1210",
+        "text": "Zhong Deng"
+      },
+      {
+        "@pid": "132/8936",
+        "text": "Gaurav Soni"
+      },
+      {
+        "@pid": "184/0340",
+        "text": "Jianxi Ye"
+      },
+      {
+        "@pid": "p/JPadhye",
+        "text": "Jitu Padhye"
+      },
+      {
+        "@pid": "09/5333",
+        "text": "Marina Lipshteyn"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2934908"
+  },
+  {
+    "title": "Real-time Distributed MIMO Systems.",
+    "authors": [
+      {
+        "@pid": "148/1935",
+        "text": "Ezzeldin Hamed"
+      },
+      {
+        "@pid": "54/75",
+        "text": "Hariharan Rahul"
+      },
+      {
+        "@pid": "166/6973",
+        "text": "Mohammed A. Abdelghany"
+      },
+      {
+        "@pid": "k/DinaKatabi",
+        "text": "Dina Katabi"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2934905"
+  },
+  {
+    "title": "Off-the-Shelf Software-defined Wi-Fi Networks.",
+    "authors": [
+      {
+        "@pid": "34/9081",
+        "text": "Seppo H\u00e4t\u00f6nen"
+      },
+      {
+        "@pid": "78/473",
+        "text": "Petri Savolainen"
+      },
+      {
+        "@pid": "43/1348",
+        "text": "Ashwin Rao"
+      },
+      {
+        "@pid": "24/6842",
+        "text": "Hannu Flinck"
+      },
+      {
+        "@pid": "66/5629",
+        "text": "Sasu Tarkoma"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2959071"
+  },
+  {
+    "title": "AC/DC TCP: Virtual Congestion Control Enforcement for Datacenter Networks.",
+    "authors": [
+      {
+        "@pid": "95/1050",
+        "text": "Keqiang He"
+      },
+      {
+        "@pid": "10/6034",
+        "text": "Eric Rozner"
+      },
+      {
+        "@pid": "29/42",
+        "text": "Kanak Agarwal 0001"
+      },
+      {
+        "@pid": "15/4208-1",
+        "text": "Yu (Jason) Gu"
+      },
+      {
+        "@pid": "02/7018",
+        "text": "Wes Felter"
+      },
+      {
+        "@pid": "c/JohnBCarter",
+        "text": "John B. Carter"
+      },
+      {
+        "@pid": "a/AdityaAkella",
+        "text": "Aditya Akella"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2934903"
+  },
+  {
+    "title": "Braidio: An Integrated Active-Passive Radio for Mobile Devices with Asymmetric Energy Budgets.",
+    "authors": [
+      {
+        "@pid": "96/3740-3",
+        "text": "Pan Hu 0003"
+      },
+      {
+        "@pid": "33/4816",
+        "text": "Pengyu Zhang"
+      },
+      {
+        "@pid": "83/9890",
+        "text": "Mohammad Rostami"
+      },
+      {
+        "@pid": "g/DeepakGanesan",
+        "text": "Deepak Ganesan"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2934902"
+  },
+  {
+    "title": "Inter-Technology Backscatter: Towards Internet Connectivity for Implanted Devices.",
+    "authors": [
+      {
+        "@pid": "179/4839",
+        "text": "Vikram Iyer"
+      },
+      {
+        "@pid": "132/8491",
+        "text": "Vamsi Talla"
+      },
+      {
+        "@pid": "149/9282",
+        "text": "Bryce Kellogg"
+      },
+      {
+        "@pid": "63/3113",
+        "text": "Shyamnath Gollakota"
+      },
+      {
+        "@pid": "s/JoshuaRSmith",
+        "text": "Joshua R. Smith 0001"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2934894"
+  },
+  {
+    "title": "Dynamic Pricing and Traffic Engineering for Timely Inter-Datacenter Transfers.",
+    "authors": [
+      {
+        "@pid": "95/8329",
+        "text": "Virajith Jalaparti"
+      },
+      {
+        "@pid": "118/7155",
+        "text": "Ivan Bliznets"
+      },
+      {
+        "@pid": "k/SrikanthKandula",
+        "text": "Srikanth Kandula"
+      },
+      {
+        "@pid": "09/6191",
+        "text": "Brendan Lucier"
+      },
+      {
+        "@pid": "65/5280",
+        "text": "Ishai Menache"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2934893"
+  },
+  {
+    "title": "A Longitudinal Analysis of .i2p Leakage in the Public DNS Infrastructure.",
+    "authors": [
+      {
+        "@pid": "121/3719-1",
+        "text": "Seong Hoon Jeong 0001"
+      },
+      {
+        "@pid": "45/9975",
+        "text": "Ah Reum Kang"
+      },
+      {
+        "@pid": "69/4977",
+        "text": "Joongheon Kim"
+      },
+      {
+        "@pid": "82/7427",
+        "text": "Huy Kang Kim"
+      },
+      {
+        "@pid": "70/2832",
+        "text": "Aziz Mohaisen"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2960423"
+  },
+  {
+    "title": "Via: Improving Internet Telephony Call Quality Using Predictive Relay Selection.",
+    "authors": [
+      {
+        "@pid": "49/8398",
+        "text": "Junchen Jiang"
+      },
+      {
+        "@pid": "177/2107",
+        "text": "Rajdeep Das"
+      },
+      {
+        "@pid": "08/5351",
+        "text": "Ganesh Ananthanarayanan"
+      },
+      {
+        "@pid": "c/PhilipAChou",
+        "text": "Philip A. Chou"
+      },
+      {
+        "@pid": "p/VenkataNPadmanabhan",
+        "text": "Venkat N. Padmanabhan"
+      },
+      {
+        "@pid": "45/4044",
+        "text": "Vyas Sekar"
+      },
+      {
+        "@pid": "184/0158",
+        "text": "Esbjorn Dominique"
+      },
+      {
+        "@pid": "184/0412",
+        "text": "Marcin Goliszewski"
+      },
+      {
+        "@pid": "184/0495",
+        "text": "Dalibor Kukoleca"
+      },
+      {
+        "@pid": "70/1935",
+        "text": "Renat Vafin"
+      },
+      {
+        "@pid": "z/HuiZhang1",
+        "text": "Hui Zhang 0001"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2934907"
+  },
+  {
+    "title": "WebPerf: Evaluating What-If Scenarios for Cloud-hosted Web Applications.",
+    "authors": [
+      {
+        "@pid": "01/7909",
+        "text": "Yurong Jiang"
+      },
+      {
+        "@pid": "22/4453",
+        "text": "Lenin Ravindranath Sivalingam"
+      },
+      {
+        "@pid": "85/6293",
+        "text": "Suman Nath"
+      },
+      {
+        "@pid": "g/RameshGovindan",
+        "text": "Ramesh Govindan"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2934882"
+  },
+  {
+    "title": "Optimizing Bulk Transfers with Software-Defined Optical WAN.",
+    "authors": [
+      {
+        "@pid": "68/3340-8",
+        "text": "Xin Jin 0008"
+      },
+      {
+        "@pid": "14/9145",
+        "text": "Yiran Li"
+      },
+      {
+        "@pid": "63/512",
+        "text": "Da Wei"
+      },
+      {
+        "@pid": "70/9659",
+        "text": "Siming Li"
+      },
+      {
+        "@pid": "g/JieGao",
+        "text": "Jie Gao 0001"
+      },
+      {
+        "@pid": "19/360",
+        "text": "Lei Xu"
+      },
+      {
+        "@pid": "43/417",
+        "text": "Guangzhi Li"
+      },
+      {
+        "@pid": "32/1213-5",
+        "text": "Wei Xu 0005"
+      },
+      {
+        "@pid": "r/JenniferRexford",
+        "text": "Jennifer Rexford"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2934904"
+  },
+  {
+    "title": "High speed packet forwarding compiled from protocol independent data plane specifications.",
+    "authors": [
+      {
+        "@pid": "78/8261",
+        "text": "S\u00e1ndor Laki"
+      },
+      {
+        "@pid": "24/7577",
+        "text": "D\u00e1niel Horp\u00e1csi"
+      },
+      {
+        "@pid": "132/6357",
+        "text": "Peter V\u00f6r\u00f6s"
+      },
+      {
+        "@pid": "80/2301",
+        "text": "R\u00f3bert Kitlei"
+      },
+      {
+        "@pid": "136/6732",
+        "text": "D\u00e1niel Lesk\u00f3"
+      },
+      {
+        "@pid": "86/6309",
+        "text": "M\u00e1t\u00e9 Tejfel"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2959080"
+  },
+  {
+    "title": "Globally Synchronized Time via Datacenter Networks.",
+    "authors": [
+      {
+        "@pid": "121/1847",
+        "text": "Ki Suh Lee"
+      },
+      {
+        "@pid": "67/1771-9",
+        "text": "Han Wang 0009"
+      },
+      {
+        "@pid": "139/9079",
+        "text": "Vishal Shrivastav"
+      },
+      {
+        "@pid": "w/HakimWeatherspoon",
+        "text": "Hakim Weatherspoon"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2934885"
+  },
+  {
+    "title": "Modular SDN Compiler Design with Intermediate Representation.",
+    "authors": [
+      {
+        "@pid": "17/5705-11",
+        "text": "Hao Li 0011"
+      },
+      {
+        "@pid": "62/921",
+        "text": "Chengchen Hu"
+      },
+      {
+        "@pid": "21/1048-11",
+        "text": "Peng Zhang 0011"
+      },
+      {
+        "@pid": "70/1741-2",
+        "text": "Lei Xie 0002"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2959061"
+  },
+  {
+    "title": "Performance Evaluation of Locator/Identifier Separation Protocol through RIPE Atlas.",
+    "authors": [
+      {
+        "@pid": "61/500-35",
+        "text": "Yue Li 0035"
+      },
+      {
+        "@pid": "70/1735",
+        "text": "Luigi Iannone"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2959050"
+  },
+  {
+    "title": "ClickNP: Highly flexible and High-performance Network Processing with Reconfigurable Hardware.",
+    "authors": [
+      {
+        "@pid": "122/5219",
+        "text": "Bojie Li"
+      },
+      {
+        "@pid": "42/5784-2",
+        "text": "Kun Tan 0002"
+      },
+      {
+        "@pid": "87/10888",
+        "text": "Layong Larry Luo"
+      },
+      {
+        "@pid": "16/10885",
+        "text": "Yanqing Peng"
+      },
+      {
+        "@pid": "184/0288",
+        "text": "Renqian Luo"
+      },
+      {
+        "@pid": "88/9033",
+        "text": "Ningyi Xu"
+      },
+      {
+        "@pid": "57/4569",
+        "text": "Yongqiang Xiong"
+      },
+      {
+        "@pid": "76/185-5",
+        "text": "Peng Cheng 0005"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2934897"
+  },
+  {
+    "title": "Best Effort Task Scheduling for Data Parallel Jobs.",
+    "authors": [
+      {
+        "@pid": "90/10939-3",
+        "text": "Ziyang Li 0003"
+      },
+      {
+        "@pid": "76/5416-3",
+        "text": "Yiming Zhang 0003"
+      },
+      {
+        "@pid": "171/1065",
+        "text": "Yunxiang Zhao"
+      },
+      {
+        "@pid": "42/2857-1",
+        "text": "Yuxing Peng 0001"
+      },
+      {
+        "@pid": "254/0830-1",
+        "text": "Dongsheng Li 0001"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2959047"
+  },
+  {
+    "title": "Source Address Validation in Software Defined Networks.",
+    "authors": [
+      {
+        "@pid": "04/10609",
+        "text": "Bingyang Liu"
+      },
+      {
+        "@pid": "79/3662",
+        "text": "Jun Bi"
+      },
+      {
+        "@pid": "36/2728-8",
+        "text": "Yu Zhou 0008"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2960425"
+  },
+  {
+    "title": "One Sketch to Rule Them All: Rethinking Network Flow Monitoring with UnivMon.",
+    "authors": [
+      {
+        "@pid": "166/6255",
+        "text": "Zaoxing Liu"
+      },
+      {
+        "@pid": "184/0200",
+        "text": "Antonis Manousis"
+      },
+      {
+        "@pid": "140/7179",
+        "text": "Gregory Vorsanger"
+      },
+      {
+        "@pid": "45/4044",
+        "text": "Vyas Sekar"
+      },
+      {
+        "@pid": "14/4758",
+        "text": "Vladimir Braverman"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2934906"
+  },
+  {
+    "title": "2DFQ: Two-Dimensional Fair Queuing for Multi-Tenant Cloud Services.",
+    "authors": [
+      {
+        "@pid": "154/0937",
+        "text": "Jonathan Mace"
+      },
+      {
+        "@pid": "b/PeterBodik",
+        "text": "Peter Bod\u00edk"
+      },
+      {
+        "@pid": "95/6578",
+        "text": "Madanlal Musuvathi"
+      },
+      {
+        "@pid": "f/RFonseca",
+        "text": "Rodrigo Fonseca"
+      },
+      {
+        "@pid": "51/1895",
+        "text": "Krishnan Varadarajan"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2934878"
+  },
+  {
+    "title": "The Deforestation of L2.",
+    "authors": [
+      {
+        "@pid": "134/3944",
+        "text": "James Murphy McCauley"
+      },
+      {
+        "@pid": "16/4442",
+        "text": "Mingjie Zhao"
+      },
+      {
+        "@pid": "160/4449",
+        "text": "Ethan J. Jackson"
+      },
+      {
+        "@pid": "22/3604",
+        "text": "Barath Raghavan"
+      },
+      {
+        "@pid": "68/5579",
+        "text": "Sylvia Ratnasamy"
+      },
+      {
+        "@pid": "34/5593",
+        "text": "Scott Shenker"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2934877"
+  },
+  {
+    "title": "Dataplane Specialization for High-performance OpenFlow Software Switching.",
+    "authors": [
+      {
+        "@pid": "38/1117",
+        "text": "L\u00e1szl\u00f3 Moln\u00e1r"
+      },
+      {
+        "@pid": "121/4115",
+        "text": "Gergely Pongr\u00e1cz"
+      },
+      {
+        "@pid": "50/870",
+        "text": "G\u00e1bor Enyedi"
+      },
+      {
+        "@pid": "75/4853",
+        "text": "Zolt\u00e1n Lajos Kis"
+      },
+      {
+        "@pid": "90/10890",
+        "text": "Levente Csikor"
+      },
+      {
+        "@pid": "11/5322",
+        "text": "Ferenc Juh\u00e1sz"
+      },
+      {
+        "@pid": "43/3942",
+        "text": "Attila Kor\u00f6si"
+      },
+      {
+        "@pid": "45/5812",
+        "text": "G\u00e1bor R\u00e9tv\u00e1ri"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2934887"
+  },
+  {
+    "title": "Trumpet: Timely and Precise Triggers in Data Centers.",
+    "authors": [
+      {
+        "@pid": "134/3932",
+        "text": "Masoud Moshref"
+      },
+      {
+        "@pid": "89/6345",
+        "text": "Minlan Yu"
+      },
+      {
+        "@pid": "g/RameshGovindan",
+        "text": "Ramesh Govindan"
+      },
+      {
+        "@pid": "v/AminVahdat",
+        "text": "Amin Vahdat"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2934879"
+  },
+  {
+    "title": "NUMFabric: Fast and Flexible Bandwidth Allocation in Datacenters.",
+    "authors": [
+      {
+        "@pid": "75/3719",
+        "text": "Kanthi Nagaraj"
+      },
+      {
+        "@pid": "52/10159",
+        "text": "Dinesh Bharadia"
+      },
+      {
+        "@pid": "150/3252",
+        "text": "Hongzi Mao"
+      },
+      {
+        "@pid": "85/8366",
+        "text": "Sandeep Chinchali"
+      },
+      {
+        "@pid": "37/8397",
+        "text": "Mohammad Alizadeh"
+      },
+      {
+        "@pid": "50/1133",
+        "text": "Sachin Katti"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2934890"
+  },
+  {
+    "title": "MACSAD: Multi-Architecture Compiler System for Abstract Dataplanes (aka Partnering P4 with ODP).",
+    "authors": [
+      {
+        "@pid": "184/0337",
+        "text": "P. Gyanesh Patra"
+      },
+      {
+        "@pid": "70/2654",
+        "text": "Christian Esteve Rothenberg"
+      },
+      {
+        "@pid": "121/4115",
+        "text": "Gergely Pongr\u00e1cz"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2959077"
+  },
+  {
+    "title": "Taming the Flow Table Overflow in OpenFlow Switch.",
+    "authors": [
+      {
+        "@pid": "161/4726",
+        "text": "Siyi Qiao"
+      },
+      {
+        "@pid": "62/921",
+        "text": "Chengchen Hu"
+      },
+      {
+        "@pid": "45/503",
+        "text": "Xiaohong Guan"
+      },
+      {
+        "@pid": "128/5225",
+        "text": "Jianhua Zou"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2959063"
+  },
+  {
+    "title": "Multi-Domain Orchestration across RAN and Transport for 5G.",
+    "authors": [
+      {
+        "@pid": "00/1684",
+        "text": "Ahmad Rostami"
+      },
+      {
+        "@pid": "138/4583",
+        "text": "Peter \u00d6hl\u00e9n"
+      },
+      {
+        "@pid": "74/9386",
+        "text": "Mateus Augusto Silva Santos"
+      },
+      {
+        "@pid": "184/0480",
+        "text": "Allan Vidal"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2959073"
+  },
+  {
+    "title": "PISCES: A Programmable, Protocol-Independent Software Switch.",
+    "authors": [
+      {
+        "@pid": "73/6941-1",
+        "text": "Muhammad Shahbaz 0001"
+      },
+      {
+        "@pid": "117/9344",
+        "text": "Sean Choi"
+      },
+      {
+        "@pid": "42/4891",
+        "text": "Ben Pfaff"
+      },
+      {
+        "@pid": "55/4381",
+        "text": "Changhoon Kim"
+      },
+      {
+        "@pid": "87/840",
+        "text": "Nick Feamster"
+      },
+      {
+        "@pid": "m/NickMcKeown",
+        "text": "Nick McKeown"
+      },
+      {
+        "@pid": "r/JenniferRexford",
+        "text": "Jennifer Rexford"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2934886"
+  },
+  {
+    "title": "Towards Transiently Secure Updates in Asynchronous SDNs.",
+    "authors": [
+      {
+        "@pid": "164/7983",
+        "text": "Apoorv Shukla"
+      },
+      {
+        "@pid": "58/3289-1",
+        "text": "Stefan Schmid 0001"
+      },
+      {
+        "@pid": "f/AnjaFeldmann",
+        "text": "Anja Feldmann"
+      },
+      {
+        "@pid": "91/11237",
+        "text": "Arne Ludwig"
+      },
+      {
+        "@pid": "173/5210",
+        "text": "Szymon Dudycz"
+      },
+      {
+        "@pid": "184/0146",
+        "text": "Andre Schuetze"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2959083"
+  },
+  {
+    "title": "Named Data Networking Based Smart Home Lighting.",
+    "authors": [
+      {
+        "@pid": "183/6222",
+        "text": "Upeka De Silva"
+      },
+      {
+        "@pid": "67/10474",
+        "text": "Adisorn Lertsinsrubtavee"
+      },
+      {
+        "@pid": "06/2896",
+        "text": "Arjuna Sathiaseelan"
+      },
+      {
+        "@pid": "75/4141",
+        "text": "Kanchana Kanchanasut"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2959055"
+  },
+  {
+    "title": "PathCache: A Path Prediction Toolkit.",
+    "authors": [
+      {
+        "@pid": "180/5453",
+        "text": "Rachee Singh"
+      },
+      {
+        "@pid": "52/2893",
+        "text": "Phillipa Gill"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2959053"
+  },
+  {
+    "title": "Packet Transactions: High-Level Programming for Line-Rate Switches.",
+    "authors": [
+      {
+        "@pid": "123/2342",
+        "text": "Anirudh Sivaraman"
+      },
+      {
+        "@pid": "16/4915",
+        "text": "Alvin Cheung"
+      },
+      {
+        "@pid": "b/MihaiBudiu",
+        "text": "Mihai Budiu"
+      },
+      {
+        "@pid": "55/4381",
+        "text": "Changhoon Kim"
+      },
+      {
+        "@pid": "37/8397",
+        "text": "Mohammad Alizadeh"
+      },
+      {
+        "@pid": "b/HariBalakrishnan",
+        "text": "Hari Balakrishnan"
+      },
+      {
+        "@pid": "v/GeorgeVarghese",
+        "text": "George Varghese"
+      },
+      {
+        "@pid": "m/NickMcKeown",
+        "text": "Nick McKeown"
+      },
+      {
+        "@pid": "173/5213",
+        "text": "Steve Licking"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2934900"
+  },
+  {
+    "title": "Programmable Packet Scheduling at Line Rate.",
+    "authors": [
+      {
+        "@pid": "123/2342",
+        "text": "Anirudh Sivaraman"
+      },
+      {
+        "@pid": "129/7647",
+        "text": "Suvinay Subramanian"
+      },
+      {
+        "@pid": "37/8397",
+        "text": "Mohammad Alizadeh"
+      },
+      {
+        "@pid": "172/8896",
+        "text": "Sharad Chole"
+      },
+      {
+        "@pid": "96/3601",
+        "text": "Shang-Tse Chuang"
+      },
+      {
+        "@pid": "26/5751",
+        "text": "Anurag Agrawal"
+      },
+      {
+        "@pid": "b/HariBalakrishnan",
+        "text": "Hari Balakrishnan"
+      },
+      {
+        "@pid": "139/4063",
+        "text": "Tom Edsall"
+      },
+      {
+        "@pid": "50/1133",
+        "text": "Sachin Katti"
+      },
+      {
+        "@pid": "m/NickMcKeown",
+        "text": "Nick McKeown"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2934899"
+  },
+  {
+    "title": "SymNet: Scalable symbolic execution for modern networks.",
+    "authors": [
+      {
+        "@pid": "161/0094",
+        "text": "Radu Stoenescu"
+      },
+      {
+        "@pid": "49/9867",
+        "text": "Matei Popovici"
+      },
+      {
+        "@pid": "26/4057",
+        "text": "Lorina Negreanu"
+      },
+      {
+        "@pid": "62/2645",
+        "text": "Costin Raiciu"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2934881"
+  },
+  {
+    "title": "A 60Gbps DPI Prototype based on Memory-Centric FPGA.",
+    "authors": [
+      {
+        "@pid": "15/2098",
+        "text": "Jinshu Su"
+      },
+      {
+        "@pid": "31/9980",
+        "text": "Shuhui Chen"
+      },
+      {
+        "@pid": "96/9826-3",
+        "text": "Biao Han 0003"
+      },
+      {
+        "@pid": "130/3018",
+        "text": "Chengcheng Xu"
+      },
+      {
+        "@pid": "10/5630-76",
+        "text": "Xin Wang 0076"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2959079"
+  },
+  {
+    "title": "SLA-NFV: an SLA-aware High Performance Framework for Network Function Virtualization.",
+    "authors": [
+      {
+        "@pid": "01/6072-5",
+        "text": "Chen Sun 0005"
+      },
+      {
+        "@pid": "79/3662",
+        "text": "Jun Bi"
+      },
+      {
+        "@pid": "116/8571",
+        "text": "Zhilong Zheng"
+      },
+      {
+        "@pid": "02/2870",
+        "text": "Hongxin Hu"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2959058"
+  },
+  {
+    "title": "CS2P: Improving Video Bitrate Selection and Adaptation with Data-Driven Throughput Prediction.",
+    "authors": [
+      {
+        "@pid": "65/2709-4",
+        "text": "Yi Sun 0004"
+      },
+      {
+        "@pid": "158/5261",
+        "text": "Xiaoqi Yin"
+      },
+      {
+        "@pid": "49/8398",
+        "text": "Junchen Jiang"
+      },
+      {
+        "@pid": "45/4044",
+        "text": "Vyas Sekar"
+      },
+      {
+        "@pid": "161/6196",
+        "text": "Fuyuan Lin"
+      },
+      {
+        "@pid": "161/6212",
+        "text": "Nanshu Wang"
+      },
+      {
+        "@pid": "43/656",
+        "text": "Tao Liu"
+      },
+      {
+        "@pid": "53/2290",
+        "text": "Bruno Sinopoli"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2934898"
+  },
+  {
+    "title": "Robotron: Top-down Network Management at Facebook Scale.",
+    "authors": [
+      {
+        "@pid": "23/6060",
+        "text": "Yu-Wei Eric Sung"
+      },
+      {
+        "@pid": "62/7890",
+        "text": "Xiaozheng Tie"
+      },
+      {
+        "@pid": "27/3435",
+        "text": "Starsky H. Y. Wong"
+      },
+      {
+        "@pid": "44/7949",
+        "text": "Hongyi Zeng"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2934874"
+  },
+  {
+    "title": "Fibbing in action: On-demand load-balancing for better video delivery.",
+    "authors": [
+      {
+        "@pid": "157/3035",
+        "text": "Olivier Tilmans"
+      },
+      {
+        "@pid": "29/7759",
+        "text": "Stefano Vissicchio"
+      },
+      {
+        "@pid": "51/7546",
+        "text": "Laurent Vanbever"
+      },
+      {
+        "@pid": "r/JenniferRexford",
+        "text": "Jennifer Rexford"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2959084"
+  },
+  {
+    "title": "Eliminating Channel Feedback in Next-Generation Cellular Networks.",
+    "authors": [
+      {
+        "@pid": "149/9280",
+        "text": "Deepak Vasisht"
+      },
+      {
+        "@pid": "44/8737",
+        "text": "Swarun Kumar"
+      },
+      {
+        "@pid": "54/75",
+        "text": "Hariharan Rahul"
+      },
+      {
+        "@pid": "k/DinaKatabi",
+        "text": "Dina Katabi"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2934895"
+  },
+  {
+    "title": "Magellan: Generating Multi-Table Datapath from Datapath Oblivious Algorithmic SDN Policies.",
+    "authors": [
+      {
+        "@pid": "21/1818",
+        "text": "Andreas Voellmy"
+      },
+      {
+        "@pid": "184/0252",
+        "text": "Shenshen Chen"
+      },
+      {
+        "@pid": "10/5630-36",
+        "text": "Xin Wang 0036"
+      },
+      {
+        "@pid": "y/YangRichardYang",
+        "text": "Yang Richard Yang"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2959064"
+  },
+  {
+    "title": "EasyApp: A Cross-platform Mobile Applications Development Environment Based on OSGi.",
+    "authors": [
+      {
+        "@pid": "178/3647",
+        "text": "Zhaoning Wang"
+      },
+      {
+        "@pid": "05/2700-1",
+        "text": "Bo Cheng 0001"
+      },
+      {
+        "@pid": "151/5090",
+        "text": "Zhongyi Zhai"
+      },
+      {
+        "@pid": "46/176",
+        "text": "Ying Jin"
+      },
+      {
+        "@pid": "184/0456",
+        "text": "Yimeng Feng"
+      },
+      {
+        "@pid": "63/6051-1",
+        "text": "Junliang Chen 0001"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2959074"
+  },
+  {
+    "title": "Application Driven Network: providing On-Demand Services for Applications.",
+    "authors": [
+      {
+        "@pid": "67/6649-4",
+        "text": "Yi Wang 0004"
+      },
+      {
+        "@pid": "54/208",
+        "text": "Dong Lin"
+      },
+      {
+        "@pid": "184/0532",
+        "text": "Changtai Li"
+      },
+      {
+        "@pid": "02/5388",
+        "text": "Junping Zhang"
+      },
+      {
+        "@pid": "21/6121-47",
+        "text": "Peng Liu 0047"
+      },
+      {
+        "@pid": "62/921",
+        "text": "Chengchen Hu"
+      },
+      {
+        "@pid": "77/6324-1",
+        "text": "Gong Zhang 0001"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2959075"
+  },
+  {
+    "title": "Achieving Consistent SDN Control With Declarative Applications.",
+    "authors": [
+      {
+        "@pid": "29/4680-18",
+        "text": "Wen Wang 0018"
+      },
+      {
+        "@pid": "95/6404",
+        "text": "Cong Liu"
+      },
+      {
+        "@pid": "15/2098",
+        "text": "Jinshu Su"
+      },
+      {
+        "@pid": "45/2682-3",
+        "text": "Wenbo He 0003"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2959060"
+  },
+  {
+    "title": "Rethinking the Design of OpenFlow Switch Counters.",
+    "authors": [
+      {
+        "@pid": "00/5542",
+        "text": "Ji Yang"
+      },
+      {
+        "@pid": "62/921",
+        "text": "Chengchen Hu"
+      },
+      {
+        "@pid": "25/1888",
+        "text": "Peng Zheng"
+      },
+      {
+        "@pid": "144/6274",
+        "text": "Ruilong Wang"
+      },
+      {
+        "@pid": "21/1048-11",
+        "text": "Peng Zhang 0011"
+      },
+      {
+        "@pid": "45/503",
+        "text": "Xiaohong Guan"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2959062"
+  },
+  {
+    "title": "Conan: Content-aware Access Network Flow Scheduling to Improve QoE of Home Users.",
+    "authors": [
+      {
+        "@pid": "184/0371",
+        "text": "Haixiang Yang"
+      },
+      {
+        "@pid": "02/3450-1",
+        "text": "Xiaoliang Wang 0001"
+      },
+      {
+        "@pid": "14/5079",
+        "text": "Cam-Tu Nguyen"
+      },
+      {
+        "@pid": "24/3318",
+        "text": "Sanglu Lu"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2959056"
+  },
+  {
+    "title": "Neutral Net Neutrality.",
+    "authors": [
+      {
+        "@pid": "50/7950",
+        "text": "Yiannis Yiakoumis"
+      },
+      {
+        "@pid": "50/1133",
+        "text": "Sachin Katti"
+      },
+      {
+        "@pid": "m/NickMcKeown",
+        "text": "Nick McKeown"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2934896"
+  },
+  {
+    "title": "Enabling Backscatter Communication among Commodity WiFi Radios.",
+    "authors": [
+      {
+        "@pid": "33/4816",
+        "text": "Pengyu Zhang"
+      },
+      {
+        "@pid": "52/10159",
+        "text": "Dinesh Bharadia"
+      },
+      {
+        "@pid": "143/8189",
+        "text": "Kiran Raj Joshi"
+      },
+      {
+        "@pid": "50/1133",
+        "text": "Sachin Katti"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2959072"
+  },
+  {
+    "title": "CODA: Toward Automatically Identifying and Scheduling Coflows in the Dark.",
+    "authors": [
+      {
+        "@pid": "24/6914-25",
+        "text": "Hong Zhang 0025"
+      },
+      {
+        "@pid": "c/LiChen8",
+        "text": "Li Chen 0008"
+      },
+      {
+        "@pid": "184/0450",
+        "text": "Bairen Yi"
+      },
+      {
+        "@pid": "c/KaiChen5",
+        "text": "Kai Chen 0005"
+      },
+      {
+        "@pid": "42/1518",
+        "text": "Mosharaf Chowdhury"
+      },
+      {
+        "@pid": "34/8744",
+        "text": "Yanhui Geng"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2934880"
+  },
+  {
+    "title": "Enabling Practical Backscatter Communication for On-body Sensors.",
+    "authors": [
+      {
+        "@pid": "33/4816",
+        "text": "Pengyu Zhang"
+      },
+      {
+        "@pid": "83/9890",
+        "text": "Mohammad Rostami"
+      },
+      {
+        "@pid": "96/3740-3",
+        "text": "Pan Hu 0003"
+      },
+      {
+        "@pid": "g/DeepakGanesan",
+        "text": "Deepak Ganesan"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2934901"
+  },
+  {
+    "title": "PieBridge: A Cross-DR scale Large Data Transmission Scheduling System.",
+    "authors": [
+      {
+        "@pid": "42/7674-4",
+        "text": "Yuchao Zhang 0004"
+      },
+      {
+        "@pid": "181/2626-2",
+        "text": "Ke Xu 0002"
+      },
+      {
+        "@pid": "06/107",
+        "text": "Guang Yao"
+      },
+      {
+        "@pid": "60/7041",
+        "text": "Miao Zhang"
+      },
+      {
+        "@pid": "119/6181",
+        "text": "Xiaohui Nie"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2959046"
+  },
+  {
+    "title": "Building Application-Aware Network Environments using SDN for Optimizing Hadoop Applications.",
+    "authors": [
+      {
+        "@pid": "116/8682-2",
+        "text": "Shuai Zhao 0002"
+      },
+      {
+        "@pid": "90/5974",
+        "text": "Ali Sydney"
+      },
+      {
+        "@pid": "m/DeepMedhi",
+        "text": "Deep Medhi"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872.2959059"
+  },
+  {
+    "title": "Proceedings of the ACM SIGCOMM 2016 Conference, Florianopolis, Brazil, August 22-26, 2016",
+    "authors": [
+      {
+        "@pid": "b/MarinhoPBarcellos",
+        "text": "Marinho P. Barcellos"
+      },
+      {
+        "@pid": "c/JonCrowcroft",
+        "text": "Jon Crowcroft"
+      },
+      {
+        "@pid": "v/AminVahdat",
+        "text": "Amin Vahdat"
+      },
+      {
+        "@pid": "50/1133",
+        "text": "Sachin Katti"
+      }
+    ],
+    "year": "2016",
+    "doi": "10.1145/2934872"
+  }
+]

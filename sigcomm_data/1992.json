@@ -1,0 +1,432 @@
+[
+  {
+    "title": "A Language-Based Approach to Protocol Implementation.",
+    "authors": [
+      {
+        "@pid": "46/4532",
+        "text": "Mark B. Abbott"
+      },
+      {
+        "@pid": "p/LLPeterson",
+        "text": "Larry L. Peterson"
+      }
+    ],
+    "year": "1992",
+    "doi": "10.1145/144179.144201"
+  },
+  {
+    "title": "Dynamic Multi-Path Routing and How It Compares With Other Dynamic Routing Algorithms for High Speed Wide Area Network.",
+    "authors": [
+      {
+        "@pid": "72/5261",
+        "text": "Saewoong Bahk"
+      },
+      {
+        "@pid": "32/353",
+        "text": "Magda El Zarki"
+      }
+    ],
+    "year": "1992",
+    "doi": "10.1145/144179.144205"
+  },
+  {
+    "title": "Performance Evaluation of Forward Error Correction in ATM Networks.",
+    "authors": {
+      "@pid": "e/ErnstWBiersack",
+      "text": "Ernst W. Biersack"
+    },
+    "year": "1992",
+    "doi": "10.1145/144179.144294"
+  },
+  {
+    "title": "A Labeling Algorithm for Just-in-Time Scheduling in TDMA Networks.",
+    "authors": [
+      {
+        "@pid": "38/2914",
+        "text": "Charles G. Boncelet Jr."
+      },
+      {
+        "@pid": "10/4492",
+        "text": "David L. Mills"
+      }
+    ],
+    "year": "1992",
+    "doi": "10.1145/144179.144269"
+  },
+  {
+    "title": "A Continuous Media Transport and Orchestration Service.",
+    "authors": [
+      {
+        "@pid": "c/AndrewTCampbell",
+        "text": "Andrew T. Campbell"
+      },
+      {
+        "@pid": "c/GeoffCoulson",
+        "text": "Geoff Coulson"
+      },
+      {
+        "@pid": "g/FranciscoGarcia-1",
+        "text": "Francisco Garcia 0001"
+      },
+      {
+        "@pid": "h/DavidHutchison",
+        "text": "David Hutchison 0001"
+      }
+    ],
+    "year": "1992",
+    "doi": "10.1145/144179.144253"
+  },
+  {
+    "title": "Architecture Design for Regulating and Scheduling User&apos;s Traffic in ATM Networks.",
+    "authors": {
+      "@pid": "48/1215",
+      "text": "H. Jonathan Chao"
+    },
+    "year": "1992",
+    "doi": "10.1145/144179.144225"
+  },
+  {
+    "title": "Supporting Real-Time Applications in an Integrated Services Packet Network: Architecture and Mechanism.",
+    "authors": [
+      {
+        "@pid": "c/DavidDClark",
+        "text": "David D. Clark"
+      },
+      {
+        "@pid": "34/5593",
+        "text": "Scott Shenker"
+      },
+      {
+        "@pid": "z/LixiaZhang1",
+        "text": "Lixia Zhang 0001"
+      }
+    ],
+    "year": "1992",
+    "doi": "10.1145/144179.144199"
+  },
+  {
+    "title": "An Analysis of Wide-Area Name Server Traffic: A Study of the Internet Domain Name System.",
+    "authors": [
+      {
+        "@pid": "d/PeterBDanzig",
+        "text": "Peter B. Danzig"
+      },
+      {
+        "@pid": "o/KatiaObraczka",
+        "text": "Katia Obraczka"
+      },
+      {
+        "@pid": "06/826",
+        "text": "Anant Kumar"
+      }
+    ],
+    "year": "1992",
+    "doi": "10.1145/144179.144301"
+  },
+  {
+    "title": "Scalable Inter-Domain Routing Architecture.",
+    "authors": [
+      {
+        "@pid": "e/DeborahEstrin",
+        "text": "Deborah Estrin"
+      },
+      {
+        "@pid": "75/7030",
+        "text": "Yakov Rekhter"
+      },
+      {
+        "@pid": "08/4466",
+        "text": "Steven Hotz"
+      }
+    ],
+    "year": "1992",
+    "doi": "10.1145/144179.144203"
+  },
+  {
+    "title": "Dynamic Time Windows: Packet Admission control with Feedback.",
+    "authors": [
+      {
+        "@pid": "84/7004",
+        "text": "Theodore Faber"
+      },
+      {
+        "@pid": "98/645",
+        "text": "Lawrence H. Landweber"
+      },
+      {
+        "@pid": "55/5941",
+        "text": "Amarnath Mukherjee"
+      }
+    ],
+    "year": "1992",
+    "doi": "10.1145/144179.144255"
+  },
+  {
+    "title": "Analysis of a Rate-Based Control Strategy with Delayed Feedback.",
+    "authors": [
+      {
+        "@pid": "29/1648",
+        "text": "Kerry W. Fendick"
+      },
+      {
+        "@pid": "06/3644",
+        "text": "Manoel A. Rodrigues"
+      },
+      {
+        "@pid": "03/6917",
+        "text": "Alan Weiss"
+      }
+    ],
+    "year": "1992",
+    "doi": "10.1145/144179.144257"
+  },
+  {
+    "title": "An Efficient Communication Protocol for High-Speed Packet-Switched Multichannel Networks.",
+    "authors": [
+      {
+        "@pid": "38/2743",
+        "text": "Pierre A. Humblet"
+      },
+      {
+        "@pid": "67/6394",
+        "text": "Rajiv Ramaswami"
+      },
+      {
+        "@pid": "38/3496",
+        "text": "Kumar N. Sivarajan"
+      }
+    ],
+    "year": "1992",
+    "doi": "10.1145/144179.144195"
+  },
+  {
+    "title": "Joint Scheduling and Admission Control for ATS-Based Switching Nodes.",
+    "authors": [
+      {
+        "@pid": "73/2916",
+        "text": "Jay M. Hyman"
+      },
+      {
+        "@pid": "l/AurelALazar",
+        "text": "Aurel A. Lazar"
+      },
+      {
+        "@pid": "27/5135",
+        "text": "Giovanni Pacifici"
+      }
+    ],
+    "year": "1992",
+    "doi": "10.1145/144179.144286"
+  },
+  {
+    "title": "An Effective Scheme for Pre-Emptive Priorities in Dual Bus Metropolitan Area Networks.",
+    "authors": [
+      {
+        "@pid": "l/JLiebeherr",
+        "text": "J\u00f6rg Liebeherr"
+      },
+      {
+        "@pid": "a/IAAkyildiz",
+        "text": "Ian F. Akyildiz"
+      },
+      {
+        "@pid": "57/2116",
+        "text": "Asser N. Tantawi"
+      }
+    ],
+    "year": "1992",
+    "doi": "10.1145/144179.144266"
+  },
+  {
+    "title": "An Evaluation Framework for Multicast Ordering Protocols.",
+    "authors": {
+      "@pid": "14/3820",
+      "text": "Erwin Mayer"
+    },
+    "year": "1992",
+    "doi": "10.1145/144179.144272"
+  },
+  {
+    "title": "Efficient Demultiplexing of Incoming TCP Packets.",
+    "authors": [
+      {
+        "@pid": "12/1073",
+        "text": "Paul E. McKenney"
+      },
+      {
+        "@pid": "01/7014",
+        "text": "Ken F. Dove"
+      }
+    ],
+    "year": "1992",
+    "doi": "10.1145/144179.144299"
+  },
+  {
+    "title": "A Hop by Hop Rate-Based Congestion Control Scheme.",
+    "authors": [
+      {
+        "@pid": "73/673",
+        "text": "Partho Pratim Mishra"
+      },
+      {
+        "@pid": "23/738",
+        "text": "Hemant Kanakia"
+      }
+    ],
+    "year": "1992",
+    "doi": "10.1145/144179.144254"
+  },
+  {
+    "title": "Observing TCP Dynamics in Real Networks.",
+    "authors": {
+      "@pid": "m/JeffreyCMogul",
+      "text": "Jeffrey C. Mogul"
+    },
+    "year": "1992",
+    "doi": "10.1145/144179.144305"
+  },
+  {
+    "title": "Reliability and Scaling Issues in Multicast Communication.",
+    "authors": {
+      "@pid": "30/5438",
+      "text": "Bala Rajagopalan"
+    },
+    "year": "1992",
+    "doi": "10.1145/144179.144275"
+  },
+  {
+    "title": "Scheduling Algorithms for Multi-Hop Radio Networks.",
+    "authors": [
+      {
+        "@pid": "10/6265",
+        "text": "Subramanian Ramanathan"
+      },
+      {
+        "@pid": "l/ErrolLLloyd",
+        "text": "Errol L. Lloyd"
+      }
+    ],
+    "year": "1992",
+    "doi": "10.1145/144179.144283"
+  },
+  {
+    "title": "Pre-Allocation Media Access Control Protocols for Multiple Access WDM Photonic Networks.",
+    "authors": [
+      {
+        "@pid": "05/1170",
+        "text": "Krishna M. Sivalingam"
+      },
+      {
+        "@pid": "75/5897",
+        "text": "Kalyani Bogineni"
+      },
+      {
+        "@pid": "38/767",
+        "text": "Patrick W. Dowd"
+      }
+    ],
+    "year": "1992",
+    "doi": "10.1145/144179.144289"
+  },
+  {
+    "title": "Analyzing Communication Latency Using the Nectar Communication Processor.",
+    "authors": {
+      "@pid": "s/PeterSteenkiste",
+      "text": "Peter Steenkiste"
+    },
+    "year": "1992",
+    "doi": "10.1145/144179.144278"
+  },
+  {
+    "title": "Performance Analysis of an Asynchronous Multi-Rate Crossbar with Bursty Traffic.",
+    "authors": [
+      {
+        "@pid": "86/2502",
+        "text": "Paul A. Stirpe"
+      },
+      {
+        "@pid": "23/722",
+        "text": "Eugene Pinsky"
+      }
+    ],
+    "year": "1992",
+    "doi": "10.1145/144179.144263"
+  },
+  {
+    "title": "Continuous Media Communication with Dynamic QOS Control Using ARTS with an FDDI Network.",
+    "authors": [
+      {
+        "@pid": "41/679",
+        "text": "Hideyuki Tokuda"
+      },
+      {
+        "@pid": "81/4607",
+        "text": "Yoshito Tobe"
+      },
+      {
+        "@pid": "08/2574",
+        "text": "Stephen T.-C. Chou"
+      },
+      {
+        "@pid": "m/JMFMoura",
+        "text": "Jos\u00e9 M. F. Moura"
+      }
+    ],
+    "year": "1992",
+    "doi": "10.1145/144179.144252"
+  },
+  {
+    "title": "Internet Routing Over Large Public Data Networks Using Shortcuts.",
+    "authors": {
+      "@pid": "55/3143",
+      "text": "Paul F. Tsuchiya"
+    },
+    "year": "1992",
+    "doi": "10.1145/144179.144209"
+  },
+  {
+    "title": "Image Transfer: An End-to-End Design.",
+    "authors": [
+      {
+        "@pid": "23/6448",
+        "text": "Charles J. Turner"
+      },
+      {
+        "@pid": "p/LLPeterson",
+        "text": "Larry L. Peterson"
+      }
+    ],
+    "year": "1992",
+    "doi": "10.1145/144179.144296"
+  },
+  {
+    "title": "Visualizing Packet Traces.",
+    "authors": [
+      {
+        "@pid": "85/61",
+        "text": "John A. Zinky"
+      },
+      {
+        "@pid": "12/3937",
+        "text": "Fredric M. White"
+      }
+    ],
+    "year": "1992",
+    "doi": "10.1145/144179.144303"
+  },
+  {
+    "title": "Proceedings of the Conference on Communications Architecture &amp; Protocols, SIGCOMM 1992, Baltimore, Maryland, USA, August 17-20, 1992",
+    "authors": [
+      {
+        "@pid": "54/2949",
+        "text": "Deepinder P. Sidhu"
+      },
+      {
+        "@pid": "69/549",
+        "text": "David Oran"
+      }
+    ],
+    "year": "1992",
+    "doi": "10.1145/144179"
+  }
+]

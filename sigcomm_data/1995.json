@@ -1,0 +1,510 @@
+[
+  {
+    "title": "Evaluation of TCP Vegas: Emulation and Experiment.",
+    "authors": [
+      {
+        "@pid": "42/6651",
+        "text": "Jong Suk Ahn"
+      },
+      {
+        "@pid": "d/PeterBDanzig",
+        "text": "Peter B. Danzig"
+      },
+      {
+        "@pid": "77/35",
+        "text": "Zhen Liu"
+      },
+      {
+        "@pid": "05/5509",
+        "text": "Limin Yan"
+      }
+    ],
+    "year": "1995",
+    "doi": "10.1145/217382.217431"
+  },
+  {
+    "title": "A Mobile User Location Update and Paging Mechanism Under Delay Constraints.",
+    "authors": [
+      {
+        "@pid": "a/IAAkyildiz",
+        "text": "Ian F. Akyildiz"
+      },
+      {
+        "@pid": "77/4129",
+        "text": "Joseph S. M. Ho"
+      }
+    ],
+    "year": "1995",
+    "doi": "10.1145/217382.217455"
+  },
+  {
+    "title": "A System for Constructing Configurable High-Level Protocols.",
+    "authors": [
+      {
+        "@pid": "b/NinaTBhatti",
+        "text": "Nina T. Bhatti"
+      },
+      {
+        "@pid": "s/RichardDSchlichting",
+        "text": "Richard D. Schlichting"
+      }
+    ],
+    "year": "1995",
+    "doi": "10.1145/217382.217424"
+  },
+  {
+    "title": "Protocol Implementation Using Integrated Layer Processing.",
+    "authors": [
+      {
+        "@pid": "b/TorstenBraun",
+        "text": "Torsten Braun"
+      },
+      {
+        "@pid": "98/739",
+        "text": "Christophe Diot"
+      }
+    ],
+    "year": "1995",
+    "doi": "10.1145/217382.217425"
+  },
+  {
+    "title": "Trading Packet Headers for Packet Processing.",
+    "authors": [
+      {
+        "@pid": "76/2999",
+        "text": "Girish P. Chandranmenon"
+      },
+      {
+        "@pid": "v/GeorgeVarghese",
+        "text": "George Varghese"
+      }
+    ],
+    "year": "1995",
+    "doi": "10.1145/217382.217427"
+  },
+  {
+    "title": "An Automatic Trace Analysis Tool Generator for Estelle Specifications.",
+    "authors": [
+      {
+        "@pid": "03/5733",
+        "text": "S. Alan Ezust"
+      },
+      {
+        "@pid": "b/GvBochmann",
+        "text": "Gregor von Bochmann"
+      }
+    ],
+    "year": "1995",
+    "doi": "10.1145/217382.217428"
+  },
+  {
+    "title": "Leave-in-Time: A New Service Discipline for Real-Time Communications in a Packet-Switching Network.",
+    "authors": [
+      {
+        "@pid": "56/1117",
+        "text": "Norival R. Figueira"
+      },
+      {
+        "@pid": "p/JPasquale",
+        "text": "Joseph Pasquale"
+      }
+    ],
+    "year": "1995",
+    "doi": "10.1145/217382.217433"
+  },
+  {
+    "title": "A Reliable Multicast Framework for Light-Weight Sessions and Application Level Framing.",
+    "authors": [
+      {
+        "@pid": "25/1323",
+        "text": "Sally Floyd"
+      },
+      {
+        "@pid": "50/2038",
+        "text": "Van Jacobson"
+      },
+      {
+        "@pid": "47/2953",
+        "text": "Steven McCanne"
+      },
+      {
+        "@pid": "43/6742",
+        "text": "Ching-Gung Liu"
+      },
+      {
+        "@pid": "z/LixiaZhang1",
+        "text": "Lixia Zhang 0001"
+      }
+    ],
+    "year": "1995",
+    "doi": "10.1145/217382.217470"
+  },
+  {
+    "title": "Floor Acquisition Multiple Access (FAMA) for Packet-Radio Networks.",
+    "authors": [
+      {
+        "@pid": "89/2832",
+        "text": "Chane L. Fullmer"
+      },
+      {
+        "@pid": "g/JJGarciaLunaAceves",
+        "text": "J. J. Garcia-Luna-Aceves"
+      }
+    ],
+    "year": "1995",
+    "doi": "10.1145/217382.217458"
+  },
+  {
+    "title": "RCBR: A Simple and Efficient Service for Multiple Time-Scale Traffic.",
+    "authors": [
+      {
+        "@pid": "g/MGrossglauser",
+        "text": "Matthias Grossglauser"
+      },
+      {
+        "@pid": "59/739",
+        "text": "Srinivasan Keshav"
+      },
+      {
+        "@pid": "t/DavidNCTse",
+        "text": "David N. C. Tse"
+      }
+    ],
+    "year": "1995",
+    "doi": "10.1145/217382.217436"
+  },
+  {
+    "title": "Locating Nearby Copies of Replicated Internet Servers.",
+    "authors": [
+      {
+        "@pid": "94/6715",
+        "text": "James D. Guyton"
+      },
+      {
+        "@pid": "12/359",
+        "text": "Michael F. Schwartz"
+      }
+    ],
+    "year": "1995",
+    "doi": "10.1145/217382.217463"
+  },
+  {
+    "title": "The Conference Control Channel Protocol (CCCP): A Scalable Base for Building Conference Control Applications.",
+    "authors": [
+      {
+        "@pid": "h/MarkHandley",
+        "text": "Mark Handley"
+      },
+      {
+        "@pid": "w/IanWakeman",
+        "text": "Ian Wakeman"
+      },
+      {
+        "@pid": "c/JonCrowcroft",
+        "text": "Jon Crowcroft"
+      }
+    ],
+    "year": "1995",
+    "doi": "10.1145/217382.217461"
+  },
+  {
+    "title": "Sharing the &quot;Cost&quot; of Multicast Trees: An Axiomatic Analysis.",
+    "authors": [
+      {
+        "@pid": "18/3067",
+        "text": "Shai Herzog"
+      },
+      {
+        "@pid": "34/5593",
+        "text": "Scott Shenker"
+      },
+      {
+        "@pid": "e/DeborahEstrin",
+        "text": "Deborah Estrin"
+      }
+    ],
+    "year": "1995",
+    "doi": "10.1145/217382.217466"
+  },
+  {
+    "title": "Log-Based Receiver-Reliable Multicast for Distributed Interactive Simulation.",
+    "authors": [
+      {
+        "@pid": "19/910",
+        "text": "Hugh W. Holbrook"
+      },
+      {
+        "@pid": "s/SandeepKSinghal",
+        "text": "Sandeep K. Singhal"
+      },
+      {
+        "@pid": "c/DRCheriton",
+        "text": "David R. Cheriton"
+      }
+    ],
+    "year": "1995",
+    "doi": "10.1145/217382.217468"
+  },
+  {
+    "title": "Modeling and Simulation of Self-Similar Variable Bit Rate Compressed Video: A Unified Approach.",
+    "authors": [
+      {
+        "@pid": "75/2652",
+        "text": "Changcheng Huang"
+      },
+      {
+        "@pid": "61/3564",
+        "text": "Michael Devetsikiotis"
+      },
+      {
+        "@pid": "63/6343",
+        "text": "Ioannis Lambadaris"
+      },
+      {
+        "@pid": "52/1976",
+        "text": "A. Roger Kaye"
+      }
+    ],
+    "year": "1995",
+    "doi": "10.1145/217382.217420"
+  },
+  {
+    "title": "A Measurement-Based Admission Control Algorithm for Integrated Services Packet Networks.",
+    "authors": [
+      {
+        "@pid": "25/2793",
+        "text": "Sugih Jamin"
+      },
+      {
+        "@pid": "d/PeterBDanzig",
+        "text": "Peter B. Danzig"
+      },
+      {
+        "@pid": "34/5593",
+        "text": "Scott Shenker"
+      },
+      {
+        "@pid": "z/LixiaZhang1",
+        "text": "Lixia Zhang 0001"
+      }
+    ],
+    "year": "1995",
+    "doi": "10.1145/217382.217396"
+  },
+  {
+    "title": "Pipelined Memory Shared Buffer for VLSI Switches.",
+    "authors": [
+      {
+        "@pid": "k/ManolisKatevenis",
+        "text": "Manolis Katevenis"
+      },
+      {
+        "@pid": "11/5556",
+        "text": "Panagiota Vatsolaki"
+      },
+      {
+        "@pid": "64/3383",
+        "text": "Aristides Efthymiou"
+      }
+    ],
+    "year": "1995",
+    "doi": "10.1145/217382.217406"
+  },
+  {
+    "title": "Software Support for Outboard Buffering and Checksumming.",
+    "authors": [
+      {
+        "@pid": "63/4773",
+        "text": "Karl Kleinpaste"
+      },
+      {
+        "@pid": "s/PeterSteenkiste",
+        "text": "Peter Steenkiste"
+      },
+      {
+        "@pid": "26/1494",
+        "text": "Brian Zill"
+      }
+    ],
+    "year": "1995",
+    "doi": "10.1145/217382.217416"
+  },
+  {
+    "title": "Performance Bounds in Communication Networks with Variable-Rate Links.",
+    "authors": {
+      "@pid": "98/5127",
+      "text": "Kam Lee"
+    },
+    "year": "1995",
+    "doi": "10.1145/217382.217422"
+  },
+  {
+    "title": "Authentication Protocols for Personal Communication Systems.",
+    "authors": [
+      {
+        "@pid": "62/4881",
+        "text": "Hung-Yu Lin"
+      },
+      {
+        "@pid": "h/LeinHarn",
+        "text": "Lein Harn"
+      }
+    ],
+    "year": "1995",
+    "doi": "10.1145/217382.217456"
+  },
+  {
+    "title": "The Case for Persistent-Connection HTTP.",
+    "authors": {
+      "@pid": "m/JeffreyCMogul",
+      "text": "Jeffrey C. Mogul"
+    },
+    "year": "1995",
+    "doi": "10.1145/217382.217465"
+  },
+  {
+    "title": "Performance of Checksums and CRCs over Real Data.",
+    "authors": [
+      {
+        "@pid": "45/6587",
+        "text": "Craig Partridge"
+      },
+      {
+        "@pid": "68/10852",
+        "text": "James P. Hughes 0001"
+      },
+      {
+        "@pid": "37/2350-1",
+        "text": "Jonathan R. Stone 0001"
+      }
+    ],
+    "year": "1995",
+    "doi": "10.1145/217382.217413"
+  },
+  {
+    "title": "aItPm: A Strategy for Integrating IP with ATM.",
+    "authors": [
+      {
+        "@pid": "50/4579",
+        "text": "Guru M. Parulkar"
+      },
+      {
+        "@pid": "s/DouglasCSchmidt",
+        "text": "Douglas C. Schmidt"
+      },
+      {
+        "@pid": "t/JonathanSTurner",
+        "text": "Jonathan S. Turner"
+      }
+    ],
+    "year": "1995",
+    "doi": "10.1145/217382.217409"
+  },
+  {
+    "title": "Two Issues in Reservation Establishment.",
+    "authors": [
+      {
+        "@pid": "34/5593",
+        "text": "Scott Shenker"
+      },
+      {
+        "@pid": "18/4100",
+        "text": "Lee Breslau"
+      }
+    ],
+    "year": "1995",
+    "doi": "10.1145/217382.217403"
+  },
+  {
+    "title": "Efficient Fair Queueing Using Deficit Round Robin.",
+    "authors": [
+      {
+        "@pid": "82/5853",
+        "text": "M. Shreedhar"
+      },
+      {
+        "@pid": "v/GeorgeVarghese",
+        "text": "George Varghese"
+      }
+    ],
+    "year": "1995",
+    "doi": "10.1145/217382.217453"
+  },
+  {
+    "title": "Hierarchical Distance-Vector Multicast Routing for the MBone.",
+    "authors": [
+      {
+        "@pid": "37/7006",
+        "text": "Ajit S. Thyagarajan"
+      },
+      {
+        "@pid": "68/2490",
+        "text": "Stephen E. Deering"
+      }
+    ],
+    "year": "1995",
+    "doi": "10.1145/217382.217411"
+  },
+  {
+    "title": "Performance Analysis of MD5.",
+    "authors": {
+      "@pid": "69/1512",
+      "text": "Joseph D. Touch"
+    },
+    "year": "1995",
+    "doi": "10.1145/217382.217414"
+  },
+  {
+    "title": "Design, Implementation, and Evaluation of a Software-Based Real-Time Ethernet Protocol.",
+    "authors": [
+      {
+        "@pid": "49/2856",
+        "text": "Chitra Venkatramani"
+      },
+      {
+        "@pid": "c/TcChiueh",
+        "text": "Tzi-cker Chiueh"
+      }
+    ],
+    "year": "1995",
+    "doi": "10.1145/217382.217404"
+  },
+  {
+    "title": "Self-Similarity Through High-Variability: Statistical Analysis of Ethernet LAN Traffic at the Source Level.",
+    "authors": [
+      {
+        "@pid": "w/WalterWillinger",
+        "text": "Walter Willinger"
+      },
+      {
+        "@pid": "23/3310",
+        "text": "Murad S. Taqqu"
+      },
+      {
+        "@pid": "94/5001",
+        "text": "Robert Sherman"
+      },
+      {
+        "@pid": "94/2854",
+        "text": "Daniel V. Wilson"
+      }
+    ],
+    "year": "1995",
+    "doi": "10.1145/217382.217418"
+  },
+  {
+    "title": "Proceedings of the ACM SIGCOMM 1995 Conference on Applications, Technologies, Architectures, and Protocols for Computer Communication, Cambridge, MA, USA, August 28 - September 1, 1995.",
+    "authors": [
+      {
+        "@pid": "37/3490",
+        "text": "Stuart Wecker"
+      },
+      {
+        "@pid": "69/549",
+        "text": "David Oran"
+      }
+    ],
+    "year": "1995",
+    "doi": "10.1145/217382"
+  }
+]

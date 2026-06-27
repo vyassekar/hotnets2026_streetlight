@@ -1,0 +1,501 @@
+[
+  {
+    "title": "An Active Service Framework and Its Application to Real-Time Multimedia Transcoding.",
+    "authors": [
+      {
+        "@pid": "68/1557",
+        "text": "Elan Amir"
+      },
+      {
+        "@pid": "47/2953",
+        "text": "Steven McCanne"
+      },
+      {
+        "@pid": "k/RandyHKatz",
+        "text": "Randy H. Katz"
+      }
+    ],
+    "year": "1998",
+    "doi": "10.1145/285237.285281"
+  },
+  {
+    "title": "Quality of Service Based Routing: A Performance Perspective.",
+    "authors": [
+      {
+        "@pid": "84/6944",
+        "text": "George Apostolopoulos"
+      },
+      {
+        "@pid": "15/745",
+        "text": "Roch Gu\u00e9rin"
+      },
+      {
+        "@pid": "87/292",
+        "text": "Sanjay Kamat"
+      },
+      {
+        "@pid": "t/SatishKTripathi",
+        "text": "Satish K. Tripathi"
+      }
+    ],
+    "year": "1998",
+    "doi": "10.1145/285237.285251"
+  },
+  {
+    "title": "Uniform versus Priority Dropping for Layered Video.",
+    "authors": [
+      {
+        "@pid": "10/571",
+        "text": "Sandeep Bajaj"
+      },
+      {
+        "@pid": "18/4100",
+        "text": "Lee Breslau"
+      },
+      {
+        "@pid": "34/5593",
+        "text": "Scott Shenker"
+      }
+    ],
+    "year": "1998",
+    "doi": "10.1145/285237.285275"
+  },
+  {
+    "title": "Best-Effort versus Reservations: A Simple Comparative Analysis.",
+    "authors": [
+      {
+        "@pid": "18/4100",
+        "text": "Lee Breslau"
+      },
+      {
+        "@pid": "34/5593",
+        "text": "Scott Shenker"
+      }
+    ],
+    "year": "1998",
+    "doi": "10.1145/285237.285248"
+  },
+  {
+    "title": "A Digital Fountain Approach to Reliable Distribution of Bulk Data.",
+    "authors": [
+      {
+        "@pid": "b/JohnWByers",
+        "text": "John W. Byers"
+      },
+      {
+        "@pid": "l/MichaelLuby",
+        "text": "Michael Luby"
+      },
+      {
+        "@pid": "74/838",
+        "text": "Michael Mitzenmacher"
+      },
+      {
+        "@pid": "58/457",
+        "text": "Ashutosh Rege"
+      }
+    ],
+    "year": "1998",
+    "doi": "10.1145/285237.285258"
+  },
+  {
+    "title": "Accelerated Reliability Analysis for Self-Healing SONET Networks.",
+    "authors": [
+      {
+        "@pid": "07/3777",
+        "text": "Hakki C. Cankaya"
+      },
+      {
+        "@pid": "n/VSSNair",
+        "text": "V. S. S. Nair"
+      }
+    ],
+    "year": "1998",
+    "doi": "10.1145/285237.285288"
+  },
+  {
+    "title": "Predictive and Adaptive Bandwidth Reservation for Hand-Offs in QoS-Sensitive Cellular Networks.",
+    "authors": [
+      {
+        "@pid": "c/SunghyunChoi",
+        "text": "Sunghyun Choi 0001"
+      },
+      {
+        "@pid": "s/KangGShin",
+        "text": "Kang G. Shin"
+      }
+    ],
+    "year": "1998",
+    "doi": "10.1145/285237.285278"
+  },
+  {
+    "title": "Improving End-to-End Performance of the Web Using Server Volumes and Proxy Filters.",
+    "authors": [
+      {
+        "@pid": "40/1039",
+        "text": "Edith Cohen"
+      },
+      {
+        "@pid": "89/7016",
+        "text": "Balachander Krishnamurthy"
+      },
+      {
+        "@pid": "r/JenniferRexford",
+        "text": "Jennifer Rexford"
+      }
+    ],
+    "year": "1998",
+    "doi": "10.1145/285237.285286"
+  },
+  {
+    "title": "Router Plugins: A Software Architecture for Next Generation Routers.",
+    "authors": [
+      {
+        "@pid": "91/2343",
+        "text": "Dan Decasper"
+      },
+      {
+        "@pid": "01/672",
+        "text": "Zubin Dittia"
+      },
+      {
+        "@pid": "50/4579",
+        "text": "Guru M. Parulkar"
+      },
+      {
+        "@pid": "75/6115",
+        "text": "Bernhard Plattner"
+      }
+    ],
+    "year": "1998",
+    "doi": "10.1145/285237.285285"
+  },
+  {
+    "title": "QoSMIC: Quality of Service Sensitive Multicast Internet Protocol.",
+    "authors": [
+      {
+        "@pid": "f/MichalisFaloutsos",
+        "text": "Michalis Faloutsos"
+      },
+      {
+        "@pid": "49/399",
+        "text": "Anindo Banerjea"
+      },
+      {
+        "@pid": "72/5417",
+        "text": "Rajesh Pankaj"
+      }
+    ],
+    "year": "1998",
+    "doi": "10.1145/285237.285276"
+  },
+  {
+    "title": "Summary Cache: A Scalable Wide-Area Web Cache Sharing Protocol.",
+    "authors": [
+      {
+        "@pid": "57/3099",
+        "text": "Li Fan"
+      },
+      {
+        "@pid": "87/3674",
+        "text": "Pei Cao"
+      },
+      {
+        "@pid": "34/5480",
+        "text": "Jussara M. Almeida"
+      },
+      {
+        "@pid": "09/4301",
+        "text": "Andrei Z. Broder"
+      }
+    ],
+    "year": "1998",
+    "doi": "10.1145/285237.285287"
+  },
+  {
+    "title": "Data Networks as Cascades: Investigating the Multifractal Nature of Internet WAN Traffic.",
+    "authors": [
+      {
+        "@pid": "f/AnjaFeldmann",
+        "text": "Anja Feldmann"
+      },
+      {
+        "@pid": "01/5657",
+        "text": "Anna C. Gilbert"
+      },
+      {
+        "@pid": "w/WalterWillinger",
+        "text": "Walter Willinger"
+      }
+    ],
+    "year": "1998",
+    "doi": "10.1145/285237.285256"
+  },
+  {
+    "title": "Scalable QoS Provision Through Buffer Management.",
+    "authors": [
+      {
+        "@pid": "15/745",
+        "text": "Roch Gu\u00e9rin"
+      },
+      {
+        "@pid": "87/292",
+        "text": "Sanjay Kamat"
+      },
+      {
+        "@pid": "74/2651",
+        "text": "Vinod G. J. Peris"
+      },
+      {
+        "@pid": "66/4522",
+        "text": "Raju Rajan"
+      }
+    ],
+    "year": "1998",
+    "doi": "10.1145/285237.285254"
+  },
+  {
+    "title": "The Performance of Query Control Schemes for the Zone Routing Protocol.",
+    "authors": [
+      {
+        "@pid": "h/ZygmuntJHaas",
+        "text": "Zygmunt J. Haas"
+      },
+      {
+        "@pid": "52/5859",
+        "text": "Marc R. Pearlman"
+      }
+    ],
+    "year": "1998",
+    "doi": "10.1145/285237.285279"
+  },
+  {
+    "title": "Session Directories and Scalable Internet Multicast Address Allocation.",
+    "authors": {
+      "@pid": "h/MarkHandley",
+      "text": "Mark Handley"
+    },
+    "year": "1998",
+    "doi": "10.1145/285237.285269"
+  },
+  {
+    "title": "Scoped Hybrid Automatic Repeat reQuest with Forward Error Correction (SHARQFEC).",
+    "authors": {
+      "@pid": "79/303",
+      "text": "Roger G. Kermode"
+    },
+    "year": "1998",
+    "doi": "10.1145/285237.285289"
+  },
+  {
+    "title": "The MASC/BGMP Architecture for Inter-Domain Multicast Routing.",
+    "authors": [
+      {
+        "@pid": "32/2367",
+        "text": "Satish Kumar"
+      },
+      {
+        "@pid": "24/6452",
+        "text": "Pavlin Radoslavov"
+      },
+      {
+        "@pid": "63/370",
+        "text": "David Thaler"
+      },
+      {
+        "@pid": "28/802",
+        "text": "Cengiz Alaettinoglu"
+      },
+      {
+        "@pid": "e/DeborahEstrin",
+        "text": "Deborah Estrin"
+      },
+      {
+        "@pid": "h/MarkHandley",
+        "text": "Mark Handley"
+      }
+    ],
+    "year": "1998",
+    "doi": "10.1145/285237.285264"
+  },
+  {
+    "title": "High-Speed Policy-Based Packet Forwarding Using Efficient Multi-Dimensional Range Matching.",
+    "authors": [
+      {
+        "@pid": "43/2247",
+        "text": "T. V. Lakshman"
+      },
+      {
+        "@pid": "61/5574",
+        "text": "Dimitrios Stiliadis"
+      }
+    ],
+    "year": "1998",
+    "doi": "10.1145/285237.285283"
+  },
+  {
+    "title": "An Extensible Probe Architecture for Network Protocol Performance Measurement.",
+    "authors": [
+      {
+        "@pid": "40/6503",
+        "text": "G. Robert Malan"
+      },
+      {
+        "@pid": "90/6277",
+        "text": "Farnam Jahanian"
+      }
+    ],
+    "year": "1998",
+    "doi": "10.1145/285237.285284"
+  },
+  {
+    "title": "Modeling TCP Throughput: A Simple Model and Its Empirical Validation.",
+    "authors": [
+      {
+        "@pid": "p/JPadhye",
+        "text": "Jitendra Padhye"
+      },
+      {
+        "@pid": "62/6837",
+        "text": "Victor Firoiu"
+      },
+      {
+        "@pid": "t/DonaldFTowsley",
+        "text": "Donald F. Towsley"
+      },
+      {
+        "@pid": "k/JamesFKurose",
+        "text": "James F. Kurose"
+      }
+    ],
+    "year": "1998",
+    "doi": "10.1145/285237.285291"
+  },
+  {
+    "title": "Error Control Techniques for Interactive Low-Bit Rate Video Transmission over the Internet.",
+    "authors": {
+      "@pid": "23/5817",
+      "text": "Injong Rhee"
+    },
+    "year": "1998",
+    "doi": "10.1145/285237.285290"
+  },
+  {
+    "title": "Automatic TCP Buffer Tuning.",
+    "authors": [
+      {
+        "@pid": "98/6146",
+        "text": "Jeffrey Semke"
+      },
+      {
+        "@pid": "53/3885",
+        "text": "Jamshid Mahdavi"
+      },
+      {
+        "@pid": "00/3534",
+        "text": "Matthew Mathis"
+      }
+    ],
+    "year": "1998",
+    "doi": "10.1145/285237.285292"
+  },
+  {
+    "title": "Fast and Scalable Layer Four Switching.",
+    "authors": [
+      {
+        "@pid": "00/513",
+        "text": "Venkatachary Srinivasan"
+      },
+      {
+        "@pid": "v/GeorgeVarghese",
+        "text": "George Varghese"
+      },
+      {
+        "@pid": "s/SubhashSuri",
+        "text": "Subhash Suri"
+      },
+      {
+        "@pid": "w/MarcelWaldvogel",
+        "text": "Marcel Waldvogel"
+      }
+    ],
+    "year": "1998",
+    "doi": "10.1145/285237.285282"
+  },
+  {
+    "title": "Core-Stateless Fair Queueing: Achieving Approximately Fair Bandwidth Allocations in High Speed Networks.",
+    "authors": [
+      {
+        "@pid": "s/IonStoica",
+        "text": "Ion Stoica"
+      },
+      {
+        "@pid": "34/5593",
+        "text": "Scott Shenker"
+      },
+      {
+        "@pid": "z/HuiZhang1",
+        "text": "Hui Zhang 0001"
+      }
+    ],
+    "year": "1998",
+    "doi": "10.1145/285237.285273"
+  },
+  {
+    "title": "Achieving Bounded Fairness for Multicast and TCP Traffic in the Internet.",
+    "authors": [
+      {
+        "@pid": "75/642",
+        "text": "Huayan Amy Wang"
+      },
+      {
+        "@pid": "06/6970",
+        "text": "Mischa Schwartz"
+      }
+    ],
+    "year": "1998",
+    "doi": "10.1145/285237.285263"
+  },
+  {
+    "title": "Secure Group Communications Using Key Graphs.",
+    "authors": [
+      {
+        "@pid": "70/245",
+        "text": "Chung Kei Wong"
+      },
+      {
+        "@pid": "g/MohamedGGouda",
+        "text": "Mohamed G. Gouda"
+      },
+      {
+        "@pid": "l/SimonSLam",
+        "text": "Simon S. Lam"
+      }
+    ],
+    "year": "1998",
+    "doi": "10.1145/285237.285260"
+  },
+  {
+    "title": "Proceedings of the ACM SIGCOMM 1998 Conference on Applications, Technologies, Architectures, and Protocols for Computer Communication, August 31 - September 4, 1998, Vancouver, B.C., Canada",
+    "authors": [
+      {
+        "@pid": "11/6305",
+        "text": "Gerald Neufeld"
+      },
+      {
+        "@pid": "01/3854",
+        "text": "Gary S. Delp"
+      },
+      {
+        "@pid": "34/2857",
+        "text": "Jonathan Smith"
+      },
+      {
+        "@pid": "12/6574",
+        "text": "Martha Steenstrup"
+      }
+    ],
+    "year": "1998",
+    "doi": "10.1145/285237"
+  }
+]

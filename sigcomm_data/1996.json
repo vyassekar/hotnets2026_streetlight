@@ -1,0 +1,462 @@
+[
+  {
+    "title": "Removal Policies in Network Caches for World-Wide Web Documents.",
+    "authors": [
+      {
+        "@pid": "95/5152",
+        "text": "Marc Abrams"
+      },
+      {
+        "@pid": "66/2101",
+        "text": "Charles R. Standridge"
+      },
+      {
+        "@pid": "11/3661",
+        "text": "Ghaleb Abdulla"
+      },
+      {
+        "@pid": "f/EdwardAFox",
+        "text": "Edward A. Fox"
+      },
+      {
+        "@pid": "59/2269",
+        "text": "Stephen M. Williams"
+      }
+    ],
+    "year": "1996",
+    "doi": "10.1145/248156.248182"
+  },
+  {
+    "title": "A Reliable and Scalable Striping Protocol.",
+    "authors": [
+      {
+        "@pid": "60/5634",
+        "text": "Hari Adiseshu"
+      },
+      {
+        "@pid": "50/4579",
+        "text": "Guru M. Parulkar"
+      },
+      {
+        "@pid": "v/GeorgeVarghese",
+        "text": "George Varghese"
+      }
+    ],
+    "year": "1996",
+    "doi": "10.1145/248156.248169"
+  },
+  {
+    "title": "Phantom: A Simple and Effective Flow Control Scheme.",
+    "authors": [
+      {
+        "@pid": "a/YAfek",
+        "text": "Yehuda Afek"
+      },
+      {
+        "@pid": "m/YishayMansour",
+        "text": "Yishay Mansour"
+      },
+      {
+        "@pid": "51/5491",
+        "text": "Zvi Ostfeld"
+      }
+    ],
+    "year": "1996",
+    "doi": "10.1145/248156.248172"
+  },
+  {
+    "title": "A Comparison of Mechanisms for Improving TCP Performance over Wireless Links.",
+    "authors": [
+      {
+        "@pid": "b/HariBalakrishnan",
+        "text": "Hari Balakrishnan"
+      },
+      {
+        "@pid": "p/VenkataNPadmanabhan",
+        "text": "Venkata N. Padmanabhan"
+      },
+      {
+        "@pid": "s/SrinivasanSeshan",
+        "text": "Srinivasan Seshan"
+      },
+      {
+        "@pid": "k/RandyHKatz",
+        "text": "Randy H. Katz"
+      }
+    ],
+    "year": "1996",
+    "doi": "10.1145/248156.248179"
+  },
+  {
+    "title": "Simulation Study of the Capacity Effects of Dispersity Routing for Fault Tolerant Realtime Channels.",
+    "authors": {
+      "@pid": "49/399",
+      "text": "Anindo Banerjea"
+    },
+    "year": "1996",
+    "doi": "10.1145/248156.248174"
+  },
+  {
+    "title": "Hierarchical Packet Fair Queueing Algorithms.",
+    "authors": [
+      {
+        "@pid": "64/3574",
+        "text": "Jon C. R. Bennett"
+      },
+      {
+        "@pid": "z/HuiZhang1",
+        "text": "Hui Zhang 0001"
+      }
+    ],
+    "year": "1996",
+    "doi": "10.1145/248156.248170"
+  },
+  {
+    "title": "Speeding up Protocols for Small Messages.",
+    "authors": {
+      "@pid": "72/3726",
+      "text": "Trevor Blackwell"
+    },
+    "year": "1996",
+    "doi": "10.1145/248156.248165"
+  },
+  {
+    "title": "Internet Mobility 4x4.",
+    "authors": [
+      {
+        "@pid": "55/2559",
+        "text": "Stuart Cheshire"
+      },
+      {
+        "@pid": "b/MaryBaker",
+        "text": "Mary Baker"
+      }
+    ],
+    "year": "1996",
+    "doi": "10.1145/248156.248184"
+  },
+  {
+    "title": "Generating Efficient Protocol Code from an Abstract Specification.",
+    "authors": [
+      {
+        "@pid": "66/5037",
+        "text": "Walid Dabbous"
+      },
+      {
+        "@pid": "93/1254",
+        "text": "Sean W. O&apos;Malley"
+      },
+      {
+        "@pid": "77/1880",
+        "text": "Claude Castelluccia"
+      }
+    ],
+    "year": "1996",
+    "doi": "10.1145/248156.248163"
+  },
+  {
+    "title": "Measurement and Analysis of the Error Characteristics of an In-Building Wireless Network.",
+    "authors": [
+      {
+        "@pid": "67/4836",
+        "text": "David A. Eckhardt"
+      },
+      {
+        "@pid": "s/PeterSteenkiste",
+        "text": "Peter Steenkiste"
+      }
+    ],
+    "year": "1996",
+    "doi": "10.1145/248156.248178"
+  },
+  {
+    "title": "DPF: Fast, Flexible Message Demultiplexing Using Dynamic Code Generation.",
+    "authors": [
+      {
+        "@pid": "e/DREngler",
+        "text": "Dawson R. Engler"
+      },
+      {
+        "@pid": "k/MFransKaashoek",
+        "text": "M. Frans Kaashoek"
+      }
+    ],
+    "year": "1996",
+    "doi": "10.1145/248156.248162"
+  },
+  {
+    "title": "Efficient Support of Delay and Rate Guarantees in an Internet.",
+    "authors": [
+      {
+        "@pid": "13/55",
+        "text": "Leonidas Georgiadis"
+      },
+      {
+        "@pid": "15/745",
+        "text": "Roch Gu\u00e9rin"
+      },
+      {
+        "@pid": "74/2651",
+        "text": "Vinod G. J. Peris"
+      },
+      {
+        "@pid": "66/4522",
+        "text": "Raju Rajan"
+      }
+    ],
+    "year": "1996",
+    "doi": "10.1145/248156.248167"
+  },
+  {
+    "title": "Multicasting Protocols for High-Speed, Wormhole-Routing Local Area Networks.",
+    "authors": [
+      {
+        "@pid": "g/MarioGerla",
+        "text": "Mario Gerla"
+      },
+      {
+        "@pid": "21/5764",
+        "text": "Prasasth Palnati"
+      },
+      {
+        "@pid": "03/6796",
+        "text": "Simon Walton"
+      }
+    ],
+    "year": "1996",
+    "doi": "10.1145/248156.248173"
+  },
+  {
+    "title": "Measuring the Performance of Communication Middleware on High-Speed Networks.",
+    "authors": [
+      {
+        "@pid": "83/287",
+        "text": "Aniruddha S. Gokhale"
+      },
+      {
+        "@pid": "s/DouglasCSchmidt",
+        "text": "Douglas C. Schmidt"
+      }
+    ],
+    "year": "1996",
+    "doi": "10.1145/248156.248183"
+  },
+  {
+    "title": "Start-Time Fair Queueing: A Scheduling Algorithm for Integrated Services Packet Switching Networks.",
+    "authors": [
+      {
+        "@pid": "77/2307-1",
+        "text": "Pawan Goyal 0001"
+      },
+      {
+        "@pid": "v/HarrickMVin",
+        "text": "Harrick M. Vin"
+      },
+      {
+        "@pid": "03/4505",
+        "text": "Haichen Cheng"
+      }
+    ],
+    "year": "1996",
+    "doi": "10.1145/248156.248171"
+  },
+  {
+    "title": "On the Relevance of Long-Range Dependence in Network Traffic.",
+    "authors": [
+      {
+        "@pid": "g/MGrossglauser",
+        "text": "Matthias Grossglauser"
+      },
+      {
+        "@pid": "b/JCBolot",
+        "text": "Jean-Chrysostome Bolot"
+      }
+    ],
+    "year": "1996",
+    "doi": "10.1145/248156.248159"
+  },
+  {
+    "title": "Improving the Start-Up Behavior of a Congestion Control Scheme for TCP.",
+    "authors": {
+      "@pid": "97/2684",
+      "text": "Janey C. Hoe"
+    },
+    "year": "1996",
+    "doi": "10.1145/248156.248180"
+  },
+  {
+    "title": "Adaptive Resource Management Algorithms for Indoor Mobile Computing Environments.",
+    "authors": [
+      {
+        "@pid": "55/758",
+        "text": "Songwu Lu"
+      },
+      {
+        "@pid": "07/3520",
+        "text": "Vaduvur Bharghavan"
+      }
+    ],
+    "year": "1996",
+    "doi": "10.1145/248156.248177"
+  },
+  {
+    "title": "Routing High-Bandwidth Traffic in Max-Min Fair Share Networks.",
+    "authors": [
+      {
+        "@pid": "44/6631",
+        "text": "Qingming Ma"
+      },
+      {
+        "@pid": "s/PeterSteenkiste",
+        "text": "Peter Steenkiste"
+      },
+      {
+        "@pid": "z/HuiZhang1",
+        "text": "Hui Zhang 0001"
+      }
+    ],
+    "year": "1996",
+    "doi": "10.1145/248156.248175"
+  },
+  {
+    "title": "Forward Acknowledgement: Refining TCP Congestion Control.",
+    "authors": [
+      {
+        "@pid": "00/3534",
+        "text": "Matthew Mathis"
+      },
+      {
+        "@pid": "53/3885",
+        "text": "Jamshid Mahdavi"
+      }
+    ],
+    "year": "1996",
+    "doi": "10.1145/248156.248181"
+  },
+  {
+    "title": "Receiver-Driven Layered Multicast.",
+    "authors": [
+      {
+        "@pid": "47/2953",
+        "text": "Steven McCanne"
+      },
+      {
+        "@pid": "50/2038",
+        "text": "Van Jacobson"
+      },
+      {
+        "@pid": "v/MVetterli",
+        "text": "Martin Vetterli"
+      }
+    ],
+    "year": "1996",
+    "doi": "10.1145/248156.248168"
+  },
+  {
+    "title": "Analysis of Techniques to Improve Protocol Processing Latency.",
+    "authors": [
+      {
+        "@pid": "12/2629",
+        "text": "David Mosberger"
+      },
+      {
+        "@pid": "p/LLPeterson",
+        "text": "Larry L. Peterson"
+      },
+      {
+        "@pid": "97/3677",
+        "text": "Patrick G. Bridges"
+      },
+      {
+        "@pid": "93/1254",
+        "text": "Sean W. O&apos;Malley"
+      }
+    ],
+    "year": "1996",
+    "doi": "10.1145/248156.248164"
+  },
+  {
+    "title": "End-to-end Routing Behavior in the Internet.",
+    "authors": {
+      "@pid": "p/VernPaxson",
+      "text": "Vern Paxson"
+    },
+    "year": "1996",
+    "doi": "10.1145/248156.248160"
+  },
+  {
+    "title": "Masking the Overhead of Protocol Layering.",
+    "authors": {
+      "@pid": "r/RvRenesse",
+      "text": "Robbert van Renesse"
+    },
+    "year": "1996",
+    "doi": "10.1145/248156.248166"
+  },
+  {
+    "title": "The Importance of Long-Range Dependence of VBR Video Traffic in ATM Traffic Engineering: Myths and Realities.",
+    "authors": [
+      {
+        "@pid": "20/4160",
+        "text": "Bong K. Ryu"
+      },
+      {
+        "@pid": "75/6446",
+        "text": "Anwar Elwalid"
+      }
+    ],
+    "year": "1996",
+    "doi": "10.1145/248156.248158"
+  },
+  {
+    "title": "A Channel Access Scheme for Large Dense Packet Radio Networks.",
+    "authors": {
+      "@pid": "06/6809",
+      "text": "Timothy J. Shepard"
+    },
+    "year": "1996",
+    "doi": "10.1145/248156.248176"
+  },
+  {
+    "title": "ASHs: Application-Specific Handlers for High-Performance Messaging.",
+    "authors": [
+      {
+        "@pid": "53/6138",
+        "text": "Deborah A. Wallach"
+      },
+      {
+        "@pid": "e/DREngler",
+        "text": "Dawson R. Engler"
+      },
+      {
+        "@pid": "k/MFransKaashoek",
+        "text": "M. Frans Kaashoek"
+      }
+    ],
+    "year": "1996",
+    "doi": "10.1145/248156.248161"
+  },
+  {
+    "title": "Proceedings of the ACM SIGCOMM 1996 Conference on Applications, Technologies, Architectures, and Protocols for Computer Communication, Stanford, CA, USA, August 26-30, 1996",
+    "authors": [
+      {
+        "@pid": "e/DeborahEstrin",
+        "text": "Deborah Estrin"
+      },
+      {
+        "@pid": "25/1323",
+        "text": "Sally Floyd"
+      },
+      {
+        "@pid": "45/6587",
+        "text": "Craig Partridge"
+      },
+      {
+        "@pid": "12/6574",
+        "text": "Martha Steenstrup"
+      }
+    ],
+    "year": "1996",
+    "doi": "10.1145/248156"
+  }
+]

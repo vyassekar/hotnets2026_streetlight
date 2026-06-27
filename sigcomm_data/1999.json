@@ -1,0 +1,463 @@
+[
+  {
+    "title": "On Estimating End-to-End Network Path Properties.",
+    "authors": [
+      {
+        "@pid": "31/1402",
+        "text": "Mark Allman"
+      },
+      {
+        "@pid": "p/VernPaxson",
+        "text": "Vern Paxson"
+      }
+    ],
+    "year": "1999",
+    "doi": "10.1145/316188.316230"
+  },
+  {
+    "title": "An Integrated Congestion Management Architecture for Internet Hosts.",
+    "authors": [
+      {
+        "@pid": "b/HariBalakrishnan",
+        "text": "Hari Balakrishnan"
+      },
+      {
+        "@pid": "54/75",
+        "text": "Hariharan Shankar Rahul"
+      },
+      {
+        "@pid": "s/SrinivasanSeshan",
+        "text": "Srinivasan Seshan"
+      }
+    ],
+    "year": "1999",
+    "doi": "10.1145/316188.316220"
+  },
+  {
+    "title": "BPF+: Exploiting Global Data-Flow Optimization in a Generalized Packet Filter Architecture.",
+    "authors": [
+      {
+        "@pid": "68/0",
+        "text": "Andrew Begel"
+      },
+      {
+        "@pid": "47/2953",
+        "text": "Steven McCanne"
+      },
+      {
+        "@pid": "31/6647",
+        "text": "Susan L. Graham"
+      }
+    ],
+    "year": "1999",
+    "doi": "10.1145/316188.316214"
+  },
+  {
+    "title": "Routing with a Clue.",
+    "authors": [
+      {
+        "@pid": "b/ABremlerBarr",
+        "text": "Anat Bremler-Barr"
+      },
+      {
+        "@pid": "a/YAfek",
+        "text": "Yehuda Afek"
+      },
+      {
+        "@pid": "h/SarielHarPeled",
+        "text": "Sariel Har-Peled"
+      }
+    ],
+    "year": "1999",
+    "doi": "10.1145/316188.316223"
+  },
+  {
+    "title": "Proportional Differentiated Services: Delay Differentiation and Packet Scheduling.",
+    "authors": [
+      {
+        "@pid": "d/ConstantinosDovrolis",
+        "text": "Constantinos Dovrolis"
+      },
+      {
+        "@pid": "61/5574",
+        "text": "Dimitrios Stiliadis"
+      },
+      {
+        "@pid": "r/PRamanathan",
+        "text": "Parameswaran Ramanathan"
+      }
+    ],
+    "year": "1999",
+    "doi": "10.1145/316188.316211"
+  },
+  {
+    "title": "Using Pathchar to Estimate Internet Link Characteristics.",
+    "authors": {
+      "@pid": "62/6735",
+      "text": "Allen B. Downey"
+    },
+    "year": "1999",
+    "doi": "10.1145/316188.316228"
+  },
+  {
+    "title": "A Flexible Model for Resource Management in Virtual Private Networks.",
+    "authors": [
+      {
+        "@pid": "d/NickGDuffield",
+        "text": "Nick G. Duffield"
+      },
+      {
+        "@pid": "77/2307-1",
+        "text": "Pawan Goyal 0001"
+      },
+      {
+        "@pid": "g/AlbertGGreenberg",
+        "text": "Albert G. Greenberg"
+      },
+      {
+        "@pid": "73/673",
+        "text": "Partho Pratim Mishra"
+      },
+      {
+        "@pid": "r/KKRamakrishnan",
+        "text": "K. K. Ramakrishnan"
+      },
+      {
+        "@pid": "m/JEvanderMerwe",
+        "text": "Jacobus E. van der Merwe"
+      }
+    ],
+    "year": "1999",
+    "doi": "10.1145/316188.316209"
+  },
+  {
+    "title": "On Power-law Relationships of the Internet Topology.",
+    "authors": [
+      {
+        "@pid": "f/MichalisFaloutsos",
+        "text": "Michalis Faloutsos"
+      },
+      {
+        "@pid": "f/PetrosFaloutsos",
+        "text": "Petros Faloutsos"
+      },
+      {
+        "@pid": "f/CFaloutsos",
+        "text": "Christos Faloutsos"
+      }
+    ],
+    "year": "1999",
+    "doi": "10.1145/316188.316229"
+  },
+  {
+    "title": "Dynamics of IP Traffic: A Study of the Role of Variability and the Impact of Control.",
+    "authors": [
+      {
+        "@pid": "f/AnjaFeldmann",
+        "text": "Anja Feldmann"
+      },
+      {
+        "@pid": "01/5657",
+        "text": "Anna C. Gilbert"
+      },
+      {
+        "@pid": "36/1561",
+        "text": "Polly Huang"
+      },
+      {
+        "@pid": "w/WalterWillinger",
+        "text": "Walter Willinger"
+      }
+    ],
+    "year": "1999",
+    "doi": "10.1145/316188.316235"
+  },
+  {
+    "title": "An Analysis of BGP Convergence Properties.",
+    "authors": [
+      {
+        "@pid": "g/TimothyGGriffin",
+        "text": "Timothy Griffin"
+      },
+      {
+        "@pid": "94/1460",
+        "text": "Gordon T. Wilfong"
+      }
+    ],
+    "year": "1999",
+    "doi": "10.1145/316188.316231"
+  },
+  {
+    "title": "Packet Classification on Multiple Fields.",
+    "authors": [
+      {
+        "@pid": "92/4081-2",
+        "text": "Pankaj Gupta 0002"
+      },
+      {
+        "@pid": "m/NickMcKeown",
+        "text": "Nick McKeown"
+      }
+    ],
+    "year": "1999",
+    "doi": "10.1145/316188.316217"
+  },
+  {
+    "title": "IP Multicast Channels: EXPRESS Support for Large-scale Single-source Applications.",
+    "authors": [
+      {
+        "@pid": "19/910",
+        "text": "Hugh W. Holbrook"
+      },
+      {
+        "@pid": "c/DRCheriton",
+        "text": "David R. Cheriton"
+      }
+    ],
+    "year": "1999",
+    "doi": "10.1145/316188.316207"
+  },
+  {
+    "title": "A Readable TCP in the Prolac Protocol Language.",
+    "authors": [
+      {
+        "@pid": "78/5231",
+        "text": "Eddie Kohler"
+      },
+      {
+        "@pid": "k/MFransKaashoek",
+        "text": "M. Frans Kaashoek"
+      },
+      {
+        "@pid": "37/5470",
+        "text": "David R. Montgomery"
+      }
+    ],
+    "year": "1999",
+    "doi": "10.1145/316188.316200"
+  },
+  {
+    "title": "Scaling of Multicast Trees: Comments on the Chuang-Sirbu Scaling Law.",
+    "authors": [
+      {
+        "@pid": "77/1373",
+        "text": "Graham Phillips"
+      },
+      {
+        "@pid": "34/5593",
+        "text": "Scott Shenker"
+      },
+      {
+        "@pid": "57/2133",
+        "text": "Hongsuda Tangmunarunkit"
+      }
+    ],
+    "year": "1999",
+    "doi": "10.1145/316188.316205"
+  },
+  {
+    "title": "A Model, Analysis, and Protocol Framework for Soft State-Based Communication.",
+    "authors": [
+      {
+        "@pid": "24/5745",
+        "text": "Suchitra Raman"
+      },
+      {
+        "@pid": "47/2953",
+        "text": "Steven McCanne"
+      }
+    ],
+    "year": "1999",
+    "doi": "10.1145/316188.316202"
+  },
+  {
+    "title": "Quality Adaptation for Congestion Controlled Video Playback over the Internet.",
+    "authors": [
+      {
+        "@pid": "84/5465",
+        "text": "Reza Rejaie"
+      },
+      {
+        "@pid": "h/MarkHandley",
+        "text": "Mark Handley"
+      },
+      {
+        "@pid": "e/DeborahEstrin",
+        "text": "Deborah Estrin"
+      }
+    ],
+    "year": "1999",
+    "doi": "10.1145/316188.316222"
+  },
+  {
+    "title": "The Impact of Multicast Layering on Network Fairness.",
+    "authors": [
+      {
+        "@pid": "r/DanRubenstein",
+        "text": "Dan Rubenstein"
+      },
+      {
+        "@pid": "k/JamesFKurose",
+        "text": "James F. Kurose"
+      },
+      {
+        "@pid": "t/DonaldFTowsley",
+        "text": "Donald F. Towsley"
+      }
+    ],
+    "year": "1999",
+    "doi": "10.1145/316188.316203"
+  },
+  {
+    "title": "The End-to-End Effects of Internet Path Selection.",
+    "authors": [
+      {
+        "@pid": "s/StefanSavage",
+        "text": "Stefan Savage"
+      },
+      {
+        "@pid": "00/2313",
+        "text": "Andy Collins"
+      },
+      {
+        "@pid": "04/1809",
+        "text": "Eric Hoffman"
+      },
+      {
+        "@pid": "04/1065",
+        "text": "John Snell"
+      },
+      {
+        "@pid": "a/ThomasEAnderson",
+        "text": "Thomas E. Anderson"
+      }
+    ],
+    "year": "1999",
+    "doi": "10.1145/316188.316233"
+  },
+  {
+    "title": "Load-Sensitive Routing of Long-Lived IP Flows.",
+    "authors": [
+      {
+        "@pid": "55/654",
+        "text": "Anees Shaikh"
+      },
+      {
+        "@pid": "r/JenniferRexford",
+        "text": "Jennifer Rexford"
+      },
+      {
+        "@pid": "s/KangGShin",
+        "text": "Kang G. Shin"
+      }
+    ],
+    "year": "1999",
+    "doi": "10.1145/316188.316225"
+  },
+  {
+    "title": "KHIP - A Scalable Protocol for Secure Multicast Routing.",
+    "authors": [
+      {
+        "@pid": "82/3920",
+        "text": "Clay Shields"
+      },
+      {
+        "@pid": "g/JJGarciaLunaAceves",
+        "text": "J. J. Garcia-Luna-Aceves"
+      }
+    ],
+    "year": "1999",
+    "doi": "10.1145/316188.316206"
+  },
+  {
+    "title": "Packet Classification Using Tuple Space Search.",
+    "authors": [
+      {
+        "@pid": "00/513",
+        "text": "Venkatachary Srinivasan"
+      },
+      {
+        "@pid": "s/SubhashSuri",
+        "text": "Subhash Suri"
+      },
+      {
+        "@pid": "v/GeorgeVarghese",
+        "text": "George Varghese"
+      }
+    ],
+    "year": "1999",
+    "doi": "10.1145/316188.316216"
+  },
+  {
+    "title": "Providing Guaranteed Services without Per Flow Management.",
+    "authors": [
+      {
+        "@pid": "s/IonStoica",
+        "text": "Ion Stoica"
+      },
+      {
+        "@pid": "z/HuiZhang1",
+        "text": "Hui Zhang 0001"
+      }
+    ],
+    "year": "1999",
+    "doi": "10.1145/316188.316208"
+  },
+  {
+    "title": "A Simple Approximation to Minimum-Delay Routing.",
+    "authors": [
+      {
+        "@pid": "41/1207",
+        "text": "Srinivas Vutukury"
+      },
+      {
+        "@pid": "g/JJGarciaLunaAceves",
+        "text": "J. J. Garcia-Luna-Aceves"
+      }
+    ],
+    "year": "1999",
+    "doi": "10.1145/316188.316227"
+  },
+  {
+    "title": "A Scalable Web Cache Consistency Architecture.",
+    "authors": [
+      {
+        "@pid": "41/6496",
+        "text": "Haobo Yu"
+      },
+      {
+        "@pid": "18/4100",
+        "text": "Lee Breslau"
+      },
+      {
+        "@pid": "34/5593",
+        "text": "Scott Shenker"
+      }
+    ],
+    "year": "1999",
+    "doi": "10.1145/316188.316219"
+  },
+  {
+    "title": "Proceedings of the ACM SIGCOMM 1999 Conference on Applications, Technologies, Architectures, and Protocols for Computer Communication, August 30 - September 3, 1999, Cambridge, Massachusetts, USA",
+    "authors": [
+      {
+        "@pid": "51/3660",
+        "text": "Lyman Chapin"
+      },
+      {
+        "@pid": "65/5400",
+        "text": "James P. G. Sterbenz"
+      },
+      {
+        "@pid": "50/4579",
+        "text": "Guru M. Parulkar"
+      },
+      {
+        "@pid": "t/JonathanSTurner",
+        "text": "Jonathan S. Turner"
+      }
+    ],
+    "year": "1999",
+    "doi": "10.1145/316188"
+  }
+]

@@ -1,0 +1,442 @@
+[
+  {
+    "title": "On the impact of policing and rate guarantees in DiffServ networks: a video streaming application perspective.",
+    "authors": [
+      {
+        "@pid": "84/4901",
+        "text": "Wael Ashmawi"
+      },
+      {
+        "@pid": "15/745",
+        "text": "Roch Gu\u00e9rin"
+      },
+      {
+        "@pid": "53/2605",
+        "text": "Stephen Wolf"
+      },
+      {
+        "@pid": "26/246",
+        "text": "Margaret H. Pinson"
+      }
+    ],
+    "year": "2001",
+    "doi": "10.1145/383059.383066"
+  },
+  {
+    "title": "Scalable packet classification.",
+    "authors": [
+      {
+        "@pid": "28/181",
+        "text": "Florin Baboescu"
+      },
+      {
+        "@pid": "v/GeorgeVarghese",
+        "text": "George Varghese"
+      }
+    ],
+    "year": "2001",
+    "doi": "10.1145/383059.383075"
+  },
+  {
+    "title": "Dynamic behavior of slowly-responsive congestion control algorithms.",
+    "authors": [
+      {
+        "@pid": "69/2945",
+        "text": "Deepak Bansal"
+      },
+      {
+        "@pid": "b/HariBalakrishnan",
+        "text": "Hari Balakrishnan"
+      },
+      {
+        "@pid": "25/1323",
+        "text": "Sally Floyd"
+      },
+      {
+        "@pid": "34/5593",
+        "text": "Scott Shenker"
+      }
+    ],
+    "year": "2001",
+    "doi": "10.1145/383059.383080"
+  },
+  {
+    "title": "Stability issues in OSPF routing.",
+    "authors": [
+      {
+        "@pid": "39/1541",
+        "text": "Anindya Basu"
+      },
+      {
+        "@pid": "51/4246",
+        "text": "Jon G. Riecke"
+      }
+    ],
+    "year": "2001",
+    "doi": "10.1145/383059.383077"
+  },
+  {
+    "title": "Fair queuing for aggregated multiple links.",
+    "authors": [
+      {
+        "@pid": "54/2988",
+        "text": "Josep M. Blanquer"
+      },
+      {
+        "@pid": "o/BanuOzden",
+        "text": "Banu \u00d6zden"
+      }
+    ],
+    "year": "2001",
+    "doi": "10.1145/383059.383074"
+  },
+  {
+    "title": "Enabling conferencing applications on the internet using an overlay muilticast architecture.",
+    "authors": [
+      {
+        "@pid": "62/999",
+        "text": "Yang Chu"
+      },
+      {
+        "@pid": "r/SanjayGRao",
+        "text": "Sanjay G. Rao"
+      },
+      {
+        "@pid": "s/SrinivasanSeshan",
+        "text": "Srinivasan Seshan"
+      },
+      {
+        "@pid": "z/HuiZhang1",
+        "text": "Hui Zhang 0001"
+      }
+    ],
+    "year": "2001",
+    "doi": "10.1145/383059.383064"
+  },
+  {
+    "title": "SRR: An O(1) time complexity packet scheduler for flows in multi-service packet networks.",
+    "authors": {
+      "@pid": "95/4962",
+      "text": "Chuanxiong Guo"
+    },
+    "year": "2001",
+    "doi": "10.1145/383059.383076"
+  },
+  {
+    "title": "Aging through cascaded caches: performance issues in the distribution of web content.",
+    "authors": [
+      {
+        "@pid": "40/1039",
+        "text": "Edith Cohen"
+      },
+      {
+        "@pid": "48/3950",
+        "text": "Haim Kaplan"
+      }
+    ],
+    "year": "2001",
+    "doi": "10.1145/383059.383063"
+  },
+  {
+    "title": "Hop by hop multicast routing protocol.",
+    "authors": [
+      {
+        "@pid": "51/7019",
+        "text": "Lu\u00eds Henrique Maciel Kosmalski Costa"
+      },
+      {
+        "@pid": "35/4858",
+        "text": "Serge Fdida"
+      },
+      {
+        "@pid": "18/2077",
+        "text": "Otto Carlos Muniz Bandeira Duarte"
+      }
+    ],
+    "year": "2001",
+    "doi": "10.1145/383059.383079"
+  },
+  {
+    "title": "Statistical bandwidth sharing: a study of congestion at flow level.",
+    "authors": [
+      {
+        "@pid": "14/2339",
+        "text": "Slim Ben Fredj"
+      },
+      {
+        "@pid": "313/7424",
+        "text": "Thomas Bonald"
+      },
+      {
+        "@pid": "p/AlexandreProutiere",
+        "text": "Alexandre Prouti\u00e8re"
+      },
+      {
+        "@pid": "14/6998",
+        "text": "G. R\u00e9gni\u00e9"
+      },
+      {
+        "@pid": "73/1508",
+        "text": "James W. Roberts"
+      }
+    ],
+    "year": "2001",
+    "doi": "10.1145/383059.383068"
+  },
+  {
+    "title": "Algorithms for provisioning virtual private networks in the hose model.",
+    "authors": [
+      {
+        "@pid": "k/AmitKumar1",
+        "text": "Amit Kumar 0001"
+      },
+      {
+        "@pid": "r/RajeevRastogi",
+        "text": "Rajeev Rastogi"
+      },
+      {
+        "@pid": "s/AbrahamSilberschatz",
+        "text": "Abraham Silberschatz"
+      },
+      {
+        "@pid": "09/2055",
+        "text": "B\u00fclent Yener"
+      }
+    ],
+    "year": "2001",
+    "doi": "10.1145/383059.383070"
+  },
+  {
+    "title": "Analysis and design of an adaptive virtual queue (AVQ) algorithm for active queue management.",
+    "authors": [
+      {
+        "@pid": "76/4021",
+        "text": "Srisankar S. Kunniyur"
+      },
+      {
+        "@pid": "s/RSrikant",
+        "text": "Rayadurgam Srikant"
+      }
+    ],
+    "year": "2001",
+    "doi": "10.1145/383059.383069"
+  },
+  {
+    "title": "Topology discovery for large ethernet networks.",
+    "authors": [
+      {
+        "@pid": "41/6063",
+        "text": "Bruce Lowekamp"
+      },
+      {
+        "@pid": "29/1660",
+        "text": "David R. O&apos;Hallaron"
+      },
+      {
+        "@pid": "g/ThomasRGross",
+        "text": "Thomas R. Gross"
+      }
+    ],
+    "year": "2001",
+    "doi": "10.1145/383059.383078"
+  },
+  {
+    "title": "Scalable on-demand media streaming with packet loss recovery.",
+    "authors": [
+      {
+        "@pid": "m/AnirbanMahanti",
+        "text": "Anirban Mahanti"
+      },
+      {
+        "@pid": "50/5314",
+        "text": "Derek L. Eager"
+      },
+      {
+        "@pid": "v/MaryKVernon",
+        "text": "Mary K. Vernon"
+      },
+      {
+        "@pid": "61/6680",
+        "text": "David Sundaram-Stukel"
+      }
+    ],
+    "year": "2001",
+    "doi": "10.1145/383059.383067"
+  },
+  {
+    "title": "An investigation of geographic mapping techniques for internet hosts.",
+    "authors": [
+      {
+        "@pid": "p/VenkataNPadmanabhan",
+        "text": "Venkata N. Padmanabhan"
+      },
+      {
+        "@pid": "85/5401",
+        "text": "Lakshminarayanan Subramanian"
+      }
+    ],
+    "year": "2001",
+    "doi": "10.1145/383059.383073"
+  },
+  {
+    "title": "On inferring TCP behavior.",
+    "authors": [
+      {
+        "@pid": "p/JPadhye",
+        "text": "Jitendra Padhye"
+      },
+      {
+        "@pid": "25/1323",
+        "text": "Sally Floyd"
+      }
+    ],
+    "year": "2001",
+    "doi": "10.1145/383059.383083"
+  },
+  {
+    "title": "On the effectiveness of route-based packet filtering for distributed DoS attack prevention in power-law internets.",
+    "authors": [
+      {
+        "@pid": "p/KihongPark",
+        "text": "Kihong Park"
+      },
+      {
+        "@pid": "75/4485",
+        "text": "Heejo Lee"
+      }
+    ],
+    "year": "2001",
+    "doi": "10.1145/383059.383061"
+  },
+  {
+    "title": "IPNL: A NAT-extended internet architecture.",
+    "authors": [
+      {
+        "@pid": "f/PaulFrancis",
+        "text": "Paul Francis"
+      },
+      {
+        "@pid": "46/5713",
+        "text": "Ramakrishna Gummadi"
+      }
+    ],
+    "year": "2001",
+    "doi": "10.1145/383059.383065"
+  },
+  {
+    "title": "A scalable content-addressable network.",
+    "authors": [
+      {
+        "@pid": "68/5579",
+        "text": "Sylvia Ratnasamy"
+      },
+      {
+        "@pid": "f/PaulFrancis",
+        "text": "Paul Francis"
+      },
+      {
+        "@pid": "h/MarkHandley",
+        "text": "Mark Handley"
+      },
+      {
+        "@pid": "k/RichardMKarp",
+        "text": "Richard M. Karp"
+      },
+      {
+        "@pid": "34/5593",
+        "text": "Scott Shenker"
+      }
+    ],
+    "year": "2001",
+    "doi": "10.1145/383059.383072"
+  },
+  {
+    "title": "Hash-based IP traceback.",
+    "authors": {
+      "@pid": "s/AlexCSnoeren",
+      "text": "Alex C. Snoeren"
+    },
+    "year": "2001",
+    "doi": "10.1145/383059.383060"
+  },
+  {
+    "title": "Chord: A scalable peer-to-peer lookup service for internet applications.",
+    "authors": [
+      {
+        "@pid": "s/IonStoica",
+        "text": "Ion Stoica"
+      },
+      {
+        "@pid": "82/11191",
+        "text": "Robert Morris 0005"
+      },
+      {
+        "@pid": "k/DavidRKarger",
+        "text": "David R. Karger"
+      },
+      {
+        "@pid": "k/MFransKaashoek",
+        "text": "M. Frans Kaashoek"
+      },
+      {
+        "@pid": "b/HariBalakrishnan",
+        "text": "Hari Balakrishnan"
+      }
+    ],
+    "year": "2001",
+    "doi": "10.1145/383059.383071"
+  },
+  {
+    "title": "Extending equation-based congestion control to multicast applications.",
+    "authors": [
+      {
+        "@pid": "07/3803",
+        "text": "J\u00f6rg Widmer"
+      },
+      {
+        "@pid": "h/MarkHandley",
+        "text": "Mark Handley"
+      }
+    ],
+    "year": "2001",
+    "doi": "10.1145/383059.383081"
+  },
+  {
+    "title": "Reliable group rekeying: a performance analysis.",
+    "authors": [
+      {
+        "@pid": "y/YangRichardYang",
+        "text": "Yang Richard Yang"
+      },
+      {
+        "@pid": "l/XiaozhouSteveLi",
+        "text": "Xiaozhou (Steve) Li"
+      },
+      {
+        "@pid": "09/241",
+        "text": "X. Brian Zhang"
+      },
+      {
+        "@pid": "l/SimonSLam",
+        "text": "Simon S. Lam"
+      }
+    ],
+    "year": "2001",
+    "doi": "10.1145/383059.383062"
+  },
+  {
+    "title": "Proceedings of the ACM SIGCOMM 2001 Conference on Applications, Technologies, Architectures, and Protocols for Computer Communication, August 27-31, 2001, San Diego, CA, USA",
+    "authors": [
+      {
+        "@pid": "34/2774",
+        "text": "Rene L. Cruz"
+      },
+      {
+        "@pid": "v/GeorgeVarghese",
+        "text": "George Varghese"
+      }
+    ],
+    "year": "2001",
+    "doi": "10.1145/383059"
+  }
+]

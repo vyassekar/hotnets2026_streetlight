@@ -1,0 +1,898 @@
+[
+  {
+    "title": "A scalable, commodity data center network architecture.",
+    "authors": [
+      {
+        "@pid": "77/2383",
+        "text": "Mohammad Al-Fares"
+      },
+      {
+        "@pid": "77/1043",
+        "text": "Alexander Loukissas"
+      },
+      {
+        "@pid": "v/AminVahdat",
+        "text": "Amin Vahdat"
+      }
+    ],
+    "year": "2008",
+    "doi": "10.1145/1402958.1402967"
+  },
+  {
+    "title": "Shadow configuration as a network management primitive.",
+    "authors": [
+      {
+        "@pid": "33/2282",
+        "text": "Richard Alimi"
+      },
+      {
+        "@pid": "44/6292",
+        "text": "Ye Wang"
+      },
+      {
+        "@pid": "y/YangRichardYang",
+        "text": "Yang Richard Yang"
+      }
+    ],
+    "year": "2008",
+    "doi": "10.1145/1402958.1402972"
+  },
+  {
+    "title": "Packet caches on routers: the implications of universal redundant traffic elimination.",
+    "authors": [
+      {
+        "@pid": "96/3486",
+        "text": "Ashok Anand"
+      },
+      {
+        "@pid": "02/2061",
+        "text": "Archit Gupta"
+      },
+      {
+        "@pid": "a/AdityaAkella",
+        "text": "Aditya Akella"
+      },
+      {
+        "@pid": "s/SrinivasanSeshan",
+        "text": "Srinivasan Seshan"
+      },
+      {
+        "@pid": "34/5593",
+        "text": "Scott Shenker"
+      }
+    ],
+    "year": "2008",
+    "doi": "10.1145/1402958.1402984"
+  },
+  {
+    "title": "Accountable internet protocol (aip).",
+    "authors": [
+      {
+        "@pid": "a/DavidGAndersen",
+        "text": "David G. Andersen"
+      },
+      {
+        "@pid": "b/HariBalakrishnan",
+        "text": "Hari Balakrishnan"
+      },
+      {
+        "@pid": "87/840",
+        "text": "Nick Feamster"
+      },
+      {
+        "@pid": "93/6926",
+        "text": "Teemu Koponen"
+      },
+      {
+        "@pid": "97/4232",
+        "text": "Daekyeong Moon"
+      },
+      {
+        "@pid": "34/5593",
+        "text": "Scott Shenker"
+      }
+    ],
+    "year": "2008",
+    "doi": "10.1145/1402958.1402997"
+  },
+  {
+    "title": "Interactive wifi connectivity for moving vehicles.",
+    "authors": [
+      {
+        "@pid": "35/1211",
+        "text": "Aruna Balasubramanian"
+      },
+      {
+        "@pid": "81/6327",
+        "text": "Ratul Mahajan"
+      },
+      {
+        "@pid": "v/ArunVenkataramani",
+        "text": "Arun Venkataramani"
+      },
+      {
+        "@pid": "l/BrianNeilLevine",
+        "text": "Brian Neil Levine"
+      },
+      {
+        "@pid": "z/JZahorjan",
+        "text": "John Zahorjan"
+      }
+    ],
+    "year": "2008",
+    "doi": "10.1145/1402958.1403006"
+  },
+  {
+    "title": "Donnybrook: enabling large-scale, high-speed, peer-to-peer games.",
+    "authors": [
+      {
+        "@pid": "90/6506",
+        "text": "Ashwin R. Bharambe"
+      },
+      {
+        "@pid": "87/1231",
+        "text": "John R. Douceur"
+      },
+      {
+        "@pid": "25/3228",
+        "text": "Jacob R. Lorch"
+      },
+      {
+        "@pid": "m/ThomasMoscibroda",
+        "text": "Thomas Moscibroda"
+      },
+      {
+        "@pid": "17/2705",
+        "text": "Jeffrey Pang"
+      },
+      {
+        "@pid": "s/SrinivasanSeshan",
+        "text": "Srinivasan Seshan"
+      },
+      {
+        "@pid": "37/5882",
+        "text": "Xinyu Zhuang"
+      }
+    ],
+    "year": "2008",
+    "doi": "10.1145/1402958.1403002"
+  },
+  {
+    "title": "A case for adapting channel width in wireless networks.",
+    "authors": [
+      {
+        "@pid": "99/2097",
+        "text": "Ranveer Chandra"
+      },
+      {
+        "@pid": "81/6327",
+        "text": "Ratul Mahajan"
+      },
+      {
+        "@pid": "m/ThomasMoscibroda",
+        "text": "Thomas Moscibroda"
+      },
+      {
+        "@pid": "88/5233",
+        "text": "Ramya Raghavendra"
+      },
+      {
+        "@pid": "b/ParamvirBahl",
+        "text": "Paramvir Bahl"
+      }
+    ],
+    "year": "2008",
+    "doi": "10.1145/1402958.1402975"
+  },
+  {
+    "title": "Taming the torrent: a practical approach to reducing cross-isp traffic in peer-to-peer systems.",
+    "authors": [
+      {
+        "@pid": "48/6854",
+        "text": "David R. Choffnes"
+      },
+      {
+        "@pid": "b/FabianEBustamante",
+        "text": "Fabi\u00e1n E. Bustamante"
+      }
+    ],
+    "year": "2008",
+    "doi": "10.1145/1402958.1403000"
+  },
+  {
+    "title": "Satellitelab: adding heterogeneity to planetary-scale network testbeds.",
+    "authors": [
+      {
+        "@pid": "24/5891",
+        "text": "Marcel Dischinger"
+      },
+      {
+        "@pid": "60/4358",
+        "text": "Andreas Haeberlen"
+      },
+      {
+        "@pid": "98/5324",
+        "text": "Ivan Beschastnikh"
+      },
+      {
+        "@pid": "g/PKrishnaGummadi",
+        "text": "P. Krishna Gummadi"
+      },
+      {
+        "@pid": "17/3782",
+        "text": "Stefan Saroiu"
+      }
+    ],
+    "year": "2008",
+    "doi": "10.1145/1402958.1402994"
+  },
+  {
+    "title": "Network discovery from passive measurements.",
+    "authors": [
+      {
+        "@pid": "29/2778",
+        "text": "Brian Eriksson"
+      },
+      {
+        "@pid": "b/PaulBarford",
+        "text": "Paul Barford"
+      },
+      {
+        "@pid": "n/RobertDNowak",
+        "text": "Robert D. Nowak"
+      }
+    ],
+    "year": "2008",
+    "doi": "10.1145/1402958.1402992"
+  },
+  {
+    "title": "Rationality and traffic attraction: incentives for honest path announcements in bgp.",
+    "authors": [
+      {
+        "@pid": "87/2320",
+        "text": "Sharon Goldberg"
+      },
+      {
+        "@pid": "65/4781",
+        "text": "Shai Halevi"
+      },
+      {
+        "@pid": "03/2500",
+        "text": "Aaron D. Jaggard"
+      },
+      {
+        "@pid": "60/5282",
+        "text": "Vijay Ramachandran"
+      },
+      {
+        "@pid": "w/RebeccaNWright",
+        "text": "Rebecca N. Wright"
+      }
+    ],
+    "year": "2008",
+    "doi": "10.1145/1402958.1402989"
+  },
+  {
+    "title": "Zigzag decoding: combating hidden terminals in wireless networks.",
+    "authors": [
+      {
+        "@pid": "63/3113",
+        "text": "Shyamnath Gollakota"
+      },
+      {
+        "@pid": "k/DinaKatabi",
+        "text": "Dina Katabi"
+      }
+    ],
+    "year": "2008",
+    "doi": "10.1145/1402958.1402977"
+  },
+  {
+    "title": "Dcell: a scalable and fault-tolerant network structure for data centers.",
+    "authors": [
+      {
+        "@pid": "95/4962",
+        "text": "Chuanxiong Guo"
+      },
+      {
+        "@pid": "96/1582",
+        "text": "Haitao Wu"
+      },
+      {
+        "@pid": "42/5784-1",
+        "text": "Kun Tan 0001"
+      },
+      {
+        "@pid": "29/563-2",
+        "text": "Lei Shi 0002"
+      },
+      {
+        "@pid": "70/3755",
+        "text": "Yongguang Zhang"
+      },
+      {
+        "@pid": "55/758",
+        "text": "Songwu Lu"
+      }
+    ],
+    "year": "2008",
+    "doi": "10.1145/1402958.1402968"
+  },
+  {
+    "title": "Challenges, design and analysis of a large-scale p2p-vod system.",
+    "authors": [
+      {
+        "@pid": "75/6434",
+        "text": "Yan Huang"
+      },
+      {
+        "@pid": "89/6622",
+        "text": "Tom Z. J. Fu"
+      },
+      {
+        "@pid": "24/4603",
+        "text": "Dah-Ming Chiu"
+      },
+      {
+        "@pid": "l/JohnCSLui",
+        "text": "John C. S. Lui"
+      },
+      {
+        "@pid": "83/5898",
+        "text": "Cheng Huang"
+      }
+    ],
+    "year": "2008",
+    "doi": "10.1145/1402958.1403001"
+  },
+  {
+    "title": "A policy-aware switching layer for data centers.",
+    "authors": [
+      {
+        "@pid": "55/51",
+        "text": "Dilip Antony Joseph"
+      },
+      {
+        "@pid": "60/6753",
+        "text": "Arsalan Tavakoli"
+      },
+      {
+        "@pid": "s/IonStoica",
+        "text": "Ion Stoica"
+      }
+    ],
+    "year": "2008",
+    "doi": "10.1145/1402958.1402966"
+  },
+  {
+    "title": "What&apos;s going on?: learning communication rules in edge networks.",
+    "authors": [
+      {
+        "@pid": "k/SrikanthKandula",
+        "text": "Srikanth Kandula"
+      },
+      {
+        "@pid": "99/2097",
+        "text": "Ranveer Chandra"
+      },
+      {
+        "@pid": "k/DinaKatabi",
+        "text": "Dina Katabi"
+      }
+    ],
+    "year": "2008",
+    "doi": "10.1145/1402958.1402970"
+  },
+  {
+    "title": "Network exception handlers: host-network control in enterprise networks.",
+    "authors": [
+      {
+        "@pid": "76/1767",
+        "text": "Thomas Karagiannis"
+      },
+      {
+        "@pid": "28/5155",
+        "text": "Richard Mortier"
+      },
+      {
+        "@pid": "r/AITRowstron",
+        "text": "Antony I. T. Rowstron"
+      }
+    ],
+    "year": "2008",
+    "doi": "10.1145/1402958.1402973"
+  },
+  {
+    "title": "Symbol-level network coding for wireless mesh networks.",
+    "authors": [
+      {
+        "@pid": "50/1133",
+        "text": "Sachin Katti"
+      },
+      {
+        "@pid": "k/DinaKatabi",
+        "text": "Dina Katabi"
+      },
+      {
+        "@pid": "b/HariBalakrishnan",
+        "text": "Hari Balakrishnan"
+      },
+      {
+        "@pid": "m/MurielMedard",
+        "text": "Muriel M\u00e9dard"
+      }
+    ],
+    "year": "2008",
+    "doi": "10.1145/1402958.1403004"
+  },
+  {
+    "title": "Floodless in seattle: a scalable ethernet architecture for large enterprises.",
+    "authors": [
+      {
+        "@pid": "55/4381",
+        "text": "Changhoon Kim"
+      },
+      {
+        "@pid": "09/384",
+        "text": "Matthew Caesar 0001"
+      },
+      {
+        "@pid": "r/JenniferRexford",
+        "text": "Jennifer Rexford"
+      }
+    ],
+    "year": "2008",
+    "doi": "10.1145/1402958.1402961"
+  },
+  {
+    "title": "Shedding light on the glue logic of the internet routing architecture.",
+    "authors": [
+      {
+        "@pid": "38/2945",
+        "text": "Franck Le"
+      },
+      {
+        "@pid": "96/5793",
+        "text": "Geoffrey G. Xie"
+      },
+      {
+        "@pid": "p/DanPei",
+        "text": "Dan Pei"
+      },
+      {
+        "@pid": "58/6299-1",
+        "text": "Jia Wang 0001"
+      },
+      {
+        "@pid": "z/HuiZhang1",
+        "text": "Hui Zhang 0001"
+      }
+    ],
+    "year": "2008",
+    "doi": "10.1145/1402958.1402964"
+  },
+  {
+    "title": "Xl: an efficient network routing algorithm.",
+    "authors": [
+      {
+        "@pid": "l/KirillLevchenko",
+        "text": "Kirill Levchenko"
+      },
+      {
+        "@pid": "v/GeoffreyMVoelker",
+        "text": "Geoffrey M. Voelker"
+      },
+      {
+        "@pid": "p/RPaturi",
+        "text": "Ramamohan Paturi"
+      },
+      {
+        "@pid": "s/StefanSavage",
+        "text": "Stefan Savage"
+      }
+    ],
+    "year": "2008",
+    "doi": "10.1145/1402958.1402962"
+  },
+  {
+    "title": "Bittorrent is an auction: analyzing and improving bittorrent&apos;s incentives.",
+    "authors": [
+      {
+        "@pid": "03/6428",
+        "text": "Dave Levin"
+      },
+      {
+        "@pid": "85/3068",
+        "text": "Katrina LaCurts"
+      },
+      {
+        "@pid": "s/NeilTSpring",
+        "text": "Neil Spring"
+      },
+      {
+        "@pid": "b/BobbyBhattacharjee",
+        "text": "Bobby Bhattacharjee"
+      }
+    ],
+    "year": "2008",
+    "doi": "10.1145/1402958.1402987"
+  },
+  {
+    "title": "Predictable performance optimization for wireless networks.",
+    "authors": [
+      {
+        "@pid": "59/871-12",
+        "text": "Yi Li 0012"
+      },
+      {
+        "@pid": "54/4031",
+        "text": "Lili Qiu"
+      },
+      {
+        "@pid": "91/3045-1",
+        "text": "Yin Zhang 0001"
+      },
+      {
+        "@pid": "81/6327",
+        "text": "Ratul Mahajan"
+      },
+      {
+        "@pid": "10/6034",
+        "text": "Eric Rozner"
+      }
+    ],
+    "year": "2008",
+    "doi": "10.1145/1402958.1403005"
+  },
+  {
+    "title": "To filter or to authorize: network-layer DoS defense against multimillion-node botnets.",
+    "authors": [
+      {
+        "@pid": "76/1820-59",
+        "text": "Xin Liu 0059"
+      },
+      {
+        "@pid": "y/XiaoweiYang",
+        "text": "Xiaowei Yang 0001"
+      },
+      {
+        "@pid": "35/4634",
+        "text": "Yanbin Lu"
+      }
+    ],
+    "year": "2008",
+    "doi": "10.1145/1402958.1402981"
+  },
+  {
+    "title": "Enriching network security analysis with time travel.",
+    "authors": [
+      {
+        "@pid": "82/3471",
+        "text": "Gregor Maier"
+      },
+      {
+        "@pid": "s/RobinSommer",
+        "text": "Robin Sommer"
+      },
+      {
+        "@pid": "73/280",
+        "text": "Holger Dreger"
+      },
+      {
+        "@pid": "f/AnjaFeldmann",
+        "text": "Anja Feldmann"
+      },
+      {
+        "@pid": "p/VernPaxson",
+        "text": "Vern Paxson"
+      },
+      {
+        "@pid": "77/2750-1",
+        "text": "Fabian Schneider 0001"
+      }
+    ],
+    "year": "2008",
+    "doi": "10.1145/1402958.1402980"
+  },
+  {
+    "title": "Path splicing.",
+    "authors": [
+      {
+        "@pid": "67/3813",
+        "text": "Murtaza Motiwala"
+      },
+      {
+        "@pid": "63/1825",
+        "text": "Megan Elmore"
+      },
+      {
+        "@pid": "87/840",
+        "text": "Nick Feamster"
+      },
+      {
+        "@pid": "v/SantoshVempala",
+        "text": "Santosh S. Vempala"
+      }
+    ],
+    "year": "2008",
+    "doi": "10.1145/1402958.1402963"
+  },
+  {
+    "title": "Rd network services: differentiation through performance incentives.",
+    "authors": [
+      {
+        "@pid": "92/4554",
+        "text": "Maxim Podlesny"
+      },
+      {
+        "@pid": "50/4752",
+        "text": "Sergey Gorinsky"
+      }
+    ],
+    "year": "2008",
+    "doi": "10.1145/1402958.1402988"
+  },
+  {
+    "title": "Learning to share: narrowband-friendly wideband networks.",
+    "authors": [
+      {
+        "@pid": "54/75",
+        "text": "Hariharan Rahul"
+      },
+      {
+        "@pid": "98/6661",
+        "text": "Nate Kushman"
+      },
+      {
+        "@pid": "k/DinaKatabi",
+        "text": "Dina Katabi"
+      },
+      {
+        "@pid": "80/6069",
+        "text": "Charles G. Sodini"
+      },
+      {
+        "@pid": "87/971",
+        "text": "Farinaz Edalat"
+      }
+    ],
+    "year": "2008",
+    "doi": "10.1145/1402958.1402976"
+  },
+  {
+    "title": "Discarte: a disjunctive internet cartographer.",
+    "authors": [
+      {
+        "@pid": "63/4719",
+        "text": "Rob Sherwood"
+      },
+      {
+        "@pid": "37/2221",
+        "text": "Adam Bender"
+      },
+      {
+        "@pid": "s/NeilTSpring",
+        "text": "Neil Spring"
+      }
+    ],
+    "year": "2008",
+    "doi": "10.1145/1402958.1402993"
+  },
+  {
+    "title": "Deflating the big bang: fast and scalable deep packet inspection with extended finite automata.",
+    "authors": [
+      {
+        "@pid": "33/3431",
+        "text": "Randy Smith"
+      },
+      {
+        "@pid": "e/CristianEstan",
+        "text": "Cristian Estan"
+      },
+      {
+        "@pid": "j/SomeshJha",
+        "text": "Somesh Jha"
+      },
+      {
+        "@pid": "15/1713",
+        "text": "Shijin Kong"
+      }
+    ],
+    "year": "2008",
+    "doi": "10.1145/1402958.1402983"
+  },
+  {
+    "title": "Answering what-if deployment and configuration questions with wise.",
+    "authors": [
+      {
+        "@pid": "85/1309",
+        "text": "Muhammad Mukarram Bin Tariq"
+      },
+      {
+        "@pid": "87/3140",
+        "text": "Amgad Zeitoun"
+      },
+      {
+        "@pid": "05/5235",
+        "text": "Vytautas Valancius"
+      },
+      {
+        "@pid": "87/840",
+        "text": "Nick Feamster"
+      },
+      {
+        "@pid": "a/MHAmmar",
+        "text": "Mostafa H. Ammar"
+      }
+    ],
+    "year": "2008",
+    "doi": "10.1145/1402958.1402971"
+  },
+  {
+    "title": "Modeling the internet is fun!: but can you make a living?",
+    "authors": {
+      "@pid": "t/DonaldFTowsley",
+      "text": "Donald F. Towsley"
+    },
+    "year": "2008",
+    "doi": "10.1145/1402958.1402959"
+  },
+  {
+    "title": "Unconstrained endpoint profiling (googling the internet).",
+    "authors": [
+      {
+        "@pid": "76/6251",
+        "text": "Ionut Trestian"
+      },
+      {
+        "@pid": "71/1316",
+        "text": "Supranamaya Ranjan"
+      },
+      {
+        "@pid": "k/AleksandarKuzmanovic",
+        "text": "Aleksandar Kuzmanovic"
+      },
+      {
+        "@pid": "83/4600",
+        "text": "Antonio Nucci"
+      }
+    ],
+    "year": "2008",
+    "doi": "10.1145/1402958.1402991"
+  },
+  {
+    "title": "Virtual routers on the move: live router migration as a network-management primitive.",
+    "authors": [
+      {
+        "@pid": "17/221",
+        "text": "Yi Wang"
+      },
+      {
+        "@pid": "87/2882",
+        "text": "Eric Keller"
+      },
+      {
+        "@pid": "75/5661",
+        "text": "Brian Biskeborn"
+      },
+      {
+        "@pid": "m/JEvanderMerwe",
+        "text": "Jacobus E. van der Merwe"
+      },
+      {
+        "@pid": "r/JenniferRexford",
+        "text": "Jennifer Rexford"
+      }
+    ],
+    "year": "2008",
+    "doi": "10.1145/1402958.1402985"
+  },
+  {
+    "title": "Spamming botnets: signatures and characteristics.",
+    "authors": [
+      {
+        "@pid": "62/5767",
+        "text": "Yinglian Xie"
+      },
+      {
+        "@pid": "44/3505-2",
+        "text": "Fang Yu 0002"
+      },
+      {
+        "@pid": "39/463",
+        "text": "Kannan Achan"
+      },
+      {
+        "@pid": "p/RinaPanigrahy",
+        "text": "Rina Panigrahy"
+      },
+      {
+        "@pid": "72/674",
+        "text": "Geoff Hulten"
+      },
+      {
+        "@pid": "56/5962",
+        "text": "Ivan Osipkov"
+      }
+    ],
+    "year": "2008",
+    "doi": "10.1145/1402958.1402979"
+  },
+  {
+    "title": "P4p: provider portal for applications.",
+    "authors": [
+      {
+        "@pid": "30/6562",
+        "text": "Haiyong Xie 0001"
+      },
+      {
+        "@pid": "y/YangRichardYang",
+        "text": "Yang Richard Yang"
+      },
+      {
+        "@pid": "k/AKrishnamurthy",
+        "text": "Arvind Krishnamurthy"
+      },
+      {
+        "@pid": "97/5082",
+        "text": "Yanbin Grace Liu"
+      },
+      {
+        "@pid": "s/AbrahamSilberschatz",
+        "text": "Abraham Silberschatz"
+      }
+    ],
+    "year": "2008",
+    "doi": "10.1145/1402958.1402999"
+  },
+  {
+    "title": "Ispy: detecting ip prefix hijacking on my own.",
+    "authors": [
+      {
+        "@pid": "181/2621-9",
+        "text": "Zheng Zhang 0009"
+      },
+      {
+        "@pid": "13/6769-22",
+        "text": "Ying Zhang 0022"
+      },
+      {
+        "@pid": "93/89",
+        "text": "Y. Charlie Hu"
+      },
+      {
+        "@pid": "91/584",
+        "text": "Zhuoqing Morley Mao"
+      },
+      {
+        "@pid": "81/5952",
+        "text": "Randy Bush"
+      }
+    ],
+    "year": "2008",
+    "doi": "10.1145/1402958.1402996"
+  },
+  {
+    "title": "Proceedings of the ACM SIGCOMM 2008 Conference on Applications, Technologies, Architectures, and Protocols for Computer Communications, Seattle, WA, USA, August 17-22, 2008",
+    "authors": [
+      {
+        "@pid": "b/ParamvirBahl",
+        "text": "Victor Bahl"
+      },
+      {
+        "@pid": "w/DavidWetherall",
+        "text": "David Wetherall"
+      },
+      {
+        "@pid": "s/StefanSavage",
+        "text": "Stefan Savage"
+      },
+      {
+        "@pid": "s/IonStoica",
+        "text": "Ion Stoica"
+      }
+    ],
+    "year": "2008",
+    "doi": "10.1145/1402958"
+  }
+]

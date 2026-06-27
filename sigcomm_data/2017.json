@@ -1,0 +1,1168 @@
+[
+  {
+    "title": "A General Approach to Network Configuration Verification.",
+    "authors": [
+      {
+        "@pid": "161/6041",
+        "text": "Ryan Beckett"
+      },
+      {
+        "@pid": "18/2229",
+        "text": "Aarti Gupta"
+      },
+      {
+        "@pid": "81/6327",
+        "text": "Ratul Mahajan"
+      },
+      {
+        "@pid": "53/5714-1",
+        "text": "David Walker 0001"
+      }
+    ],
+    "year": "2017",
+    "doi": "10.1145/3098822.3098834"
+  },
+  {
+    "title": "Constant Time Updates in Hierarchical Heavy Hitters.",
+    "authors": [
+      {
+        "@pid": "140/7690",
+        "text": "Ran Ben-Basat"
+      },
+      {
+        "@pid": "139/7090",
+        "text": "Gil Einziger"
+      },
+      {
+        "@pid": "f/RoyFriedman",
+        "text": "Roy Friedman 0001"
+      },
+      {
+        "@pid": "140/8276",
+        "text": "Marcelo Caggiani Luizelli"
+      },
+      {
+        "@pid": "30/1777",
+        "text": "Erez Waisbard"
+      }
+    ],
+    "year": "2017",
+    "doi": "10.1145/3098822.3098832"
+  },
+  {
+    "title": "Credit-Scheduled Delay-Bounded Congestion Control for Datacenters.",
+    "authors": [
+      {
+        "@pid": "39/4969",
+        "text": "Inho Cho"
+      },
+      {
+        "@pid": "40/503",
+        "text": "Keon Jang"
+      },
+      {
+        "@pid": "12/5388",
+        "text": "Dongsu Han"
+      }
+    ],
+    "year": "2017",
+    "doi": "10.1145/3098822.3098840"
+  },
+  {
+    "title": "dRMT: Disaggregated Programmable Switching.",
+    "authors": [
+      {
+        "@pid": "172/8896",
+        "text": "Sharad Chole"
+      },
+      {
+        "@pid": "149/9206",
+        "text": "Andy Fingerhut"
+      },
+      {
+        "@pid": "52/299",
+        "text": "Sha Ma"
+      },
+      {
+        "@pid": "123/2342",
+        "text": "Anirudh Sivaraman"
+      },
+      {
+        "@pid": "183/0710",
+        "text": "Shay Vargaftik"
+      },
+      {
+        "@pid": "204/3451",
+        "text": "Alon Berger"
+      },
+      {
+        "@pid": "181/2560",
+        "text": "Gal Mendelson"
+      },
+      {
+        "@pid": "37/8397",
+        "text": "Mohammad Alizadeh"
+      },
+      {
+        "@pid": "96/3601",
+        "text": "Shang-Tse Chuang"
+      },
+      {
+        "@pid": "68/2276",
+        "text": "Isaac Keslassy"
+      },
+      {
+        "@pid": "65/1175",
+        "text": "Ariel Orda"
+      },
+      {
+        "@pid": "139/4063",
+        "text": "Tom Edsall"
+      }
+    ],
+    "year": "2017",
+    "doi": "10.1145/3098822.3098823"
+  },
+  {
+    "title": "Empowering Low-Power Wide Area Networks in Urban Settings.",
+    "authors": [
+      {
+        "@pid": "176/5672",
+        "text": "Rashad Eletreby"
+      },
+      {
+        "@pid": "204/3436",
+        "text": "Diana Zhang"
+      },
+      {
+        "@pid": "44/8737",
+        "text": "Swarun Kumar"
+      },
+      {
+        "@pid": "03/8395",
+        "text": "Osman Yagan"
+      }
+    ],
+    "year": "2017",
+    "doi": "10.1145/3098822.3098845"
+  },
+  {
+    "title": "DRILL: Micro Load Balancing for Low-latency Data Center Networks.",
+    "authors": [
+      {
+        "@pid": "121/4255",
+        "text": "Soudeh Ghorbani"
+      },
+      {
+        "@pid": "204/3450",
+        "text": "Zibin Yang"
+      },
+      {
+        "@pid": "g/BrightenGodfrey",
+        "text": "Philip Brighten Godfrey"
+      },
+      {
+        "@pid": "36/3795",
+        "text": "Yashar Ganjali"
+      },
+      {
+        "@pid": "21/6375",
+        "text": "Amin Firoozshahian"
+      }
+    ],
+    "year": "2017",
+    "doi": "10.1145/3098822.3098839"
+  },
+  {
+    "title": "Detecting Peering Infrastructure Outages in the Wild.",
+    "authors": [
+      {
+        "@pid": "87/7704",
+        "text": "Vasileios Giotsas"
+      },
+      {
+        "@pid": "177/6606",
+        "text": "Christoph Dietzel"
+      },
+      {
+        "@pid": "88/6355",
+        "text": "Georgios Smaragdakis"
+      },
+      {
+        "@pid": "f/AnjaFeldmann",
+        "text": "Anja Feldmann"
+      },
+      {
+        "@pid": "46/4345",
+        "text": "Arthur W. Berger"
+      },
+      {
+        "@pid": "49/8891",
+        "text": "Emile Aben"
+      }
+    ],
+    "year": "2017",
+    "doi": "10.1145/3098822.3098855"
+  },
+  {
+    "title": "Pretzel: Email encryption and provider-supplied functions are compatible.",
+    "authors": [
+      {
+        "@pid": "20/7539",
+        "text": "Trinabh Gupta"
+      },
+      {
+        "@pid": "121/1919",
+        "text": "Henrique Fingler"
+      },
+      {
+        "@pid": "a/LAlvisi",
+        "text": "Lorenzo Alvisi"
+      },
+      {
+        "@pid": "00/2879",
+        "text": "Michael Walfish"
+      }
+    ],
+    "year": "2017",
+    "doi": "10.1145/3098822.3098835"
+  },
+  {
+    "title": "Re-architecting datacenter networks and stacks for low latency and high performance.",
+    "authors": [
+      {
+        "@pid": "h/MarkHandley",
+        "text": "Mark Handley"
+      },
+      {
+        "@pid": "62/2645",
+        "text": "Costin Raiciu"
+      },
+      {
+        "@pid": "57/9894",
+        "text": "Alexandru Agache"
+      },
+      {
+        "@pid": "95/10117",
+        "text": "Andrei Voinescu"
+      },
+      {
+        "@pid": "95/2279-2",
+        "text": "Andrew W. Moore 0002"
+      },
+      {
+        "@pid": "00/4948",
+        "text": "Gianni Antichi"
+      },
+      {
+        "@pid": "58/9687",
+        "text": "Marcin W\u00f3jcik"
+      }
+    ],
+    "year": "2017",
+    "doi": "10.1145/3098822.3098825"
+  },
+  {
+    "title": "SWIFT: Predictive Fast Reroute.",
+    "authors": [
+      {
+        "@pid": "163/1884",
+        "text": "Thomas Holterbach"
+      },
+      {
+        "@pid": "29/7759",
+        "text": "Stefano Vissicchio"
+      },
+      {
+        "@pid": "28/5074",
+        "text": "Alberto Dainotti"
+      },
+      {
+        "@pid": "51/7546",
+        "text": "Laurent Vanbever"
+      }
+    ],
+    "year": "2017",
+    "doi": "10.1145/3098822.3098856"
+  },
+  {
+    "title": "SketchVisor: Robust Network Measurement for Software Packet Processing.",
+    "authors": [
+      {
+        "@pid": "130/5419-1",
+        "text": "Qun Huang 0001"
+      },
+      {
+        "@pid": "68/3340-8",
+        "text": "Xin Jin 0008"
+      },
+      {
+        "@pid": "25/4018",
+        "text": "Patrick P. C. Lee"
+      },
+      {
+        "@pid": "95/10458",
+        "text": "Runhui Li"
+      },
+      {
+        "@pid": "23/3111-4",
+        "text": "Lu Tang 0004"
+      },
+      {
+        "@pid": "91/699-1",
+        "text": "Yi-Chao Chen 0001"
+      },
+      {
+        "@pid": "77/6324-1",
+        "text": "Gong Zhang 0001"
+      }
+    ],
+    "year": "2017",
+    "doi": "10.1145/3098822.3098831"
+  },
+  {
+    "title": "Who is Fiddling with Prices?: Building and Deploying a Watchdog Service for E-commerce.",
+    "authors": [
+      {
+        "@pid": "155/4391",
+        "text": "Costas Iordanou"
+      },
+      {
+        "@pid": "57/1338",
+        "text": "Claudio Soriente"
+      },
+      {
+        "@pid": "92/5463",
+        "text": "Michael Sirivianos"
+      },
+      {
+        "@pid": "04/5326",
+        "text": "Nikolaos Laoutaris"
+      }
+    ],
+    "year": "2017",
+    "doi": "10.1145/3098822.3098850"
+  },
+  {
+    "title": "Beyond fat-trees without antennae, mirrors, and disco-balls.",
+    "authors": [
+      {
+        "@pid": "165/3696",
+        "text": "Simon Kassing"
+      },
+      {
+        "@pid": "145/1065",
+        "text": "Asaf Valadarsky"
+      },
+      {
+        "@pid": "163/5454",
+        "text": "Gal Shahaf"
+      },
+      {
+        "@pid": "15/5634",
+        "text": "Michael Schapira"
+      },
+      {
+        "@pid": "78/8146",
+        "text": "Ankit Singla"
+      }
+    ],
+    "year": "2017",
+    "doi": "10.1145/3098822.3098836"
+  },
+  {
+    "title": "NFVnice: Dynamic Backpressure and Scheduling for NFV Service Chains.",
+    "authors": [
+      {
+        "@pid": "185/5705",
+        "text": "Sameer G. Kulkarni"
+      },
+      {
+        "@pid": "10/4661-52",
+        "text": "Wei Zhang 0052"
+      },
+      {
+        "@pid": "68/425",
+        "text": "Jinho Hwang"
+      },
+      {
+        "@pid": "14/10315",
+        "text": "Shriram Rajagopalan"
+      },
+      {
+        "@pid": "r/KKRamakrishnan",
+        "text": "K. K. Ramakrishnan"
+      },
+      {
+        "@pid": "w/TimothyWood",
+        "text": "Timothy Wood 0001"
+      },
+      {
+        "@pid": "94/5821",
+        "text": "Mayutan Arumaithurai"
+      },
+      {
+        "@pid": "33/4231",
+        "text": "Xiaoming Fu 0001"
+      }
+    ],
+    "year": "2017",
+    "doi": "10.1145/3098822.3098828"
+  },
+  {
+    "title": "The QUIC Transport Protocol: Design and Internet-Scale Deployment.",
+    "authors": [
+      {
+        "@pid": "28/7610",
+        "text": "Adam Langley"
+      },
+      {
+        "@pid": "204/3458",
+        "text": "Alistair Riddoch"
+      },
+      {
+        "@pid": "204/3455",
+        "text": "Alyssa Wilk"
+      },
+      {
+        "@pid": "204/3434",
+        "text": "Antonio Vicente"
+      },
+      {
+        "@pid": "28/4918",
+        "text": "Charles Krasic"
+      },
+      {
+        "@pid": "21/802",
+        "text": "Dan Zhang"
+      },
+      {
+        "@pid": "29/3081",
+        "text": "Fan Yang"
+      },
+      {
+        "@pid": "204/3439",
+        "text": "Fedor Kouranov"
+      },
+      {
+        "@pid": "15/2027",
+        "text": "Ian Swett"
+      },
+      {
+        "@pid": "72/2812",
+        "text": "Janardhan R. Iyengar"
+      },
+      {
+        "@pid": "171/6940",
+        "text": "Jeff Bailey"
+      },
+      {
+        "@pid": "204/3457",
+        "text": "Jeremy Dorfman"
+      },
+      {
+        "@pid": "81/3941",
+        "text": "Jim Roskind"
+      },
+      {
+        "@pid": "14/6897",
+        "text": "Joanna Kulik"
+      },
+      {
+        "@pid": "120/6144",
+        "text": "Patrik Westin"
+      },
+      {
+        "@pid": "35/6618",
+        "text": "Raman Tenneti"
+      },
+      {
+        "@pid": "204/3456",
+        "text": "Robbie Shade"
+      },
+      {
+        "@pid": "118/5855",
+        "text": "Ryan Hamilton"
+      },
+      {
+        "@pid": "204/3445",
+        "text": "Victor Vasiliev"
+      },
+      {
+        "@pid": "02/4811",
+        "text": "Wan-Teh Chang"
+      },
+      {
+        "@pid": "204/3446",
+        "text": "Zhongyi Shi"
+      }
+    ],
+    "year": "2017",
+    "doi": "10.1145/3098822.3098842"
+  },
+  {
+    "title": "The Impact of Router Outages on the AS-level Internet.",
+    "authors": [
+      {
+        "@pid": "12/4563",
+        "text": "Matthew J. Luckie"
+      },
+      {
+        "@pid": "12/1817",
+        "text": "Robert Beverly"
+      }
+    ],
+    "year": "2017",
+    "doi": "10.1145/3098822.3098858"
+  },
+  {
+    "title": "Drone Relays for Battery-Free Networks.",
+    "authors": [
+      {
+        "@pid": "80/7673",
+        "text": "Yunfei Ma"
+      },
+      {
+        "@pid": "289/6436",
+        "text": "Nicholas S. Selby"
+      },
+      {
+        "@pid": "51/9975",
+        "text": "Fadel Adib"
+      }
+    ],
+    "year": "2017",
+    "doi": "10.1145/3098822.3098847"
+  },
+  {
+    "title": "Neural Adaptive Video Streaming with Pensieve.",
+    "authors": [
+      {
+        "@pid": "150/3252",
+        "text": "Hongzi Mao"
+      },
+      {
+        "@pid": "123/3350-1",
+        "text": "Ravi Netravali"
+      },
+      {
+        "@pid": "37/8397",
+        "text": "Mohammad Alizadeh"
+      }
+    ],
+    "year": "2017",
+    "doi": "10.1145/3098822.3098843"
+  },
+  {
+    "title": "Disk Crypt Net: rethinking the stack for high-performance video streaming.",
+    "authors": [
+      {
+        "@pid": "143/8145",
+        "text": "Ilias Marinos"
+      },
+      {
+        "@pid": "70/2118",
+        "text": "Robert N. M. Watson"
+      },
+      {
+        "@pid": "h/MarkHandley",
+        "text": "Mark Handley"
+      },
+      {
+        "@pid": "38/1108",
+        "text": "Randall R. Stewart"
+      }
+    ],
+    "year": "2017",
+    "doi": "10.1145/3098822.3098844"
+  },
+  {
+    "title": "RotorNet: A Scalable, Low-complexity, Optical Datacenter Network.",
+    "authors": [
+      {
+        "@pid": "190/1426",
+        "text": "William M. Mellette"
+      },
+      {
+        "@pid": "204/3444",
+        "text": "Rob McGuinness"
+      },
+      {
+        "@pid": "42/9448",
+        "text": "Arjun Roy"
+      },
+      {
+        "@pid": "117/4329",
+        "text": "Alex Forencich"
+      },
+      {
+        "@pid": "20/8397",
+        "text": "George Papen"
+      },
+      {
+        "@pid": "s/AlexCSnoeren",
+        "text": "Alex C. Snoeren"
+      },
+      {
+        "@pid": "09/313",
+        "text": "George Porter"
+      }
+    ],
+    "year": "2017",
+    "doi": "10.1145/3098822.3098838"
+  },
+  {
+    "title": "SilkRoad: Making Stateful Layer-4 Load Balancing Fast and Cheap Using Switching ASICs.",
+    "authors": [
+      {
+        "@pid": "62/675-1",
+        "text": "Rui Miao 0001"
+      },
+      {
+        "@pid": "44/7949",
+        "text": "Hongyi Zeng"
+      },
+      {
+        "@pid": "55/4381",
+        "text": "Changhoon Kim"
+      },
+      {
+        "@pid": "05/5543",
+        "text": "Jeongkeun Lee"
+      },
+      {
+        "@pid": "89/6345",
+        "text": "Minlan Yu"
+      }
+    ],
+    "year": "2017",
+    "doi": "10.1145/3098822.3098824"
+  },
+  {
+    "title": "Language-Directed Hardware Design for Network Performance Monitoring.",
+    "authors": [
+      {
+        "@pid": "03/1245",
+        "text": "Srinivas Narayana"
+      },
+      {
+        "@pid": "123/2342",
+        "text": "Anirudh Sivaraman"
+      },
+      {
+        "@pid": "153/2198",
+        "text": "Vikram Nathan"
+      },
+      {
+        "@pid": "153/2265",
+        "text": "Prateesh Goyal"
+      },
+      {
+        "@pid": "204/3448",
+        "text": "Venkat Arun"
+      },
+      {
+        "@pid": "37/8397",
+        "text": "Mohammad Alizadeh"
+      },
+      {
+        "@pid": "122/9337",
+        "text": "Vimalkumar Jeyakumar"
+      },
+      {
+        "@pid": "55/4381",
+        "text": "Changhoon Kim"
+      }
+    ],
+    "year": "2017",
+    "doi": "10.1145/3098822.3098829"
+  },
+  {
+    "title": "A High Performance Packet Core for Next Generation Cellular Networks.",
+    "authors": [
+      {
+        "@pid": "131/6120",
+        "text": "Zafar Ayyub Qazi"
+      },
+      {
+        "@pid": "182/6299",
+        "text": "Melvin Walls"
+      },
+      {
+        "@pid": "55/925",
+        "text": "Aurojit Panda"
+      },
+      {
+        "@pid": "45/4044",
+        "text": "Vyas Sekar"
+      },
+      {
+        "@pid": "68/5579",
+        "text": "Sylvia Ratnasamy"
+      },
+      {
+        "@pid": "34/5593",
+        "text": "Scott Shenker"
+      }
+    ],
+    "year": "2017",
+    "doi": "10.1145/3098822.3098848"
+  },
+  {
+    "title": "Vroom: Accelerating the Mobile Web with Server-Aided Dependency Resolution.",
+    "authors": [
+      {
+        "@pid": "120/4264",
+        "text": "Vaspol Ruamviboonsuk"
+      },
+      {
+        "@pid": "123/3350-1",
+        "text": "Ravi Netravali"
+      },
+      {
+        "@pid": "133/1802",
+        "text": "Muhammed Uluyol"
+      },
+      {
+        "@pid": "45/2026",
+        "text": "Harsha V. Madhyastha"
+      }
+    ],
+    "year": "2017",
+    "doi": "10.1145/3098822.3098851"
+  },
+  {
+    "title": "Carousel: Scalable Traffic Shaping at End Hosts.",
+    "authors": [
+      {
+        "@pid": "23/100",
+        "text": "Ahmed Saeed 0001"
+      },
+      {
+        "@pid": "74/5250",
+        "text": "Nandita Dukkipati"
+      },
+      {
+        "@pid": "05/5235",
+        "text": "Vytautas Valancius"
+      },
+      {
+        "@pid": "80/4003",
+        "text": "Vinh The Lam"
+      },
+      {
+        "@pid": "197/7109",
+        "text": "Carlo Contavalli"
+      },
+      {
+        "@pid": "v/AminVahdat",
+        "text": "Amin Vahdat"
+      }
+    ],
+    "year": "2017",
+    "doi": "10.1145/3098822.3098852"
+  },
+  {
+    "title": "Bootstrapping evolvability for inter-domain routing with D-BGP.",
+    "authors": [
+      {
+        "@pid": "99/5200",
+        "text": "Raja R. Sambasivan"
+      },
+      {
+        "@pid": "172/8916",
+        "text": "David Tran-Lam"
+      },
+      {
+        "@pid": "a/AdityaAkella",
+        "text": "Aditya Akella"
+      },
+      {
+        "@pid": "s/PeterSteenkiste",
+        "text": "Peter Steenkiste"
+      }
+    ],
+    "year": "2017",
+    "doi": "10.1145/3098822.3098857"
+  },
+  {
+    "title": "Engineering Egress with Edge Fabric: Steering Oceans of Content to the World.",
+    "authors": [
+      {
+        "@pid": "122/4997",
+        "text": "Brandon Schlinker"
+      },
+      {
+        "@pid": "52/6348",
+        "text": "Hyojeong Kim"
+      },
+      {
+        "@pid": "204/3460",
+        "text": "Timothy Cui"
+      },
+      {
+        "@pid": "66/2080",
+        "text": "Ethan Katz-Bassett"
+      },
+      {
+        "@pid": "45/2026",
+        "text": "Harsha V. Madhyastha"
+      },
+      {
+        "@pid": "80/186",
+        "text": "\u00cdtalo Cunha"
+      },
+      {
+        "@pid": "35/9827",
+        "text": "James Quinn"
+      },
+      {
+        "@pid": "44/2808",
+        "text": "Saif Hasan"
+      },
+      {
+        "@pid": "197/7152",
+        "text": "Petr Lapukhov"
+      },
+      {
+        "@pid": "44/7949",
+        "text": "Hongyi Zeng"
+      }
+    ],
+    "year": "2017",
+    "doi": "10.1145/3098822.3098853"
+  },
+  {
+    "title": "Wi-Fi Goes to Town: Rapid Picocell Switching for Wireless Transit Networks.",
+    "authors": [
+      {
+        "@pid": "177/9092",
+        "text": "Zhenyu Song"
+      },
+      {
+        "@pid": "91/10470",
+        "text": "Longfei Shangguan"
+      },
+      {
+        "@pid": "j/KyleJamieson",
+        "text": "Kyle Jamieson"
+      }
+    ],
+    "year": "2017",
+    "doi": "10.1145/3098822.3098846"
+  },
+  {
+    "title": "NFP: Enabling Network Function Parallelism in NFV.",
+    "authors": [
+      {
+        "@pid": "01/6072-5",
+        "text": "Chen Sun 0005"
+      },
+      {
+        "@pid": "79/3662",
+        "text": "Jun Bi"
+      },
+      {
+        "@pid": "116/8571",
+        "text": "Zhilong Zheng"
+      },
+      {
+        "@pid": "29/1429-5",
+        "text": "Heng Yu 0005"
+      },
+      {
+        "@pid": "02/2870",
+        "text": "Hongxin Hu"
+      }
+    ],
+    "year": "2017",
+    "doi": "10.1145/3098822.3098826"
+  },
+  {
+    "title": "A Tale of Two Topologies: Exploring Convertible Data Center Network Architectures with Flat-tree.",
+    "authors": [
+      {
+        "@pid": "87/10380",
+        "text": "Yiting Xia"
+      },
+      {
+        "@pid": "121/2717",
+        "text": "Xiaoye Steven Sun"
+      },
+      {
+        "@pid": "150/5567",
+        "text": "Simbarashe Dzinamarira"
+      },
+      {
+        "@pid": "81/6181-2",
+        "text": "Dingming Wu 0002"
+      },
+      {
+        "@pid": "192/2245",
+        "text": "Xin Sunny Huang"
+      },
+      {
+        "@pid": "35/2683",
+        "text": "T. S. Eugene Ng"
+      }
+    ],
+    "year": "2017",
+    "doi": "10.1145/3098822.3098837"
+  },
+  {
+    "title": "Taking the Edge off with Espresso: Scale, Reliability and Programmability for Global Internet Peering.",
+    "authors": [
+      {
+        "@pid": "34/788",
+        "text": "Kok-Kiong Yap"
+      },
+      {
+        "@pid": "67/3813",
+        "text": "Murtaza Motiwala"
+      },
+      {
+        "@pid": "87/7373",
+        "text": "Jeremy Rahe"
+      },
+      {
+        "@pid": "204/3447",
+        "text": "Steve Padgett"
+      },
+      {
+        "@pid": "62/5538",
+        "text": "Matthew J. Holliman"
+      },
+      {
+        "@pid": "204/3441",
+        "text": "Gary Baldus"
+      },
+      {
+        "@pid": "204/3443",
+        "text": "Marcus Hines"
+      },
+      {
+        "@pid": "174/2592",
+        "text": "Taeeun Kim"
+      },
+      {
+        "@pid": "33/4298",
+        "text": "Ashok Narayanan"
+      },
+      {
+        "@pid": "77/1658",
+        "text": "Ankur Jain"
+      },
+      {
+        "@pid": "204/3449",
+        "text": "Victor Lin"
+      },
+      {
+        "@pid": "204/3459",
+        "text": "Colin Rice"
+      },
+      {
+        "@pid": "204/3438",
+        "text": "Brian Rogan"
+      },
+      {
+        "@pid": "17/1437",
+        "text": "Arjun Singh"
+      },
+      {
+        "@pid": "204/3442",
+        "text": "Bert Tanaka"
+      },
+      {
+        "@pid": "24/5650",
+        "text": "Manish Verma"
+      },
+      {
+        "@pid": "02/5534",
+        "text": "Puneet Sood"
+      },
+      {
+        "@pid": "85/1309",
+        "text": "Muhammad Mukarram Bin Tariq"
+      },
+      {
+        "@pid": "31/9976",
+        "text": "Matt Tierney"
+      },
+      {
+        "@pid": "204/3437",
+        "text": "Dzevad Trumic"
+      },
+      {
+        "@pid": "05/5235",
+        "text": "Vytautas Valancius"
+      },
+      {
+        "@pid": "204/3452",
+        "text": "Calvin Ying"
+      },
+      {
+        "@pid": "10/4018",
+        "text": "Mahesh Kallahalla"
+      },
+      {
+        "@pid": "50/10924",
+        "text": "Bikash Koley"
+      },
+      {
+        "@pid": "v/AminVahdat",
+        "text": "Amin Vahdat"
+      }
+    ],
+    "year": "2017",
+    "doi": "10.1145/3098822.3098854"
+  },
+  {
+    "title": "Quantitative Network Monitoring with NetQRE.",
+    "authors": [
+      {
+        "@pid": "05/4612-1",
+        "text": "Yifei Yuan 0001"
+      },
+      {
+        "@pid": "54/208",
+        "text": "Dong Lin"
+      },
+      {
+        "@pid": "124/3429",
+        "text": "Ankit Mishra"
+      },
+      {
+        "@pid": "204/3440",
+        "text": "Sajal Marwaha"
+      },
+      {
+        "@pid": "a/RAlur",
+        "text": "Rajeev Alur"
+      },
+      {
+        "@pid": "75/3108",
+        "text": "Boon Thau Loo"
+      }
+    ],
+    "year": "2017",
+    "doi": "10.1145/3098822.3098830"
+  },
+  {
+    "title": "A Formally Verified NAT.",
+    "authors": [
+      {
+        "@pid": "204/3433",
+        "text": "Arseniy Zaostrovnykh"
+      },
+      {
+        "@pid": "204/3453",
+        "text": "Solal Pirelli"
+      },
+      {
+        "@pid": "41/7401",
+        "text": "Luis Pedrosa"
+      },
+      {
+        "@pid": "71/6861",
+        "text": "Katerina J. Argyraki"
+      },
+      {
+        "@pid": "c/GeorgeCandea",
+        "text": "George Candea"
+      }
+    ],
+    "year": "2017",
+    "doi": "10.1145/3098822.3098833"
+  },
+  {
+    "title": "Dynamic Service Chaining with Dysco.",
+    "authors": [
+      {
+        "@pid": "z/PamelaZave",
+        "text": "Pamela Zave"
+      },
+      {
+        "@pid": "63/3999",
+        "text": "Ronaldo Alves Ferreira"
+      },
+      {
+        "@pid": "158/8212",
+        "text": "Xuan Kelvin Zou"
+      },
+      {
+        "@pid": "204/3435",
+        "text": "Masaharu Morimoto"
+      },
+      {
+        "@pid": "r/JenniferRexford",
+        "text": "Jennifer Rexford"
+      }
+    ],
+    "year": "2017",
+    "doi": "10.1145/3098822.3098827"
+  },
+  {
+    "title": "Resilient Datacenter Load Balancing in the Wild.",
+    "authors": [
+      {
+        "@pid": "24/6914-25",
+        "text": "Hong Zhang 0025"
+      },
+      {
+        "@pid": "155/4434",
+        "text": "Junxue Zhang 0001"
+      },
+      {
+        "@pid": "45/661-1",
+        "text": "Wei Bai 0001"
+      },
+      {
+        "@pid": "c/KaiChen5",
+        "text": "Kai Chen 0005"
+      },
+      {
+        "@pid": "42/1518",
+        "text": "Mosharaf Chowdhury"
+      }
+    ],
+    "year": "2017",
+    "doi": "10.1145/3098822.3098841"
+  },
+  {
+    "title": "Understanding and Mitigating Packet Corruption in Data Center Networks.",
+    "authors": [
+      {
+        "@pid": "151/7537",
+        "text": "Danyang Zhuo"
+      },
+      {
+        "@pid": "37/1704",
+        "text": "Monia Ghobadi"
+      },
+      {
+        "@pid": "81/6327",
+        "text": "Ratul Mahajan"
+      },
+      {
+        "@pid": "125/2922",
+        "text": "Klaus-Tycho F\u00f6rster"
+      },
+      {
+        "@pid": "k/AKrishnamurthy",
+        "text": "Arvind Krishnamurthy"
+      },
+      {
+        "@pid": "a/ThomasEAnderson",
+        "text": "Thomas E. Anderson"
+      }
+    ],
+    "year": "2017",
+    "doi": "10.1145/3098822.3098849"
+  },
+  {
+    "title": "Proceedings of the Conference of the ACM Special Interest Group on Data Communication, SIGCOMM 2017, Los Angeles, CA, USA, August 21-25, 2017",
+    "authors": [],
+    "year": "2017",
+    "doi": "10.1145/3098822"
+  }
+]

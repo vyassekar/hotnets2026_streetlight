@@ -1,0 +1,532 @@
+[
+  {
+    "title": "Selfish behavior and stability of the internet: a game-theoretic analysis of TCP.",
+    "authors": [
+      {
+        "@pid": "a/AdityaAkella",
+        "text": "Aditya Akella"
+      },
+      {
+        "@pid": "s/SrinivasanSeshan",
+        "text": "Srinivasan Seshan"
+      },
+      {
+        "@pid": "k/RichardMKarp",
+        "text": "Richard M. Karp"
+      },
+      {
+        "@pid": "34/5593",
+        "text": "Scott Shenker"
+      },
+      {
+        "@pid": "p/CHPapadimitriou",
+        "text": "Christos H. Papadimitriou"
+      }
+    ],
+    "year": "2002",
+    "doi": "10.1145/633025.633037"
+  },
+  {
+    "title": "Scalable application layer multicast.",
+    "authors": [
+      {
+        "@pid": "345/5455-1",
+        "text": "Suman Banerjee 0001"
+      },
+      {
+        "@pid": "b/BobbyBhattacharjee",
+        "text": "Bobby Bhattacharjee"
+      },
+      {
+        "@pid": "75/2975",
+        "text": "Christopher Kommareddy"
+      }
+    ],
+    "year": "2002",
+    "doi": "10.1145/633025.633045"
+  },
+  {
+    "title": "Route oscillations in I-BGP with route reflection.",
+    "authors": [
+      {
+        "@pid": "39/1541",
+        "text": "Anindya Basu"
+      },
+      {
+        "@pid": "o/CHLukeOng",
+        "text": "Chih-Hao Luke Ong"
+      },
+      {
+        "@pid": "l/AprilRasalaLehman",
+        "text": "April Rasala"
+      },
+      {
+        "@pid": "01/4088",
+        "text": "F. Bruce Shepherd"
+      },
+      {
+        "@pid": "94/1460",
+        "text": "Gordon T. Wilfong"
+      }
+    ],
+    "year": "2002",
+    "doi": "10.1145/633025.633048"
+  },
+  {
+    "title": "An end-to-end approach to globally scalable network storage.",
+    "authors": [
+      {
+        "@pid": "b/MicahBeck",
+        "text": "Micah D. Beck"
+      },
+      {
+        "@pid": "47/6885",
+        "text": "Terry Moore"
+      },
+      {
+        "@pid": "07/3005",
+        "text": "James S. Plank"
+      }
+    ],
+    "year": "2002",
+    "doi": "10.1145/633025.633058"
+  },
+  {
+    "title": "Informed content delivery across adaptive overlay networks.",
+    "authors": [
+      {
+        "@pid": "b/JohnWByers",
+        "text": "John W. Byers"
+      },
+      {
+        "@pid": "83/3631",
+        "text": "Jeffrey Considine"
+      },
+      {
+        "@pid": "74/838",
+        "text": "Michael Mitzenmacher"
+      },
+      {
+        "@pid": "75/6336",
+        "text": "Stanislav Rost"
+      }
+    ],
+    "year": "2002",
+    "doi": "10.1145/633025.633031"
+  },
+  {
+    "title": "Lightweight network support for scalable end-to-end services.",
+    "authors": [
+      {
+        "@pid": "99/4063",
+        "text": "Kenneth L. Calvert"
+      },
+      {
+        "@pid": "g/JimGriffioen",
+        "text": "Jim Griffioen"
+      },
+      {
+        "@pid": "53/4025",
+        "text": "Su Wen"
+      }
+    ],
+    "year": "2002",
+    "doi": "10.1145/633025.633051"
+  },
+  {
+    "title": "Tussle in cyberspace: defining tomorrow&apos;s internet.",
+    "authors": [
+      {
+        "@pid": "c/DavidDClark",
+        "text": "David D. Clark"
+      },
+      {
+        "@pid": "92/3944",
+        "text": "John Wroclawski"
+      },
+      {
+        "@pid": "15/3878",
+        "text": "Karen R. Sollins"
+      },
+      {
+        "@pid": "79/911",
+        "text": "Robert Braden"
+      }
+    ],
+    "year": "2002",
+    "doi": "10.1145/633025.633059"
+  },
+  {
+    "title": "Replication strategies in unstructured peer-to-peer networks.",
+    "authors": [
+      {
+        "@pid": "40/1039",
+        "text": "Edith Cohen"
+      },
+      {
+        "@pid": "34/5593",
+        "text": "Scott Shenker"
+      }
+    ],
+    "year": "2002",
+    "doi": "10.1145/633025.633043"
+  },
+  {
+    "title": "New directions in traffic measurement and accounting.",
+    "authors": [
+      {
+        "@pid": "e/CristianEstan",
+        "text": "Cristian Estan"
+      },
+      {
+        "@pid": "v/GeorgeVarghese",
+        "text": "George Varghese"
+      }
+    ],
+    "year": "2002",
+    "doi": "10.1145/633025.633056"
+  },
+  {
+    "title": "On the correctness of IBGP configuration.",
+    "authors": [
+      {
+        "@pid": "g/TimothyGGriffin",
+        "text": "Timothy Griffin"
+      },
+      {
+        "@pid": "94/1460",
+        "text": "Gordon T. Wilfong"
+      }
+    ],
+    "year": "2002",
+    "doi": "10.1145/633025.633028"
+  },
+  {
+    "title": "Routers with a single stage of buffering.",
+    "authors": [
+      {
+        "@pid": "87/303",
+        "text": "Sundar Iyer"
+      },
+      {
+        "@pid": "60/2536",
+        "text": "Rui Zhang"
+      },
+      {
+        "@pid": "m/NickMcKeown",
+        "text": "Nick McKeown"
+      }
+    ],
+    "year": "2002",
+    "doi": "10.1145/633025.633050"
+  },
+  {
+    "title": "End-to-end available bandwidth: measurement methodology, dynamics, and relation with TCP throughput.",
+    "authors": [
+      {
+        "@pid": "55/6591",
+        "text": "Manish Jain"
+      },
+      {
+        "@pid": "d/ConstantinosDovrolis",
+        "text": "Constantinos Dovrolis"
+      }
+    ],
+    "year": "2002",
+    "doi": "10.1145/633025.633054"
+  },
+  {
+    "title": "Congestion control for high bandwidth-delay product networks.",
+    "authors": [
+      {
+        "@pid": "k/DinaKatabi",
+        "text": "Dina Katabi"
+      },
+      {
+        "@pid": "h/MarkHandley",
+        "text": "Mark Handley"
+      },
+      {
+        "@pid": "60/495",
+        "text": "Charles E. Rohrs"
+      }
+    ],
+    "year": "2002",
+    "doi": "10.1145/633025.633035"
+  },
+  {
+    "title": "SOS: secure overlay services.",
+    "authors": [
+      {
+        "@pid": "k/AngelosDKeromytis",
+        "text": "Angelos D. Keromytis"
+      },
+      {
+        "@pid": "29/6724",
+        "text": "Vishal Misra"
+      },
+      {
+        "@pid": "r/DanRubenstein",
+        "text": "Dan Rubenstein"
+      }
+    ],
+    "year": "2002",
+    "doi": "10.1145/633025.633032"
+  },
+  {
+    "title": "Wave and equation based rate control using multicast round trip time.",
+    "authors": [
+      {
+        "@pid": "l/MichaelLuby",
+        "text": "Michael Luby"
+      },
+      {
+        "@pid": "22/413",
+        "text": "Vivek K. Goyal"
+      },
+      {
+        "@pid": "74/6546",
+        "text": "Simon Skaria"
+      },
+      {
+        "@pid": "09/4084",
+        "text": "Gavin B. Horn"
+      }
+    ],
+    "year": "2002",
+    "doi": "10.1145/633025.633044"
+  },
+  {
+    "title": "Realistic BGP traffic for test labs.",
+    "authors": [
+      {
+        "@pid": "62/3841",
+        "text": "Olaf Maennel"
+      },
+      {
+        "@pid": "f/AnjaFeldmann",
+        "text": "Anja Feldmann"
+      }
+    ],
+    "year": "2002",
+    "doi": "10.1145/633025.633029"
+  },
+  {
+    "title": "Understanding BGP misconfiguration.",
+    "authors": [
+      {
+        "@pid": "81/6327",
+        "text": "Ratul Mahajan"
+      },
+      {
+        "@pid": "w/DavidWetherall",
+        "text": "David Wetherall"
+      },
+      {
+        "@pid": "a/ThomasEAnderson",
+        "text": "Thomas E. Anderson"
+      }
+    ],
+    "year": "2002",
+    "doi": "10.1145/633025.633027"
+  },
+  {
+    "title": "Route flap damping exacerbates internet routing convergence.",
+    "authors": [
+      {
+        "@pid": "91/584",
+        "text": "Zhuoqing Morley Mao"
+      },
+      {
+        "@pid": "g/RameshGovindan",
+        "text": "Ramesh Govindan"
+      },
+      {
+        "@pid": "v/GeorgeVarghese",
+        "text": "George Varghese"
+      },
+      {
+        "@pid": "k/RandyHKatz",
+        "text": "Randy H. Katz"
+      }
+    ],
+    "year": "2002",
+    "doi": "10.1145/633025.633047"
+  },
+  {
+    "title": "Traffic matrix estimation: existing techniques and new directions.",
+    "authors": [
+      {
+        "@pid": "85/6892",
+        "text": "Alberto Medina"
+      },
+      {
+        "@pid": "t/NinaTaft",
+        "text": "Nina Taft"
+      },
+      {
+        "@pid": "06/1703",
+        "text": "Kav\u00e9 Salamatian"
+      },
+      {
+        "@pid": "15/369",
+        "text": "Supratik Bhattacharyya"
+      },
+      {
+        "@pid": "98/739",
+        "text": "Christophe Diot"
+      }
+    ],
+    "year": "2002",
+    "doi": "10.1145/633025.633041"
+  },
+  {
+    "title": "Measuring ISP topologies with rocketfuel.",
+    "authors": [
+      {
+        "@pid": "s/NeilTSpring",
+        "text": "Neil T. Spring"
+      },
+      {
+        "@pid": "81/6327",
+        "text": "Ratul Mahajan"
+      },
+      {
+        "@pid": "w/DavidWetherall",
+        "text": "David Wetherall"
+      }
+    ],
+    "year": "2002",
+    "doi": "10.1145/633025.633039"
+  },
+  {
+    "title": "Internet indirection infrastructure.",
+    "authors": [
+      {
+        "@pid": "s/IonStoica",
+        "text": "Ion Stoica"
+      },
+      {
+        "@pid": "21/6466",
+        "text": "Daniel Adkins"
+      },
+      {
+        "@pid": "91/1123",
+        "text": "Shelley Zhuang"
+      },
+      {
+        "@pid": "34/5593",
+        "text": "Scott Shenker"
+      },
+      {
+        "@pid": "50/1534",
+        "text": "Sonesh Surana"
+      }
+    ],
+    "year": "2002",
+    "doi": "10.1145/633025.633033"
+  },
+  {
+    "title": "Network topology generators: degree-based vs. structural.",
+    "authors": [
+      {
+        "@pid": "57/2133",
+        "text": "Hongsuda Tangmunarunkit"
+      },
+      {
+        "@pid": "g/RameshGovindan",
+        "text": "Ramesh Govindan"
+      },
+      {
+        "@pid": "25/2793",
+        "text": "Sugih Jamin"
+      },
+      {
+        "@pid": "34/5593",
+        "text": "Scott Shenker"
+      },
+      {
+        "@pid": "w/WalterWillinger",
+        "text": "Walter Willinger"
+      }
+    ],
+    "year": "2002",
+    "doi": "10.1145/633025.633040"
+  },
+  {
+    "title": "On the long-run behavior of equation-based rate control.",
+    "authors": [
+      {
+        "@pid": "00/1815",
+        "text": "Milan Vojnovic"
+      },
+      {
+        "@pid": "l/JYLeBoudec",
+        "text": "Jean-Yves Le Boudec"
+      }
+    ],
+    "year": "2002",
+    "doi": "10.1145/633025.633036"
+  },
+  {
+    "title": "On fundamental tradeoffs between delay bounds and computational complexity in packet scheduling algorithms.",
+    "authors": [
+      {
+        "@pid": "81/6545",
+        "text": "Jun (Jim) Xu"
+      },
+      {
+        "@pid": "l/RichardJLipton",
+        "text": "Richard J. Lipton"
+      }
+    ],
+    "year": "2002",
+    "doi": "10.1145/633025.633052"
+  },
+  {
+    "title": "On the characteristics and origins of internet flow rates.",
+    "authors": [
+      {
+        "@pid": "91/3045-1",
+        "text": "Yin Zhang 0001"
+      },
+      {
+        "@pid": "18/4100",
+        "text": "Lee Breslau"
+      },
+      {
+        "@pid": "p/VernPaxson",
+        "text": "Vern Paxson"
+      },
+      {
+        "@pid": "34/5593",
+        "text": "Scott Shenker"
+      }
+    ],
+    "year": "2002",
+    "doi": "10.1145/633025.633055"
+  },
+  {
+    "title": "Proceedings of the ACM SIGCOMM 2002 Conference on Applications, Technologies, Architectures, and Protocols for Computer Communication, August 19-23, 2002, Pittsburgh, PA, USA",
+    "authors": [
+      {
+        "@pid": "00/3534",
+        "text": "Matthew Mathis"
+      },
+      {
+        "@pid": "s/PeterSteenkiste",
+        "text": "Peter Steenkiste"
+      },
+      {
+        "@pid": "b/HariBalakrishnan",
+        "text": "Hari Balakrishnan"
+      },
+      {
+        "@pid": "p/VernPaxson",
+        "text": "Vern Paxson"
+      }
+    ],
+    "year": "2002",
+    "doi": "10.1145/633025"
+  }
+]

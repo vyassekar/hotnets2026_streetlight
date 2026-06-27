@@ -1,0 +1,484 @@
+[
+  {
+    "title": "Conflict-Free Channel Assignment for an Optical Cluster-Based Shuffle Network Configuration.",
+    "authors": {
+      "@pid": "05/915",
+      "text": "Khaled A. Aly"
+    },
+    "year": "1994",
+    "doi": "10.1145/190314.190333"
+  },
+  {
+    "title": "Distributed, Scalable Routing Based on Link-State Vectors.",
+    "authors": [
+      {
+        "@pid": "22/577",
+        "text": "Jochen Behrens"
+      },
+      {
+        "@pid": "g/JJGarciaLunaAceves",
+        "text": "J. J. Garcia-Luna-Aceves"
+      }
+    ],
+    "year": "1994",
+    "doi": "10.1145/190314.190327"
+  },
+  {
+    "title": "MACAW: A Media Access Protocol for Wireless LAN&apos;s.",
+    "authors": [
+      {
+        "@pid": "07/3520",
+        "text": "Vaduvur Bharghavan"
+      },
+      {
+        "@pid": "03/5860",
+        "text": "Alan J. Demers"
+      },
+      {
+        "@pid": "34/5593",
+        "text": "Scott Shenker"
+      },
+      {
+        "@pid": "z/LixiaZhang1",
+        "text": "Lixia Zhang 0001"
+      }
+    ],
+    "year": "1994",
+    "doi": "10.1145/190314.190334"
+  },
+  {
+    "title": "A Structured TCP in Standard ML.",
+    "authors": {
+      "@pid": "91/63",
+      "text": "Edoardo Biagioni"
+    },
+    "year": "1994",
+    "doi": "10.1145/190314.190318"
+  },
+  {
+    "title": "Experiences of Building an ATM Switch for the Local Area.",
+    "authors": [
+      {
+        "@pid": "46/5660",
+        "text": "Richard Black"
+      },
+      {
+        "@pid": "l/IanMLeslie",
+        "text": "Ian M. Leslie"
+      },
+      {
+        "@pid": "57/6908",
+        "text": "Derek McAuley"
+      }
+    ],
+    "year": "1994",
+    "doi": "10.1145/190314.190329"
+  },
+  {
+    "title": "Scalable Feedback Control for Multicast Video Distribution in the Internet.",
+    "authors": [
+      {
+        "@pid": "b/JCBolot",
+        "text": "Jean-Chrysostome Bolot"
+      },
+      {
+        "@pid": "71/5329",
+        "text": "Thierry Turletti"
+      },
+      {
+        "@pid": "w/IanWakeman",
+        "text": "Ian Wakeman"
+      }
+    ],
+    "year": "1994",
+    "doi": "10.1145/190314.190320"
+  },
+  {
+    "title": "TCP Vegas: New Techniques for Congestion Detection and Avoidance.",
+    "authors": [
+      {
+        "@pid": "76/5067",
+        "text": "Lawrence S. Brakmo"
+      },
+      {
+        "@pid": "93/1254",
+        "text": "Sean W. O&apos;Malley"
+      },
+      {
+        "@pid": "p/LLPeterson",
+        "text": "Larry L. Peterson"
+      }
+    ],
+    "year": "1994",
+    "doi": "10.1145/190314.190317"
+  },
+  {
+    "title": "An Architecture for Wide-Area Multicast Routing.",
+    "authors": [
+      {
+        "@pid": "68/2490",
+        "text": "Stephen E. Deering"
+      },
+      {
+        "@pid": "e/DeborahEstrin",
+        "text": "Deborah Estrin"
+      },
+      {
+        "@pid": "20/4665",
+        "text": "Dino Farinacci"
+      },
+      {
+        "@pid": "50/2038",
+        "text": "Van Jacobson"
+      },
+      {
+        "@pid": "43/6742",
+        "text": "Ching-Gung Liu"
+      },
+      {
+        "@pid": "79/4514",
+        "text": "Liming Wei"
+      }
+    ],
+    "year": "1994",
+    "doi": "10.1145/190314.190326"
+  },
+  {
+    "title": "Experiences with a High-Speed Network Adaptor: A Software Perspective.",
+    "authors": [
+      {
+        "@pid": "d/PDruschel",
+        "text": "Peter Druschel"
+      },
+      {
+        "@pid": "p/LLPeterson",
+        "text": "Larry L. Peterson"
+      },
+      {
+        "@pid": "99/3875",
+        "text": "Bruce S. Davie"
+      }
+    ],
+    "year": "1994",
+    "doi": "10.1145/190314.190315"
+  },
+  {
+    "title": "User-Space Protocols Deliver High Performance to Applications on a Low-Cost Gb/s LAN.",
+    "authors": [
+      {
+        "@pid": "52/4723",
+        "text": "Aled Edwards"
+      },
+      {
+        "@pid": "88/4025",
+        "text": "Greg Watson"
+      },
+      {
+        "@pid": "43/810",
+        "text": "John Lumley"
+      },
+      {
+        "@pid": "66/6964",
+        "text": "David Banks"
+      },
+      {
+        "@pid": "75/6631",
+        "text": "Costas Calamvokis"
+      },
+      {
+        "@pid": "85/7560",
+        "text": "Chris Dalton"
+      }
+    ],
+    "year": "1994",
+    "doi": "10.1145/190314.190316"
+  },
+  {
+    "title": "Design and Implementation of a Prototype Optical Deflection Network.",
+    "authors": [
+      {
+        "@pid": "55/3798",
+        "text": "John R. Feehrer"
+      },
+      {
+        "@pid": "28/2279",
+        "text": "Jon Sauer"
+      },
+      {
+        "@pid": "48/4590",
+        "text": "Lars H. Ramfelt"
+      }
+    ],
+    "year": "1994",
+    "doi": "10.1145/190314.190332"
+  },
+  {
+    "title": "Flexible Routing and Addressing for a Next Generation IP.",
+    "authors": [
+      {
+        "@pid": "f/PaulFrancis",
+        "text": "Paul Francis"
+      },
+      {
+        "@pid": "g/RameshGovindan",
+        "text": "Ramesh Govindan"
+      }
+    ],
+    "year": "1994",
+    "doi": "10.1145/190314.190325"
+  },
+  {
+    "title": "Analysis, Modeling and Generation of Self-Similar VBR Video Traffic.",
+    "authors": [
+      {
+        "@pid": "60/6771",
+        "text": "Mark W. Garrett"
+      },
+      {
+        "@pid": "w/WalterWillinger",
+        "text": "Walter Willinger"
+      }
+    ],
+    "year": "1994",
+    "doi": "10.1145/190314.190339"
+  },
+  {
+    "title": "Credit-Based Flow Control for ATM Networks: Credit Update Protocol, Adaptive Credit Allocation and Statistical Multiplexing.",
+    "authors": [
+      {
+        "@pid": "k/HTKung",
+        "text": "H. T. Kung 0001"
+      },
+      {
+        "@pid": "72/3726",
+        "text": "Trevor Blackwell"
+      },
+      {
+        "@pid": "00/6493",
+        "text": "Alan Chapman"
+      }
+    ],
+    "year": "1994",
+    "doi": "10.1145/190314.190324"
+  },
+  {
+    "title": "An Algorithm for Lossless Smoothing of MPEG Video.",
+    "authors": [
+      {
+        "@pid": "l/SimonSLam",
+        "text": "Simon S. Lam"
+      },
+      {
+        "@pid": "70/988",
+        "text": "Simon Chow"
+      },
+      {
+        "@pid": "47/5905",
+        "text": "David K. Y. Yau"
+      }
+    ],
+    "year": "1994",
+    "doi": "10.1145/190314.190340"
+  },
+  {
+    "title": "An Object-Based Approach to Protocol Software Implementation.",
+    "authors": {
+      "@pid": "27/3260",
+      "text": "Chung-Shyan Liu"
+    },
+    "year": "1994",
+    "doi": "10.1145/190314.190342"
+  },
+  {
+    "title": "On Optimization of Polling Policy Represented by Neural Network.",
+    "authors": {
+      "@pid": "52/936",
+      "text": "Yutaka Matsumoto"
+    },
+    "year": "1994",
+    "doi": "10.1145/190314.190331"
+  },
+  {
+    "title": "Improved Algorithms for Synchronizing Computer Network Clocks.",
+    "authors": {
+      "@pid": "10/4492",
+      "text": "David L. Mills"
+    },
+    "year": "1994",
+    "doi": "10.1145/190314.190343"
+  },
+  {
+    "title": "Asymptotic Resource Consumption in Multicast Reservation Styles.",
+    "authors": [
+      {
+        "@pid": "56/3218",
+        "text": "Danny J. Mitzel"
+      },
+      {
+        "@pid": "34/5593",
+        "text": "Scott Shenker"
+      }
+    ],
+    "year": "1994",
+    "doi": "10.1145/190314.190335"
+  },
+  {
+    "title": "USC: A Universal Stub Compiler.",
+    "authors": [
+      {
+        "@pid": "93/1254",
+        "text": "Sean W. O&apos;Malley"
+      },
+      {
+        "@pid": "p/TAProebsting",
+        "text": "Todd A. Proebsting"
+      },
+      {
+        "@pid": "70/6754",
+        "text": "Allen Brady Montz"
+      }
+    ],
+    "year": "1994",
+    "doi": "10.1145/190314.190341"
+  },
+  {
+    "title": "Reliable and Efficient Hop-by-Hop Flow Control.",
+    "authors": [
+      {
+        "@pid": "95/6695",
+        "text": "C\u00fcneyt M. \u00d6zveren"
+      },
+      {
+        "@pid": "11/109",
+        "text": "Robert J. Simcoe"
+      },
+      {
+        "@pid": "v/GeorgeVarghese",
+        "text": "George Varghese"
+      }
+    ],
+    "year": "1994",
+    "doi": "10.1145/190314.190323"
+  },
+  {
+    "title": "Wide-Area Traffic: The Failure of Poisson Modeling.",
+    "authors": [
+      {
+        "@pid": "p/VernPaxson",
+        "text": "Vern Paxson"
+      },
+      {
+        "@pid": "25/1323",
+        "text": "Sally Floyd"
+      }
+    ],
+    "year": "1994",
+    "doi": "10.1145/190314.190338"
+  },
+  {
+    "title": "Highly Dynamic Destination-Sequenced Distance-Vector Routing (DSDV) for mobile computers.",
+    "authors": [
+      {
+        "@pid": "77/1931",
+        "text": "Charles E. Perkins"
+      },
+      {
+        "@pid": "69/1528",
+        "text": "Pravin Bhagwat"
+      }
+    ],
+    "year": "1994",
+    "doi": "10.1145/190314.190336"
+  },
+  {
+    "title": "Dynamics of TCP Traffic Over ATM Networks.",
+    "authors": [
+      {
+        "@pid": "01/5000",
+        "text": "Allyn Romanow"
+      },
+      {
+        "@pid": "25/1323",
+        "text": "Sally Floyd"
+      }
+    ],
+    "year": "1994",
+    "doi": "10.1145/190314.190322"
+  },
+  {
+    "title": "Signaling and Operating System Support for Native-Mode ATM Applications.",
+    "authors": [
+      {
+        "@pid": "41/4479",
+        "text": "Rosen Sharma"
+      },
+      {
+        "@pid": "59/739",
+        "text": "Srinivasan Keshav"
+      }
+    ],
+    "year": "1994",
+    "doi": "10.1145/190314.190328"
+  },
+  {
+    "title": "Making Greed Work in Networks: A Game-Theoretic Analysis of Switch Service Disciplines.",
+    "authors": {
+      "@pid": "34/5593",
+      "text": "Scott Shenker"
+    },
+    "year": "1994",
+    "doi": "10.1145/190314.190319"
+  },
+  {
+    "title": "Controlling Alternate Routing in General-Mesh Packet Flow Networks.",
+    "authors": [
+      {
+        "@pid": "95/1362",
+        "text": "Sandeep Sibal"
+      },
+      {
+        "@pid": "00/928",
+        "text": "Antonio DeSimone"
+      }
+    ],
+    "year": "1994",
+    "doi": "10.1145/190314.190330"
+  },
+  {
+    "title": "A Methodology for Designing Communication Protocols.",
+    "authors": {
+      "@pid": "s/GurdipSingh",
+      "text": "Gurdip Singh"
+    },
+    "year": "1994",
+    "doi": "10.1145/190314.190337"
+  },
+  {
+    "title": "Statistical Analysis of Generalized Processor Sharing Scheduling Discipline.",
+    "authors": [
+      {
+        "@pid": "07/5905",
+        "text": "Zhi-Li Zhang"
+      },
+      {
+        "@pid": "t/DonaldFTowsley",
+        "text": "Donald F. Towsley"
+      },
+      {
+        "@pid": "k/JamesFKurose",
+        "text": "James F. Kurose"
+      }
+    ],
+    "year": "1994",
+    "doi": "10.1145/190314.190321"
+  },
+  {
+    "title": "Proceedings of the ACM SIGCOMM 1994 Conference on Communications Architectures, Protocols and Applications, London, UK, August 31 - September 2, 1994",
+    "authors": {
+      "@pid": "c/JonCrowcroft",
+      "text": "Jon Crowcroft"
+    },
+    "year": "1994",
+    "doi": "10.1145/190314"
+  }
+]

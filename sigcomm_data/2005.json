@@ -1,0 +1,613 @@
+[
+  {
+    "title": "Towards a global IP anycast service.",
+    "authors": [
+      {
+        "@pid": "68/4437",
+        "text": "Hitesh Ballani"
+      },
+      {
+        "@pid": "f/PaulFrancis",
+        "text": "Paul Francis"
+      }
+    ],
+    "year": "2005",
+    "doi": "10.1145/1080091.1080127"
+  },
+  {
+    "title": "Rigorous specification and conformance testing techniques for network protocols, as applied to TCP, UDP, and sockets.",
+    "authors": [
+      {
+        "@pid": "27/496",
+        "text": "Steve Bishop"
+      },
+      {
+        "@pid": "25/3359",
+        "text": "Matthew Fairbairn"
+      },
+      {
+        "@pid": "10/3457",
+        "text": "Michael Norrish"
+      },
+      {
+        "@pid": "74/185",
+        "text": "Peter Sewell"
+      },
+      {
+        "@pid": "44/5521-8",
+        "text": "Michael Smith 0008"
+      },
+      {
+        "@pid": "81/1207",
+        "text": "Keith Wansbrough"
+      }
+    ],
+    "year": "2005",
+    "doi": "10.1145/1080091.1080123"
+  },
+  {
+    "title": "ExOR: opportunistic multi-hop routing for wireless networks.",
+    "authors": [
+      {
+        "@pid": "41/6079",
+        "text": "Sanjit Biswas"
+      },
+      {
+        "@pid": "82/11191",
+        "text": "Robert Morris 0005"
+      }
+    ],
+    "year": "2005",
+    "doi": "10.1145/1080091.1080108"
+  },
+  {
+    "title": "Policing congestion response in an internetwork using re-feedback.",
+    "authors": [
+      {
+        "@pid": "49/3745",
+        "text": "Bob Briscoe"
+      },
+      {
+        "@pid": "84/2046",
+        "text": "Arnaud Jacquet"
+      },
+      {
+        "@pid": "55/6012",
+        "text": "Carla Di Cairano-Gilfedder"
+      },
+      {
+        "@pid": "49/487",
+        "text": "Alessandro Salvatori"
+      },
+      {
+        "@pid": "55/6073",
+        "text": "Andrea Soppera"
+      },
+      {
+        "@pid": "43/1253",
+        "text": "Martin Koyabe"
+      }
+    ],
+    "year": "2005",
+    "doi": "10.1145/1080091.1080124"
+  },
+  {
+    "title": "A case study in building layered DHT applications.",
+    "authors": [
+      {
+        "@pid": "21/1176",
+        "text": "Yatin Chawathe"
+      },
+      {
+        "@pid": "30/4247",
+        "text": "Sriram Ramabhadran"
+      },
+      {
+        "@pid": "68/5579",
+        "text": "Sylvia Ratnasamy"
+      },
+      {
+        "@pid": "06/1054",
+        "text": "Anthony LaMarca"
+      },
+      {
+        "@pid": "34/5593",
+        "text": "Scott Shenker"
+      },
+      {
+        "@pid": "h/JosephMHellerstein",
+        "text": "Joseph M. Hellerstein"
+      }
+    ],
+    "year": "2005",
+    "doi": "10.1145/1080091.1080104"
+  },
+  {
+    "title": "Implications of autonomy for the expressiveness of policy routing.",
+    "authors": [
+      {
+        "@pid": "87/840",
+        "text": "Nick Feamster"
+      },
+      {
+        "@pid": "80/1071",
+        "text": "Ramesh Johari"
+      },
+      {
+        "@pid": "b/HariBalakrishnan",
+        "text": "Hari Balakrishnan"
+      }
+    ],
+    "year": "2005",
+    "doi": "10.1145/1080091.1080096"
+  },
+  {
+    "title": "Metarouting.",
+    "authors": [
+      {
+        "@pid": "g/TimothyGGriffin",
+        "text": "Timothy G. Griffin"
+      },
+      {
+        "@pid": "s/JoaoLSobrinho",
+        "text": "Jo\u00e3o L. Sobrinho"
+      }
+    ],
+    "year": "2005",
+    "doi": "10.1145/1080091.1080094"
+  },
+  {
+    "title": "Dynamic pipelining: making IP-lookup truly scalable.",
+    "authors": [
+      {
+        "@pid": "28/1110",
+        "text": "Jahangir Hasan"
+      },
+      {
+        "@pid": "25/4266",
+        "text": "T. N. Vijaykumar"
+      }
+    ],
+    "year": "2005",
+    "doi": "10.1145/1080091.1080116"
+  },
+  {
+    "title": "On the predictability of large transfer TCP throughput.",
+    "authors": [
+      {
+        "@pid": "51/6972-1",
+        "text": "Qi He 0001"
+      },
+      {
+        "@pid": "d/ConstantinosDovrolis",
+        "text": "Constantinos Dovrolis"
+      },
+      {
+        "@pid": "a/MHAmmar",
+        "text": "Mostafa H. Ammar"
+      }
+    ],
+    "year": "2005",
+    "doi": "10.1145/1080091.1080110"
+  },
+  {
+    "title": "Idle sense: an optimal access method for high throughput and fairness in rate diverse wireless LANs.",
+    "authors": [
+      {
+        "@pid": "75/523",
+        "text": "Martin Heusse"
+      },
+      {
+        "@pid": "79/2398",
+        "text": "Franck Rousseau"
+      },
+      {
+        "@pid": "91/3470",
+        "text": "Romaric Guillier"
+      },
+      {
+        "@pid": "d/AndrzejDuda",
+        "text": "Andrzej Duda"
+      }
+    ],
+    "year": "2005",
+    "doi": "10.1145/1080091.1080107"
+  },
+  {
+    "title": "Using redundancy to cope with failures in a delay tolerant network.",
+    "authors": [
+      {
+        "@pid": "69/1905",
+        "text": "Sushant Jain"
+      },
+      {
+        "@pid": "61/5467",
+        "text": "Michael J. Demmer"
+      },
+      {
+        "@pid": "05/824",
+        "text": "Rabin K. Patra"
+      },
+      {
+        "@pid": "38/3635",
+        "text": "Kevin R. Fall"
+      }
+    ],
+    "year": "2005",
+    "doi": "10.1145/1080091.1080106"
+  },
+  {
+    "title": "Walking the tightrope: responsive yet stable traffic engineering.",
+    "authors": [
+      {
+        "@pid": "k/SrikanthKandula",
+        "text": "Srikanth Kandula"
+      },
+      {
+        "@pid": "k/DinaKatabi",
+        "text": "Dina Katabi"
+      },
+      {
+        "@pid": "99/3875",
+        "text": "Bruce S. Davie"
+      },
+      {
+        "@pid": "79/2774",
+        "text": "Anna Charny"
+      }
+    ],
+    "year": "2005",
+    "doi": "10.1145/1080091.1080122"
+  },
+  {
+    "title": "BLINC: multilevel traffic classification in the dark.",
+    "authors": [
+      {
+        "@pid": "76/1767",
+        "text": "Thomas Karagiannis"
+      },
+      {
+        "@pid": "70/3728",
+        "text": "Konstantina Papagiannaki"
+      },
+      {
+        "@pid": "f/MichalisFaloutsos",
+        "text": "Michalis Faloutsos"
+      }
+    ],
+    "year": "2005",
+    "doi": "10.1145/1080091.1080119"
+  },
+  {
+    "title": "The power of explicit congestion notification.",
+    "authors": {
+      "@pid": "k/AleksandarKuzmanovic",
+      "text": "Aleksandar Kuzmanovic"
+    },
+    "year": "2005",
+    "doi": "10.1145/1080091.1080100"
+  },
+  {
+    "title": "Mining anomalies using traffic feature distributions.",
+    "authors": [
+      {
+        "@pid": "53/2640",
+        "text": "Anukool Lakhina"
+      },
+      {
+        "@pid": "c/MarkCrovella",
+        "text": "Mark Crovella"
+      },
+      {
+        "@pid": "98/739",
+        "text": "Christophe Diot"
+      }
+    ],
+    "year": "2005",
+    "doi": "10.1145/1080091.1080118"
+  },
+  {
+    "title": "Algorithms for advanced packet classification with ternary CAMs.",
+    "authors": [
+      {
+        "@pid": "06/5099",
+        "text": "Karthik Lakshminarayanan"
+      },
+      {
+        "@pid": "90/6511",
+        "text": "Anand Rangarajan"
+      },
+      {
+        "@pid": "84/4215",
+        "text": "Srinivasan Venkatachary"
+      }
+    ],
+    "year": "2005",
+    "doi": "10.1145/1080091.1080115"
+  },
+  {
+    "title": "Declarative routing: extensible routing with declarative queries.",
+    "authors": [
+      {
+        "@pid": "75/3108",
+        "text": "Boon Thau Loo"
+      },
+      {
+        "@pid": "h/JosephMHellerstein",
+        "text": "Joseph M. Hellerstein"
+      },
+      {
+        "@pid": "s/IonStoica",
+        "text": "Ion Stoica"
+      },
+      {
+        "@pid": "r/RaghuRamakrishnan",
+        "text": "Raghu Ramakrishnan 0001"
+      }
+    ],
+    "year": "2005",
+    "doi": "10.1145/1080091.1080126"
+  },
+  {
+    "title": "The internet and identifiers.",
+    "authors": {
+      "@pid": "m/PaulVMockapetris",
+      "text": "Paul V. Mockapetris"
+    },
+    "year": "2005",
+    "doi": "10.1145/1080091.1080092"
+  },
+  {
+    "title": "Towards an evolvable internet architecture.",
+    "authors": [
+      {
+        "@pid": "68/5579",
+        "text": "Sylvia Ratnasamy"
+      },
+      {
+        "@pid": "34/5593",
+        "text": "Scott Shenker"
+      },
+      {
+        "@pid": "47/2953",
+        "text": "Steven McCanne"
+      }
+    ],
+    "year": "2005",
+    "doi": "10.1145/1080091.1080128"
+  },
+  {
+    "title": "OpenDHT: a public DHT service and its uses.",
+    "authors": [
+      {
+        "@pid": "71/1478",
+        "text": "Sean C. Rhea"
+      },
+      {
+        "@pid": "g/BrightenGodfrey",
+        "text": "Brighten Godfrey"
+      },
+      {
+        "@pid": "06/5980",
+        "text": "Brad Karp"
+      },
+      {
+        "@pid": "k/JohnKubiatowicz",
+        "text": "John Kubiatowicz"
+      },
+      {
+        "@pid": "68/5579",
+        "text": "Sylvia Ratnasamy"
+      },
+      {
+        "@pid": "34/5593",
+        "text": "Scott Shenker"
+      },
+      {
+        "@pid": "s/IonStoica",
+        "text": "Ion Stoica"
+      },
+      {
+        "@pid": "62/990",
+        "text": "Harlan Yu"
+      }
+    ],
+    "year": "2005",
+    "doi": "10.1145/1080091.1080102"
+  },
+  {
+    "title": "Limitations of equation-based congestion control.",
+    "authors": [
+      {
+        "@pid": "23/5817",
+        "text": "Injong Rhee"
+      },
+      {
+        "@pid": "16/2866",
+        "text": "Lisong Xu"
+      }
+    ],
+    "year": "2005",
+    "doi": "10.1145/1080091.1080099"
+  },
+  {
+    "title": "Improving accuracy in end-to-end packet loss measurement.",
+    "authors": [
+      {
+        "@pid": "48/3919",
+        "text": "Joel Sommers"
+      },
+      {
+        "@pid": "b/PaulBarford",
+        "text": "Paul Barford"
+      },
+      {
+        "@pid": "d/NickGDuffield",
+        "text": "Nick G. Duffield"
+      },
+      {
+        "@pid": "r/AmosRon",
+        "text": "Amos Ron"
+      }
+    ],
+    "year": "2005",
+    "doi": "10.1145/1080091.1080111"
+  },
+  {
+    "title": "Fast hash table lookup using extended bloom filter: an aid to network processing.",
+    "authors": [
+      {
+        "@pid": "55/5450-1",
+        "text": "Haoyu Song 0001"
+      },
+      {
+        "@pid": "06/802",
+        "text": "Sarang Dharmapurikar"
+      },
+      {
+        "@pid": "t/JonathanSTurner",
+        "text": "Jonathan S. Turner"
+      },
+      {
+        "@pid": "31/1714",
+        "text": "John W. Lockwood"
+      }
+    ],
+    "year": "2005",
+    "doi": "10.1145/1080091.1080114"
+  },
+  {
+    "title": "HLP: a next generation inter-domain routing protocol.",
+    "authors": [
+      {
+        "@pid": "85/5401",
+        "text": "Lakshminarayanan Subramanian"
+      },
+      {
+        "@pid": "09/384",
+        "text": "Matthew Caesar 0001"
+      },
+      {
+        "@pid": "01/1470",
+        "text": "Cheng Tien Ee"
+      },
+      {
+        "@pid": "h/MarkHandley",
+        "text": "Mark Handley"
+      },
+      {
+        "@pid": "91/584",
+        "text": "Zhuoqing Morley Mao"
+      },
+      {
+        "@pid": "34/5593",
+        "text": "Scott Shenker"
+      },
+      {
+        "@pid": "s/IonStoica",
+        "text": "Ion Stoica"
+      }
+    ],
+    "year": "2005",
+    "doi": "10.1145/1080091.1080095"
+  },
+  {
+    "title": "Meridian: a lightweight network location service without virtual coordinates.",
+    "authors": [
+      {
+        "@pid": "34/2603-1",
+        "text": "Bernard Wong 0001"
+      },
+      {
+        "@pid": "91/4014",
+        "text": "Aleksandrs Slivkins"
+      },
+      {
+        "@pid": "s/EminGunSirer",
+        "text": "Emin G\u00fcn Sirer"
+      }
+    ],
+    "year": "2005",
+    "doi": "10.1145/1080091.1080103"
+  },
+  {
+    "title": "One more bit is enough.",
+    "authors": [
+      {
+        "@pid": "50/2433-7",
+        "text": "Yong Xia 0007"
+      },
+      {
+        "@pid": "85/5401",
+        "text": "Lakshminarayanan Subramanian"
+      },
+      {
+        "@pid": "s/IonStoica",
+        "text": "Ion Stoica"
+      },
+      {
+        "@pid": "k/ShivkumarKalyanaraman",
+        "text": "Shivkumar Kalyanaraman"
+      }
+    ],
+    "year": "2005",
+    "doi": "10.1145/1080091.1080098"
+  },
+  {
+    "title": "Profiling internet backbone traffic: behavior models and applications.",
+    "authors": [
+      {
+        "@pid": "x/KuaiXu",
+        "text": "Kuai Xu"
+      },
+      {
+        "@pid": "07/5905",
+        "text": "Zhi-Li Zhang"
+      },
+      {
+        "@pid": "15/369",
+        "text": "Supratik Bhattacharyya"
+      }
+    ],
+    "year": "2005",
+    "doi": "10.1145/1080091.1080112"
+  },
+  {
+    "title": "A DoS-limiting network architecture.",
+    "authors": [
+      {
+        "@pid": "y/XiaoweiYang",
+        "text": "Xiaowei Yang 0001"
+      },
+      {
+        "@pid": "w/DavidWetherall",
+        "text": "David Wetherall"
+      },
+      {
+        "@pid": "a/ThomasEAnderson",
+        "text": "Thomas E. Anderson"
+      }
+    ],
+    "year": "2005",
+    "doi": "10.1145/1080091.1080120"
+  },
+  {
+    "title": "Proceedings of the ACM SIGCOMM 2005 Conference on Applications, Technologies, Architectures, and Protocols for Computer Communications, Philadelphia, Pennsylvania, USA, August 22-26, 2005",
+    "authors": [
+      {
+        "@pid": "15/745",
+        "text": "Roch Gu\u00e9rin"
+      },
+      {
+        "@pid": "g/RameshGovindan",
+        "text": "Ramesh Govindan"
+      },
+      {
+        "@pid": "29/6674",
+        "text": "Greg Minshall"
+      }
+    ],
+    "year": "2005",
+    "doi": "10.1145/1080091"
+  }
+]

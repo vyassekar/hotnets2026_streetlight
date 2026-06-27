@@ -1,0 +1,703 @@
+[
+  {
+    "title": "A measurement-based analysis of multihoming.",
+    "authors": [
+      {
+        "@pid": "a/AdityaAkella",
+        "text": "Aditya Akella"
+      },
+      {
+        "@pid": "m/BruceMMaggs",
+        "text": "Bruce M. Maggs"
+      },
+      {
+        "@pid": "s/SrinivasanSeshan",
+        "text": "Srinivasan Seshan"
+      },
+      {
+        "@pid": "55/654",
+        "text": "Anees Shaikh"
+      },
+      {
+        "@pid": "s/RameshKSitaraman",
+        "text": "Ramesh K. Sitaraman"
+      }
+    ],
+    "year": "2003",
+    "doi": "10.1145/863955.863995"
+  },
+  {
+    "title": "Making intra-domain routing robust to changing and uncertain traffic demands: understanding fundamental tradeoffs.",
+    "authors": [
+      {
+        "@pid": "99/2651",
+        "text": "David L. Applegate"
+      },
+      {
+        "@pid": "40/1039",
+        "text": "Edith Cohen"
+      }
+    ],
+    "year": "2003",
+    "doi": "10.1145/863955.863991"
+  },
+  {
+    "title": "Routing using potentials: a dynamic traffic-aware routing algorithm.",
+    "authors": [
+      {
+        "@pid": "39/1541",
+        "text": "Anindya Basu"
+      },
+      {
+        "@pid": "82/5538",
+        "text": "Alvin Lin"
+      },
+      {
+        "@pid": "61/3485",
+        "text": "Sharad Ramanathan"
+      }
+    ],
+    "year": "2003",
+    "doi": "10.1145/863955.863962"
+  },
+  {
+    "title": "Forwarding in a content-based network.",
+    "authors": [
+      {
+        "@pid": "53/4439",
+        "text": "Antonio Carzaniga"
+      },
+      {
+        "@pid": "w/AlexanderLWolf",
+        "text": "Alexander L. Wolf"
+      }
+    ],
+    "year": "2003",
+    "doi": "10.1145/863955.863975"
+  },
+  {
+    "title": "Making gnutella-like P2P systems scalable.",
+    "authors": [
+      {
+        "@pid": "21/1176",
+        "text": "Yatin Chawathe"
+      },
+      {
+        "@pid": "68/5579",
+        "text": "Sylvia Ratnasamy"
+      },
+      {
+        "@pid": "18/4100",
+        "text": "Lee Breslau"
+      },
+      {
+        "@pid": "50/6755",
+        "text": "Nick Lanham"
+      },
+      {
+        "@pid": "34/5593",
+        "text": "Scott Shenker"
+      }
+    ],
+    "year": "2003",
+    "doi": "10.1145/863955.864000"
+  },
+  {
+    "title": "A knowledge plane for the internet.",
+    "authors": [
+      {
+        "@pid": "c/DavidDClark",
+        "text": "David D. Clark"
+      },
+      {
+        "@pid": "45/6587",
+        "text": "Craig Partridge"
+      },
+      {
+        "@pid": "26/3237",
+        "text": "J. Christopher Ramming"
+      },
+      {
+        "@pid": "92/3944",
+        "text": "John Wroclawski"
+      }
+    ],
+    "year": "2003",
+    "doi": "10.1145/863955.863957"
+  },
+  {
+    "title": "Longest prefix matching using bloom filters.",
+    "authors": [
+      {
+        "@pid": "06/802",
+        "text": "Sarang Dharmapurikar"
+      },
+      {
+        "@pid": "90/2711",
+        "text": "Praveen Krishnamurthy"
+      },
+      {
+        "@pid": "59/6398",
+        "text": "David E. Taylor"
+      }
+    ],
+    "year": "2003",
+    "doi": "10.1145/863955.863979"
+  },
+  {
+    "title": "Estimating flow distributions from sampled flow statistics.",
+    "authors": [
+      {
+        "@pid": "d/NickGDuffield",
+        "text": "Nick G. Duffield"
+      },
+      {
+        "@pid": "l/CarstenLund",
+        "text": "Carsten Lund"
+      },
+      {
+        "@pid": "t/MikkelThorup",
+        "text": "Mikkel Thorup"
+      }
+    ],
+    "year": "2003",
+    "doi": "10.1145/863955.863992"
+  },
+  {
+    "title": "Quantum cryptography in practice.",
+    "authors": [
+      {
+        "@pid": "78/115",
+        "text": "Chip Elliott"
+      },
+      {
+        "@pid": "29/3435",
+        "text": "David Pearson"
+      },
+      {
+        "@pid": "63/1171",
+        "text": "Gregory D. Troxel"
+      }
+    ],
+    "year": "2003",
+    "doi": "10.1145/863955.863982"
+  },
+  {
+    "title": "Automatically inferring patterns of resource consumption in network traffic.",
+    "authors": [
+      {
+        "@pid": "e/CristianEstan",
+        "text": "Cristian Estan"
+      },
+      {
+        "@pid": "s/StefanSavage",
+        "text": "Stefan Savage"
+      },
+      {
+        "@pid": "v/GeorgeVarghese",
+        "text": "George Varghese"
+      }
+    ],
+    "year": "2003",
+    "doi": "10.1145/863955.863972"
+  },
+  {
+    "title": "A delay-tolerant network architecture for challenged internets.",
+    "authors": {
+      "@pid": "38/3635",
+      "text": "Kevin R. Fall"
+    },
+    "year": "2003",
+    "doi": "10.1145/863955.863960"
+  },
+  {
+    "title": "Robustness to inflated subscription in multicast congestion control.",
+    "authors": [
+      {
+        "@pid": "50/4752",
+        "text": "Sergey Gorinsky"
+      },
+      {
+        "@pid": "95/2724",
+        "text": "Sugat Jain"
+      },
+      {
+        "@pid": "v/HarrickMVin",
+        "text": "Harrick M. Vin"
+      },
+      {
+        "@pid": "70/3755",
+        "text": "Yongguang Zhang"
+      }
+    ],
+    "year": "2003",
+    "doi": "10.1145/863955.863967"
+  },
+  {
+    "title": "Design principles of policy languages for path vector protocols.",
+    "authors": [
+      {
+        "@pid": "g/TimothyGGriffin",
+        "text": "Timothy Griffin"
+      },
+      {
+        "@pid": "03/2500",
+        "text": "Aaron D. Jaggard"
+      },
+      {
+        "@pid": "60/5282",
+        "text": "Vijay Ramachandran"
+      }
+    ],
+    "year": "2003",
+    "doi": "10.1145/863955.863964"
+  },
+  {
+    "title": "The impact of DHT routing geometry on resilience and proximity.",
+    "authors": [
+      {
+        "@pid": "g/PKrishnaGummadi",
+        "text": "P. Krishna Gummadi"
+      },
+      {
+        "@pid": "46/5713",
+        "text": "Ramakrishna Gummadi"
+      },
+      {
+        "@pid": "g/StevenDGribble",
+        "text": "Steven D. Gribble"
+      },
+      {
+        "@pid": "68/5579",
+        "text": "Sylvia Ratnasamy"
+      },
+      {
+        "@pid": "34/5593",
+        "text": "Scott Shenker"
+      },
+      {
+        "@pid": "s/IonStoica",
+        "text": "Ion Stoica"
+      }
+    ],
+    "year": "2003",
+    "doi": "10.1145/863955.863998"
+  },
+  {
+    "title": "Greening of the internet.",
+    "authors": [
+      {
+        "@pid": "37/3666",
+        "text": "Maruti Gupta"
+      },
+      {
+        "@pid": "21/3471-1",
+        "text": "Suresh Singh 0001"
+      }
+    ],
+    "year": "2003",
+    "doi": "10.1145/863955.863959"
+  },
+  {
+    "title": "Design of a robust active queue management algorithm based on feedback compensation.",
+    "authors": [
+      {
+        "@pid": "48/1816",
+        "text": "Heying Zhang"
+      },
+      {
+        "@pid": "41/1240",
+        "text": "Baohong Liu"
+      },
+      {
+        "@pid": "41/5655",
+        "text": "Wenhua Dou"
+      }
+    ],
+    "year": "2003",
+    "doi": "10.1145/863955.863987"
+  },
+  {
+    "title": "A framework for classifying denial of service attacks.",
+    "authors": [
+      {
+        "@pid": "13/2327",
+        "text": "Alefiya Hussain"
+      },
+      {
+        "@pid": "h/JohnSHeidemann",
+        "text": "John S. Heidemann"
+      },
+      {
+        "@pid": "91/1770",
+        "text": "Christos Papadopoulos"
+      }
+    ],
+    "year": "2003",
+    "doi": "10.1145/863955.863968"
+  },
+  {
+    "title": "Persistent dropping: an efficient control of traffic aggregates.",
+    "authors": [
+      {
+        "@pid": "45/1350",
+        "text": "Hani Jamjoom"
+      },
+      {
+        "@pid": "s/KangGShin",
+        "text": "Kang G. Shin"
+      }
+    ],
+    "year": "2003",
+    "doi": "10.1145/863955.863988"
+  },
+  {
+    "title": "A comparison of hard-state and soft-state signaling protocols.",
+    "authors": [
+      {
+        "@pid": "64/1129-2",
+        "text": "Ping Ji 0002"
+      },
+      {
+        "@pid": "76/5778",
+        "text": "Zihui Ge"
+      },
+      {
+        "@pid": "k/JamesFKurose",
+        "text": "James F. Kurose"
+      },
+      {
+        "@pid": "t/DonaldFTowsley",
+        "text": "Donald F. Towsley"
+      }
+    ],
+    "year": "2003",
+    "doi": "10.1145/863955.863984"
+  },
+  {
+    "title": "Scaling internet routers using optics.",
+    "authors": [
+      {
+        "@pid": "68/2276",
+        "text": "Isaac Keslassy"
+      },
+      {
+        "@pid": "96/3601",
+        "text": "Shang-Tse Chuang"
+      },
+      {
+        "@pid": "65/2186",
+        "text": "Kyoungsik Yu"
+      },
+      {
+        "@pid": "81/3992",
+        "text": "David A. B. Miller"
+      },
+      {
+        "@pid": "h/MarkHorowitz",
+        "text": "Mark Horowitz"
+      },
+      {
+        "@pid": "37/82",
+        "text": "Olav Solgaard"
+      },
+      {
+        "@pid": "m/NickMcKeown",
+        "text": "Nick McKeown"
+      }
+    ],
+    "year": "2003",
+    "doi": "10.1145/863955.863978"
+  },
+  {
+    "title": "Low-rate TCP-targeted denial of service attacks: the shrew vs. the mice and elephants.",
+    "authors": [
+      {
+        "@pid": "k/AleksandarKuzmanovic",
+        "text": "Aleksandar Kuzmanovic"
+      },
+      {
+        "@pid": "k/EWKnightly",
+        "text": "Edward W. Knightly"
+      }
+    ],
+    "year": "2003",
+    "doi": "10.1145/863955.863966"
+  },
+  {
+    "title": "The effects of active queue management on web performance.",
+    "authors": [
+      {
+        "@pid": "53/4146",
+        "text": "Long Le"
+      },
+      {
+        "@pid": "22/149",
+        "text": "Jay Aikat"
+      },
+      {
+        "@pid": "j/KevinJeffay",
+        "text": "Kevin Jeffay"
+      },
+      {
+        "@pid": "s/FDonelsonSmith",
+        "text": "F. Donelson Smith"
+      }
+    ],
+    "year": "2003",
+    "doi": "10.1145/863955.863986"
+  },
+  {
+    "title": "Graph-theoretic analysis of structured peer-to-peer systems: routing distances and fault resilience.",
+    "authors": [
+      {
+        "@pid": "l/DmitriLoguinov",
+        "text": "Dmitri Loguinov"
+      },
+      {
+        "@pid": "78/4454",
+        "text": "Anuj Kumar"
+      },
+      {
+        "@pid": "65/4378",
+        "text": "Vivek Rai"
+      },
+      {
+        "@pid": "70/295",
+        "text": "Sai Ganesh"
+      }
+    ],
+    "year": "2003",
+    "doi": "10.1145/863955.863999"
+  },
+  {
+    "title": "Towards an accurate AS-level traceroute tool.",
+    "authors": [
+      {
+        "@pid": "91/584",
+        "text": "Zhuoqing Morley Mao"
+      },
+      {
+        "@pid": "r/JenniferRexford",
+        "text": "Jennifer Rexford"
+      },
+      {
+        "@pid": "58/6299-1",
+        "text": "Jia Wang 0001"
+      },
+      {
+        "@pid": "k/RandyHKatz",
+        "text": "Randy H. Katz"
+      }
+    ],
+    "year": "2003",
+    "doi": "10.1145/863955.863996"
+  },
+  {
+    "title": "A routing underlay for overlay networks.",
+    "authors": [
+      {
+        "@pid": "71/4736",
+        "text": "Akihiro Nakao"
+      },
+      {
+        "@pid": "p/LLPeterson",
+        "text": "Larry L. Peterson"
+      },
+      {
+        "@pid": "98/2846",
+        "text": "Andy C. Bavier"
+      }
+    ],
+    "year": "2003",
+    "doi": "10.1145/863955.863958"
+  },
+  {
+    "title": "The impact of address allocation and routing on the structure and implementation of routing tables.",
+    "authors": [
+      {
+        "@pid": "81/6280",
+        "text": "Harsha Narayan"
+      },
+      {
+        "@pid": "g/RameshGovindan",
+        "text": "Ramesh Govindan"
+      },
+      {
+        "@pid": "v/GeorgeVarghese",
+        "text": "George Varghese"
+      }
+    ],
+    "year": "2003",
+    "doi": "10.1145/863955.863971"
+  },
+  {
+    "title": "A high-level programming environment for packet trace anonymization and transformation.",
+    "authors": [
+      {
+        "@pid": "32/2940",
+        "text": "Ruoming Pang"
+      },
+      {
+        "@pid": "p/VernPaxson",
+        "text": "Vern Paxson"
+      }
+    ],
+    "year": "2003",
+    "doi": "10.1145/863955.863994"
+  },
+  {
+    "title": "On selfish routing in internet-like environments.",
+    "authors": [
+      {
+        "@pid": "54/4031",
+        "text": "Lili Qiu"
+      },
+      {
+        "@pid": "y/YangRichardYang",
+        "text": "Yang Richard Yang"
+      },
+      {
+        "@pid": "91/3045-1",
+        "text": "Yin Zhang 0001"
+      },
+      {
+        "@pid": "34/5593",
+        "text": "Scott Shenker"
+      }
+    ],
+    "year": "2003",
+    "doi": "10.1145/863955.863974"
+  },
+  {
+    "title": "Stratified round Robin: a low complexity packet scheduler with bandwidth fairness and bounded delay.",
+    "authors": [
+      {
+        "@pid": "30/4247",
+        "text": "Sriram Ramabhadran"
+      },
+      {
+        "@pid": "p/JPasquale",
+        "text": "Joseph Pasquale"
+      }
+    ],
+    "year": "2003",
+    "doi": "10.1145/863955.863983"
+  },
+  {
+    "title": "Packet classification using multidimensional cutting.",
+    "authors": [
+      {
+        "@pid": "93/2536",
+        "text": "Sumeet Singh"
+      },
+      {
+        "@pid": "28/181",
+        "text": "Florin Baboescu"
+      },
+      {
+        "@pid": "v/GeorgeVarghese",
+        "text": "George Varghese"
+      },
+      {
+        "@pid": "58/6299",
+        "text": "Jia Wang"
+      }
+    ],
+    "year": "2003",
+    "doi": "10.1145/863955.863980"
+  },
+  {
+    "title": "Network routing with path vector protocols: theory and applications.",
+    "authors": {
+      "@pid": "s/JoaoLSobrinho",
+      "text": "Jo\u00e3o L. Sobrinho"
+    },
+    "year": "2003",
+    "doi": "10.1145/863955.863963"
+  },
+  {
+    "title": "The causes of path inflation.",
+    "authors": [
+      {
+        "@pid": "s/NeilTSpring",
+        "text": "Neil T. Spring"
+      },
+      {
+        "@pid": "81/6327",
+        "text": "Ratul Mahajan"
+      },
+      {
+        "@pid": "a/ThomasEAnderson",
+        "text": "Thomas E. Anderson"
+      }
+    ],
+    "year": "2003",
+    "doi": "10.1145/863955.863970"
+  },
+  {
+    "title": "Peer-to-peer information retrieval using self-organizing semantic overlay networks.",
+    "authors": [
+      {
+        "@pid": "81/4301",
+        "text": "Chunqiang Tang"
+      },
+      {
+        "@pid": "47/192",
+        "text": "Zhichen Xu"
+      },
+      {
+        "@pid": "62/1421",
+        "text": "Sandhya Dwarkadas"
+      }
+    ],
+    "year": "2003",
+    "doi": "10.1145/863955.863976"
+  },
+  {
+    "title": "An information-theoretic approach to traffic matrix estimation.",
+    "authors": [
+      {
+        "@pid": "91/3045-1",
+        "text": "Yin Zhang 0001"
+      },
+      {
+        "@pid": "72/6960",
+        "text": "Matthew Roughan"
+      },
+      {
+        "@pid": "l/CarstenLund",
+        "text": "Carsten Lund"
+      },
+      {
+        "@pid": "d/DavidLDonoho",
+        "text": "David L. Donoho"
+      }
+    ],
+    "year": "2003",
+    "doi": "10.1145/863955.863990"
+  },
+  {
+    "title": "Proceedings of the ACM SIGCOMM 2003 Conference on Applications, Technologies, Architectures, and Protocols for Computer Communication, August 25-29, 2003, Karlsruhe, Germany",
+    "authors": [
+      {
+        "@pid": "f/AnjaFeldmann",
+        "text": "Anja Feldmann"
+      },
+      {
+        "@pid": "z/MZitterbart",
+        "text": "Martina Zitterbart"
+      },
+      {
+        "@pid": "c/JonCrowcroft",
+        "text": "Jon Crowcroft"
+      },
+      {
+        "@pid": "w/DavidWetherall",
+        "text": "David Wetherall"
+      }
+    ],
+    "year": "2003",
+    "doi": "10.1145/863955"
+  }
+]

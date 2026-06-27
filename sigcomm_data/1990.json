@@ -1,0 +1,430 @@
+[
+  {
+    "title": "Shortest Paths and Loop-Free Routing in Dynamic Networks.",
+    "authors": {
+      "@pid": "a/BaruchAwerbuch",
+      "text": "Baruch Awerbuch"
+    },
+    "year": "1990",
+    "doi": "10.1145/99508.99550"
+  },
+  {
+    "title": "Topology Distribution Cost vs. Efficient Routing in Large Networks.",
+    "authors": [
+      {
+        "@pid": "b/AmotzBarNoy",
+        "text": "Amotz Bar-Noy"
+      },
+      {
+        "@pid": "29/2135",
+        "text": "Madan Gopal"
+      }
+    ],
+    "year": "1990",
+    "doi": "10.1145/99508.99560"
+  },
+  {
+    "title": "Design of Inter-Administrative Domain Routing Protocols.",
+    "authors": [
+      {
+        "@pid": "18/4100",
+        "text": "Lee Breslau"
+      },
+      {
+        "@pid": "e/DeborahEstrin",
+        "text": "Deborah Estrin"
+      }
+    ],
+    "year": "1990",
+    "doi": "10.1145/99508.99558"
+  },
+  {
+    "title": "Fast Connection Establishment in High Speed Networks.",
+    "authors": [
+      {
+        "@pid": "58/2164",
+        "text": "Israel Cidon"
+      },
+      {
+        "@pid": "19/3702",
+        "text": "Inder S. Gopal"
+      },
+      {
+        "@pid": "13/3683",
+        "text": "Adrian Segall"
+      }
+    ],
+    "year": "1990",
+    "doi": "10.1145/99508.99565"
+  },
+  {
+    "title": "Architectural Considerations for a New Generation of Protocols.",
+    "authors": [
+      {
+        "@pid": "c/DavidDClark",
+        "text": "David D. Clark"
+      },
+      {
+        "@pid": "39/547",
+        "text": "David L. Tennenhouse"
+      }
+    ],
+    "year": "1990",
+    "doi": "10.1145/99508.99553"
+  },
+  {
+    "title": "Uniform Access to Internet Directory Services.",
+    "authors": [
+      {
+        "@pid": "c/DouglasComer",
+        "text": "Douglas Comer"
+      },
+      {
+        "@pid": "97/1138",
+        "text": "Ralph E. Droms"
+      }
+    ],
+    "year": "1990",
+    "doi": "10.1145/99508.99533"
+  },
+  {
+    "title": "Protocol Implementation on the Nectar Communication Processor.",
+    "authors": [
+      {
+        "@pid": "39/935",
+        "text": "Eric C. Cooper"
+      },
+      {
+        "@pid": "s/PeterSteenkiste",
+        "text": "Peter Steenkiste"
+      },
+      {
+        "@pid": "45/2771",
+        "text": "Robert D. Sansom"
+      },
+      {
+        "@pid": "26/1494",
+        "text": "Brian Zill"
+      }
+    ],
+    "year": "1990",
+    "doi": "10.1145/99508.99545"
+  },
+  {
+    "title": "The DARPA Wideband Network Protocol.",
+    "authors": [
+      {
+        "@pid": "71/2199",
+        "text": "Winston Edmond"
+      },
+      {
+        "@pid": "40/5253",
+        "text": "K. Leib"
+      },
+      {
+        "@pid": "41/4356",
+        "text": "Claudio Topolcic"
+      }
+    ],
+    "year": "1990",
+    "doi": "10.1145/99508.99539"
+  },
+  {
+    "title": "Multiplexing Issues in Communication System Design.",
+    "authors": {
+      "@pid": "37/6411",
+      "text": "David C. Feldmeier"
+    },
+    "year": "1990",
+    "doi": "10.1145/99508.99555"
+  },
+  {
+    "title": "A Stop-and-Go Queueing Framework for Congestion Management.",
+    "authors": {
+      "@pid": "71/247",
+      "text": "S. Jamaloddin Golestani"
+    },
+    "year": "1990",
+    "doi": "10.1145/99508.99523"
+  },
+  {
+    "title": "Machnet: A Simple Access Protocol for High Speed or Long Haul Communications.",
+    "authors": [
+      {
+        "@pid": "j/PhilippeJacquet",
+        "text": "Philippe Jacquet"
+      },
+      {
+        "@pid": "75/6244",
+        "text": "Paul M\u00fchlethaler"
+      }
+    ],
+    "year": "1990",
+    "doi": "10.1145/99508.99540"
+  },
+  {
+    "title": "Performance Analysis of FDDI Token Ring Networks: Effect of Parameters and Guidelines for Setting TTRT.",
+    "authors": {
+      "@pid": "j/RajJain",
+      "text": "Raj Jain"
+    },
+    "year": "1990",
+    "doi": "10.1145/99508.99563"
+  },
+  {
+    "title": "Transport Protocol Processing at GBPS Rates.",
+    "authors": [
+      {
+        "@pid": "27/923",
+        "text": "Niraj Jain"
+      },
+      {
+        "@pid": "06/6970",
+        "text": "Mischa Schwartz"
+      },
+      {
+        "@pid": "20/5802",
+        "text": "Theodore R. Bashkow"
+      }
+    ],
+    "year": "1990",
+    "doi": "10.1145/99508.99551"
+  },
+  {
+    "title": "Link Access Blocking in Very Large Multi-Media Networks.",
+    "authors": [
+      {
+        "@pid": "82/1663",
+        "text": "Jean-Fran\u00e7ois P. Labourdette"
+      },
+      {
+        "@pid": "47/3563",
+        "text": "George W. Hart"
+      }
+    ],
+    "year": "1990",
+    "doi": "10.1145/99508.99542"
+  },
+  {
+    "title": "Avoiding Name Resolution Loops and Duplications in Group Communications.",
+    "authors": [
+      {
+        "@pid": "21/5726",
+        "text": "Luping Liang"
+      },
+      {
+        "@pid": "11/6305",
+        "text": "Gerald W. Neufeld"
+      },
+      {
+        "@pid": "c/STChanson",
+        "text": "Samuel T. Chanson"
+      }
+    ],
+    "year": "1990",
+    "doi": "10.1145/99508.99556"
+  },
+  {
+    "title": "A Simple Multiple Access Protocol for Metropolitan Area Networks.",
+    "authors": {
+      "@pid": "23/5525",
+      "text": "John O. Limb"
+    },
+    "year": "1990",
+    "doi": "10.1145/99508.99537"
+  },
+  {
+    "title": "Efficient At-Most-Once Messages Based on Synchronized Clocks.",
+    "authors": [
+      {
+        "@pid": "l/BarbaraLiskov",
+        "text": "Barbara Liskov"
+      },
+      {
+        "@pid": "s/LiubaShrira",
+        "text": "Liuba Shrira"
+      },
+      {
+        "@pid": "92/3944",
+        "text": "John Wroclawski"
+      }
+    ],
+    "year": "1990",
+    "doi": "10.1145/99508.99530"
+  },
+  {
+    "title": "Random Drop Congestion Control.",
+    "authors": {
+      "@pid": "46/2909",
+      "text": "Allison Mankin"
+    },
+    "year": "1990",
+    "doi": "10.1145/99508.99521"
+  },
+  {
+    "title": "Reliable Broadband Communication Using a Burst Erasure Correcting Code.",
+    "authors": {
+      "@pid": "26/4889",
+      "text": "Anthony J. McAuley"
+    },
+    "year": "1990",
+    "doi": "10.1145/99508.99566"
+  },
+  {
+    "title": "Dynamic Adaptive Windows for High Speed Data Networks: Theory and Simulations.",
+    "authors": [
+      {
+        "@pid": "181/1844-1",
+        "text": "Debasis Mitra 0001"
+      },
+      {
+        "@pid": "03/827",
+        "text": "Judith B. Seery"
+      }
+    ],
+    "year": "1990",
+    "doi": "10.1145/99508.99527"
+  },
+  {
+    "title": "Efficient Use of Workstations for Passive Monitoring of Local Area Networks.",
+    "authors": {
+      "@pid": "m/JeffreyCMogul",
+      "text": "Jeffrey C. Mogul"
+    },
+    "year": "1990",
+    "doi": "10.1145/99508.99562"
+  },
+  {
+    "title": "Pulsa: Non-Blocking Packet Switching with Shift-Register Rings.",
+    "authors": [
+      {
+        "@pid": "92/2225",
+        "text": "Gary J. Murakami"
+      },
+      {
+        "@pid": "c/RoyHCampbell",
+        "text": "Roy H. Campbell"
+      },
+      {
+        "@pid": "11/242",
+        "text": "Michael Faiman"
+      }
+    ],
+    "year": "1990",
+    "doi": "10.1145/99508.99546"
+  },
+  {
+    "title": "A Theoretical Analysis of Feedback Flow Control.",
+    "authors": {
+      "@pid": "34/5593",
+      "text": "Scott Shenker"
+    },
+    "year": "1990",
+    "doi": "10.1145/99508.99547"
+  },
+  {
+    "title": "A Data Processing Performance Model for the OSI Application Layer Protocols.",
+    "authors": {
+      "@pid": "45/1778",
+      "text": "Teruji Shiroshita"
+    },
+    "year": "1990",
+    "doi": "10.1145/99508.99535"
+  },
+  {
+    "title": "An Inclusive Session Level Protocol for Distributed Applications.",
+    "authors": {
+      "@pid": "s/VaidySSunderam",
+      "text": "Vaidy S. Sunderam"
+    },
+    "year": "1990",
+    "doi": "10.1145/99508.99567"
+  },
+  {
+    "title": "Gauss: A Simple High Performance Switch Architecture for ATM.",
+    "authors": {
+      "@pid": "81/3771",
+      "text": "R. J. F. de Vries"
+    },
+    "year": "1990",
+    "doi": "10.1145/99508.99544"
+  },
+  {
+    "title": "Shortest Path First with Emergency Exits.",
+    "authors": [
+      {
+        "@pid": "w/ZhengWang26",
+        "text": "Zheng Wang 0026"
+      },
+      {
+        "@pid": "c/JonCrowcroft",
+        "text": "Jon Crowcroft"
+      }
+    ],
+    "year": "1990",
+    "doi": "10.1145/99508.99548"
+  },
+  {
+    "title": "Frame Content Independent Stripping.",
+    "authors": [
+      {
+        "@pid": "94/3256",
+        "text": "Henry Yang"
+      },
+      {
+        "@pid": "r/KKRamakrishnan",
+        "text": "K. K. Ramakrishnan"
+      }
+    ],
+    "year": "1990",
+    "doi": "10.1145/99508.99564"
+  },
+  {
+    "title": "Protocol Conformance Test Generation Using Multiple UIO Sequences With Overlapping.",
+    "authors": [
+      {
+        "@pid": "46/999",
+        "text": "Bo Yang"
+      },
+      {
+        "@pid": "u/HasanUral",
+        "text": "Hasan Ural"
+      }
+    ],
+    "year": "1990",
+    "doi": "10.1145/99508.99543"
+  },
+  {
+    "title": "Virtual Clock: A New Traffic Control Algorithm for Packet Switching Networks.",
+    "authors": {
+      "@pid": "122/9694",
+      "text": "Lixia Zhang"
+    },
+    "year": "1990",
+    "doi": "10.1145/99508.99525"
+  },
+  {
+    "title": "Mechanisms for Integrated Voice and Data Conferencing.",
+    "authors": [
+      {
+        "@pid": "66/4647",
+        "text": "Chaim Ziegler"
+      },
+      {
+        "@pid": "50/6289",
+        "text": "Gerald Weiss"
+      }
+    ],
+    "year": "1990",
+    "doi": "10.1145/99508.99541"
+  },
+  {
+    "title": "Proceedings of the ACM Symposium on Communications Architectures &amp; Protocols, SIGCOMM 1990, Philadelpia, PA, USA, September 24-27, 1990",
+    "authors": {
+      "@pid": "13/3240",
+      "text": "Phil Karn"
+    },
+    "year": "1990",
+    "doi": "10.1145/99508"
+  }
+]

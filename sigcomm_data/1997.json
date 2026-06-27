@@ -1,0 +1,443 @@
+[
+  {
+    "title": "Active Bridging.",
+    "authors": [
+      {
+        "@pid": "98/5301",
+        "text": "D. Scott Alexander"
+      },
+      {
+        "@pid": "77/1649",
+        "text": "Marianne Shaw"
+      },
+      {
+        "@pid": "71/3029",
+        "text": "Scott Nettles"
+      },
+      {
+        "@pid": "s/JonathanMSmith",
+        "text": "Jonathan M. Smith"
+      }
+    ],
+    "year": "1997",
+    "doi": "10.1145/263105.263149"
+  },
+  {
+    "title": "Consistent Overhead Byte Stuffing.",
+    "authors": [
+      {
+        "@pid": "55/2559",
+        "text": "Stuart Cheshire"
+      },
+      {
+        "@pid": "b/MaryBaker",
+        "text": "Mary Baker"
+      }
+    ],
+    "year": "1997",
+    "doi": "10.1145/263105.263168"
+  },
+  {
+    "title": "Small Forwarding Tables for Fast Routing Lookups.",
+    "authors": [
+      {
+        "@pid": "58/5725",
+        "text": "Mikael Degermark"
+      },
+      {
+        "@pid": "76/840",
+        "text": "Andrej Brodnik"
+      },
+      {
+        "@pid": "07/952",
+        "text": "Svante Carlsson"
+      },
+      {
+        "@pid": "31/5942",
+        "text": "Stephen Pink"
+      }
+    ],
+    "year": "1997",
+    "doi": "10.1145/263105.263133"
+  },
+  {
+    "title": "Solutions to Hidden Terminal Problems in Wireless Networks.",
+    "authors": [
+      {
+        "@pid": "89/2832",
+        "text": "Chane L. Fullmer"
+      },
+      {
+        "@pid": "g/JJGarciaLunaAceves",
+        "text": "J. J. Garcia-Luna-Aceves"
+      }
+    ],
+    "year": "1997",
+    "doi": "10.1145/263105.263137"
+  },
+  {
+    "title": "A Framework for Robust Measurement-Based Admission Control.",
+    "authors": [
+      {
+        "@pid": "g/MGrossglauser",
+        "text": "Matthias Grossglauser"
+      },
+      {
+        "@pid": "t/DavidNCTse",
+        "text": "David N. C. Tse"
+      }
+    ],
+    "year": "1997",
+    "doi": "10.1145/263105.263173"
+  },
+  {
+    "title": "Fast Restoration of Real-Time Communication Service from Component Failures in Multi-Hop Networks.",
+    "authors": [
+      {
+        "@pid": "47/2055",
+        "text": "Seungjae Han"
+      },
+      {
+        "@pid": "s/KangGShin",
+        "text": "Kang G. Shin"
+      }
+    ],
+    "year": "1997",
+    "doi": "10.1145/263105.263143"
+  },
+  {
+    "title": "Network Text Editor (NTE): A Scalable Shared Text Editor for the MBone.",
+    "authors": [
+      {
+        "@pid": "h/MarkHandley",
+        "text": "Mark Handley"
+      },
+      {
+        "@pid": "c/JonCrowcroft",
+        "text": "Jon Crowcroft"
+      }
+    ],
+    "year": "1997",
+    "doi": "10.1145/263105.263167"
+  },
+  {
+    "title": "Skyscraper Broadcasting: A New Broadcasting Scheme for Metropolitan Video-on-Demand Systems.",
+    "authors": [
+      {
+        "@pid": "233/0688",
+        "text": "Kien A. Hua"
+      },
+      {
+        "@pid": "91/2096",
+        "text": "Simon Sheu"
+      }
+    ],
+    "year": "1997",
+    "doi": "10.1145/263105.263144"
+  },
+  {
+    "title": "Effective Bandwidths for a Class of Non Markovian Fluid Sources.",
+    "authors": [
+      {
+        "@pid": "64/4039",
+        "text": "Kimon P. Kontovasilis"
+      },
+      {
+        "@pid": "13/6834",
+        "text": "Nikolas Mitrou"
+      }
+    ],
+    "year": "1997",
+    "doi": "10.1145/263105.263177"
+  },
+  {
+    "title": "Internet Routing Instability.",
+    "authors": [
+      {
+        "@pid": "77/4275",
+        "text": "Craig Labovitz"
+      },
+      {
+        "@pid": "40/6503",
+        "text": "G. Robert Malan"
+      },
+      {
+        "@pid": "90/6277",
+        "text": "Farnam Jahanian"
+      }
+    ],
+    "year": "1997",
+    "doi": "10.1145/263105.263151"
+  },
+  {
+    "title": "A Simulation Study of IP Switching.",
+    "authors": [
+      {
+        "@pid": "46/6914",
+        "text": "Steven Lin"
+      },
+      {
+        "@pid": "m/NickMcKeown",
+        "text": "Nick McKeown"
+      }
+    ],
+    "year": "1997",
+    "doi": "10.1145/263105.263135"
+  },
+  {
+    "title": "Dynamics of Random Early Detection.",
+    "authors": [
+      {
+        "@pid": "54/208",
+        "text": "Dong Lin"
+      },
+      {
+        "@pid": "82/11191",
+        "text": "Robert Morris 0005"
+      }
+    ],
+    "year": "1997",
+    "doi": "10.1145/263105.263154"
+  },
+  {
+    "title": "Fair Scheduling in Wireless Packet Networks.",
+    "authors": [
+      {
+        "@pid": "55/758",
+        "text": "Songwu Lu"
+      },
+      {
+        "@pid": "07/3520",
+        "text": "Vaduvur Bharghavan"
+      },
+      {
+        "@pid": "s/RSrikant",
+        "text": "Rayadurgam Srikant"
+      }
+    ],
+    "year": "1997",
+    "doi": "10.1145/263105.263141"
+  },
+  {
+    "title": "Iolus: A Framework for Scalable Secure Multicasting.",
+    "authors": {
+      "@pid": "49/3411",
+      "text": "Suvo Mittra"
+    },
+    "year": "1997",
+    "doi": "10.1145/263105.263179"
+  },
+  {
+    "title": "A Flow-Based Approach to Datagram Security.",
+    "authors": [
+      {
+        "@pid": "49/3411",
+        "text": "Suvo Mittra"
+      },
+      {
+        "@pid": "45/3217",
+        "text": "Thomas Y. C. Woo"
+      }
+    ],
+    "year": "1997",
+    "doi": "10.1145/263105.263170"
+  },
+  {
+    "title": "Potential Benefits of Delta Encoding and Data Compression for HTTP.",
+    "authors": [
+      {
+        "@pid": "m/JeffreyCMogul",
+        "text": "Jeffrey C. Mogul"
+      },
+      {
+        "@pid": "d/FredDouglis",
+        "text": "Fred Douglis"
+      },
+      {
+        "@pid": "f/AnjaFeldmann",
+        "text": "Anja Feldmann"
+      },
+      {
+        "@pid": "89/7016",
+        "text": "Balachander Krishnamurthy"
+      }
+    ],
+    "year": "1997",
+    "doi": "10.1145/263105.263162"
+  },
+  {
+    "title": "Network Performance Effects of HTTP/1.1, CSS1, and PNG.",
+    "authors": [
+      {
+        "@pid": "71/6238",
+        "text": "Henrik Frystyk Nielsen"
+      },
+      {
+        "@pid": "72/5069",
+        "text": "James Gettys"
+      },
+      {
+        "@pid": "47/5969",
+        "text": "Anselm Baird-Smith"
+      },
+      {
+        "@pid": "10/5324",
+        "text": "Eric Prud&apos;hommeaux"
+      },
+      {
+        "@pid": "26/2633",
+        "text": "H\u00e5kon Wium Lie"
+      },
+      {
+        "@pid": "06/4",
+        "text": "Chris Lilley"
+      }
+    ],
+    "year": "1997",
+    "doi": "10.1145/263105.263157"
+  },
+  {
+    "title": "Trace-Based Mobile Network Emulation.",
+    "authors": [
+      {
+        "@pid": "n/BrianDNoble",
+        "text": "Brian Noble"
+      },
+      {
+        "@pid": "s/MahadevSatyanarayanan",
+        "text": "Mahadev Satyanarayanan"
+      },
+      {
+        "@pid": "20/4299",
+        "text": "Giao Thanh Nguyen"
+      },
+      {
+        "@pid": "k/RandyHKatz",
+        "text": "Randy H. Katz"
+      }
+    ],
+    "year": "1997",
+    "doi": "10.1145/263105.263140"
+  },
+  {
+    "title": "Parity-Based Loss Recovery for Reliable Multicast Transmission.",
+    "authors": [
+      {
+        "@pid": "88/5538",
+        "text": "J\u00f6rg Nonnenmacher"
+      },
+      {
+        "@pid": "e/ErnstWBiersack",
+        "text": "Ernst W. Biersack"
+      },
+      {
+        "@pid": "t/DonaldFTowsley",
+        "text": "Donald F. Towsley"
+      }
+    ],
+    "year": "1997",
+    "doi": "10.1145/263105.263181"
+  },
+  {
+    "title": "Scheduling of Multicast Traffic in Tunable-Receiver WDM Networks with Non-Negligible Tuning Latencies.",
+    "authors": [
+      {
+        "@pid": "91/4681",
+        "text": "Zeydy Ortiz"
+      },
+      {
+        "@pid": "49/1085",
+        "text": "George N. Rouskas"
+      },
+      {
+        "@pid": "p/HarryGPerros",
+        "text": "Harry G. Perros"
+      }
+    ],
+    "year": "1997",
+    "doi": "10.1145/263105.263182"
+  },
+  {
+    "title": "End-to-end Internet Packet Dynamics.",
+    "authors": {
+      "@pid": "p/VernPaxson",
+      "text": "Vern Paxson"
+    },
+    "year": "1997",
+    "doi": "10.1145/263105.263155"
+  },
+  {
+    "title": "Automated Packet Trace Analysis of TCP Implementations.",
+    "authors": {
+      "@pid": "p/VernPaxson",
+      "text": "Vern Paxson"
+    },
+    "year": "1997",
+    "doi": "10.1145/263105.263160"
+  },
+  {
+    "title": "A Hierarchical Fair Service Curve Algorithm for Link-Sharing, Real-Time and Priority Services.",
+    "authors": [
+      {
+        "@pid": "s/IonStoica",
+        "text": "Ion Stoica"
+      },
+      {
+        "@pid": "z/HuiZhang1",
+        "text": "Hui Zhang 0001"
+      },
+      {
+        "@pid": "35/2683",
+        "text": "T. S. Eugene Ng"
+      }
+    ],
+    "year": "1997",
+    "doi": "10.1145/263105.263175"
+  },
+  {
+    "title": "Scalable High Speed IP Routing Lookups.",
+    "authors": [
+      {
+        "@pid": "w/MarcelWaldvogel",
+        "text": "Marcel Waldvogel"
+      },
+      {
+        "@pid": "v/GeorgeVarghese",
+        "text": "George Varghese"
+      },
+      {
+        "@pid": "t/JonathanSTurner",
+        "text": "Jonathan S. Turner"
+      },
+      {
+        "@pid": "75/6115",
+        "text": "Bernhard Plattner"
+      }
+    ],
+    "year": "1997",
+    "doi": "10.1145/263105.263136"
+  },
+  {
+    "title": "Proceedings of the ACM SIGCOMM 1997 Conference on Applications, Technologies, Architectures, and Protocols for Computer Communication, September 14-18, 1997, Cannes, France.",
+    "authors": [
+      {
+        "@pid": "98/739",
+        "text": "Christophe Diot"
+      },
+      {
+        "@pid": "16/4226",
+        "text": "Christian Huitema"
+      },
+      {
+        "@pid": "34/5593",
+        "text": "Scott Shenker"
+      },
+      {
+        "@pid": "12/6574",
+        "text": "Martha Steenstrup"
+      }
+    ],
+    "year": "1997",
+    "doi": "10.1145/263105"
+  }
+]

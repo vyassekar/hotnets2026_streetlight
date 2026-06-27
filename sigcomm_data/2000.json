@@ -1,0 +1,497 @@
+[
+  {
+    "title": "A stochastic model of TCP/IP with stationary random.",
+    "authors": [
+      {
+        "@pid": "a/EitanAltman",
+        "text": "Eitan Altman"
+      },
+      {
+        "@pid": "a/KonstantinAvrachenkov",
+        "text": "Konstantin Avrachenkov"
+      },
+      {
+        "@pid": "63/5559",
+        "text": "Chadi Barakat"
+      }
+    ],
+    "year": "2000",
+    "doi": "10.1145/347059.347549"
+  },
+  {
+    "title": "TCP is max-plus linear: and what tells us on its throughput.",
+    "authors": [
+      {
+        "@pid": "b/FrancoisBaccelli",
+        "text": "Fran\u00e7ois Baccelli"
+      },
+      {
+        "@pid": "89/4624",
+        "text": "Dohy Hong"
+      }
+    ],
+    "year": "2000",
+    "doi": "10.1145/347059.347548"
+  },
+  {
+    "title": "Critical path analysis of TCP transactions.",
+    "authors": [
+      {
+        "@pid": "b/PaulBarford",
+        "text": "Paul Barford"
+      },
+      {
+        "@pid": "c/MarkCrovella",
+        "text": "Mark Crovella"
+      }
+    ],
+    "year": "2000",
+    "doi": "10.1145/347059.347416"
+  },
+  {
+    "title": "Endpoint admission control: Architectural issues and performance.",
+    "authors": [
+      {
+        "@pid": "18/4100",
+        "text": "Lee Breslau"
+      },
+      {
+        "@pid": "k/EWKnightly",
+        "text": "Edward W. Knightly"
+      },
+      {
+        "@pid": "34/5593",
+        "text": "Scott Shenker"
+      },
+      {
+        "@pid": "s/IonStoica",
+        "text": "Ion Stoica"
+      },
+      {
+        "@pid": "z/HuiZhang1",
+        "text": "Hui Zhang 0001"
+      }
+    ],
+    "year": "2000",
+    "doi": "10.1145/347059.347400"
+  },
+  {
+    "title": "Tuning RED for web traffic.",
+    "authors": [
+      {
+        "@pid": "80/1812",
+        "text": "Mikkel Christiansen"
+      },
+      {
+        "@pid": "j/KevinJeffay",
+        "text": "Kevin Jeffay"
+      },
+      {
+        "@pid": "43/1045",
+        "text": "David E. Ott"
+      },
+      {
+        "@pid": "s/FDonelsonSmith",
+        "text": "F. Donelson Smith"
+      }
+    ],
+    "year": "2000",
+    "doi": "10.1145/347059.347418"
+  },
+  {
+    "title": "Trajectory sampling for direct traffic observation.",
+    "authors": [
+      {
+        "@pid": "d/NickGDuffield",
+        "text": "Nick G. Duffield"
+      },
+      {
+        "@pid": "g/MGrossglauser",
+        "text": "Matthias Grossglauser"
+      }
+    ],
+    "year": "2000",
+    "doi": "10.1145/347059.347555"
+  },
+  {
+    "title": "Deriving traffic demands for operational IP networks: methodology and experience.",
+    "authors": [
+      {
+        "@pid": "f/AnjaFeldmann",
+        "text": "Anja Feldmann"
+      },
+      {
+        "@pid": "g/AlbertGGreenberg",
+        "text": "Albert G. Greenberg"
+      },
+      {
+        "@pid": "l/CarstenLund",
+        "text": "Carsten Lund"
+      },
+      {
+        "@pid": "91/1199",
+        "text": "Nick Reingold"
+      },
+      {
+        "@pid": "r/JenniferRexford",
+        "text": "Jennifer Rexford"
+      },
+      {
+        "@pid": "286/7430",
+        "text": "Fred True"
+      }
+    ],
+    "year": "2000",
+    "doi": "10.1145/347059.347554"
+  },
+  {
+    "title": "Equation-based congestion control for unicast applications.",
+    "authors": [
+      {
+        "@pid": "25/1323",
+        "text": "Sally Floyd"
+      },
+      {
+        "@pid": "h/MarkHandley",
+        "text": "Mark Handley"
+      },
+      {
+        "@pid": "p/JPadhye",
+        "text": "Jitendra Padhye"
+      },
+      {
+        "@pid": "07/3803",
+        "text": "J\u00f6rg Widmer"
+      }
+    ],
+    "year": "2000",
+    "doi": "10.1145/347059.347397"
+  },
+  {
+    "title": "A framework for scalable global IP-anycast (GIA).",
+    "authors": [
+      {
+        "@pid": "k/DinaKatabi",
+        "text": "Dina Katabi"
+      },
+      {
+        "@pid": "92/3944",
+        "text": "John Wroclawski"
+      }
+    ],
+    "year": "2000",
+    "doi": "10.1145/347059.347388"
+  },
+  {
+    "title": "On network-aware clustering of web clients.",
+    "authors": [
+      {
+        "@pid": "89/7016",
+        "text": "Balachander Krishnamurthy"
+      },
+      {
+        "@pid": "58/6299-1",
+        "text": "Jia Wang 0001"
+      }
+    ],
+    "year": "2000",
+    "doi": "10.1145/347059.347412"
+  },
+  {
+    "title": "Delayed internet routing convergence.",
+    "authors": [
+      {
+        "@pid": "77/4275",
+        "text": "Craig Labovitz"
+      },
+      {
+        "@pid": "12/5908",
+        "text": "Abha Ahuja"
+      },
+      {
+        "@pid": "83/3253",
+        "text": "Abhijit Bose"
+      },
+      {
+        "@pid": "90/6277",
+        "text": "Farnam Jahanian"
+      }
+    ],
+    "year": "2000",
+    "doi": "10.1145/347059.347428"
+  },
+  {
+    "title": "Measuring link bandwidths using a deterministic model of packet delay.",
+    "authors": [
+      {
+        "@pid": "83/713-2",
+        "text": "Kevin Lai 0002"
+      },
+      {
+        "@pid": "b/MaryBaker",
+        "text": "Mary Baker"
+      }
+    ],
+    "year": "2000",
+    "doi": "10.1145/347059.347557"
+  },
+  {
+    "title": "Packet Types: Abstract specifications of network protocol messages.",
+    "authors": [
+      {
+        "@pid": "72/2578",
+        "text": "Peter J. McCann"
+      },
+      {
+        "@pid": "c/SatishChandra",
+        "text": "Satish Chandra 0001"
+      }
+    ],
+    "year": "2000",
+    "doi": "10.1145/347059.347563"
+  },
+  {
+    "title": "Fluid-based analysis of a network of AQM routers supporting TCP flows with an application to RED.",
+    "authors": [
+      {
+        "@pid": "29/6724",
+        "text": "Vishal Misra"
+      },
+      {
+        "@pid": "g/WeiboGong",
+        "text": "Weibo Gong"
+      },
+      {
+        "@pid": "t/DonaldFTowsley",
+        "text": "Donald F. Towsley"
+      }
+    ],
+    "year": "2000",
+    "doi": "10.1145/347059.347421"
+  },
+  {
+    "title": "The content and access dynamics of a busy web site: findings and implicatins.",
+    "authors": [
+      {
+        "@pid": "p/VenkataNPadmanabhan",
+        "text": "Venkata N. Padmanabhan"
+      },
+      {
+        "@pid": "54/4031",
+        "text": "Lili Qiu"
+      }
+    ],
+    "year": "2000",
+    "doi": "10.1145/347059.347413"
+  },
+  {
+    "title": "FIRE: Flexible intra-AS routing environment.",
+    "authors": [
+      {
+        "@pid": "45/6587",
+        "text": "Craig Partridge"
+      },
+      {
+        "@pid": "s/AlexCSnoeren",
+        "text": "Alex C. Snoeren"
+      },
+      {
+        "@pid": "55/691",
+        "text": "W. Timothy Strayer"
+      },
+      {
+        "@pid": "46/204",
+        "text": "Beverly Schwartz"
+      },
+      {
+        "@pid": "95/2929",
+        "text": "Matthew Condell"
+      },
+      {
+        "@pid": "76/2817",
+        "text": "Isidro Casti\u00f1eyra"
+      }
+    ],
+    "year": "2000",
+    "doi": "10.1145/347059.347544"
+  },
+  {
+    "title": "Fault isolation in multicast trees.",
+    "authors": [
+      {
+        "@pid": "48/5626",
+        "text": "Anoop Reddy"
+      },
+      {
+        "@pid": "g/RameshGovindan",
+        "text": "Ramesh Govindan"
+      },
+      {
+        "@pid": "e/DeborahEstrin",
+        "text": "Deborah Estrin"
+      }
+    ],
+    "year": "2000",
+    "doi": "10.1145/347059.347395"
+  },
+  {
+    "title": "pgmcc: a TCP-friendly single-rate multicast.",
+    "authors": {
+      "@pid": "27/3297",
+      "text": "Luigi Rizzo"
+    },
+    "year": "2000",
+    "doi": "10.1145/347059.347390"
+  },
+  {
+    "title": "SmartBridge: A scalable bridge architecture.",
+    "authors": [
+      {
+        "@pid": "r/TLRodeheffer",
+        "text": "Thomas L. Rodeheffer"
+      },
+      {
+        "@pid": "13/3927",
+        "text": "Chandramohan A. Thekkath"
+      },
+      {
+        "@pid": "47/721",
+        "text": "Darrell C. Anderson"
+      }
+    ],
+    "year": "2000",
+    "doi": "10.1145/347059.347546"
+  },
+  {
+    "title": "Practical network support for IP traceback.",
+    "authors": [
+      {
+        "@pid": "s/StefanSavage",
+        "text": "Stefan Savage"
+      },
+      {
+        "@pid": "w/DavidWetherall",
+        "text": "David Wetherall"
+      },
+      {
+        "@pid": "k/AnnaRKarlin",
+        "text": "Anna R. Karlin"
+      },
+      {
+        "@pid": "a/ThomasEAnderson",
+        "text": "Thomas E. Anderson"
+      }
+    ],
+    "year": "2000",
+    "doi": "10.1145/347059.347560"
+  },
+  {
+    "title": "Routability stability in congested networks: experimentation and analysis.",
+    "authors": [
+      {
+        "@pid": "s/AmanShaikh",
+        "text": "Aman Shaikh"
+      },
+      {
+        "@pid": "37/602",
+        "text": "Anujan Varma"
+      },
+      {
+        "@pid": "55/3001",
+        "text": "Lampros Kalampoukas"
+      },
+      {
+        "@pid": "15/6310",
+        "text": "Rohit Dube"
+      }
+    ],
+    "year": "2000",
+    "doi": "10.1145/347059.347426"
+  },
+  {
+    "title": "Memory-efficient state lookups with fast updates.",
+    "authors": [
+      {
+        "@pid": "85/478",
+        "text": "Sandeep Sikka"
+      },
+      {
+        "@pid": "v/GeorgeVarghese",
+        "text": "George Varghese"
+      }
+    ],
+    "year": "2000",
+    "doi": "10.1145/347059.347565"
+  },
+  {
+    "title": "A protocol-independent technique for eliminating redundant network traffic.",
+    "authors": [
+      {
+        "@pid": "s/NeilTSpring",
+        "text": "Neil T. Spring"
+      },
+      {
+        "@pid": "w/DavidWetherall",
+        "text": "David Wetherall"
+      }
+    ],
+    "year": "2000",
+    "doi": "10.1145/347059.347408"
+  },
+  {
+    "title": "When the CRC and TCP checksum disagree.",
+    "authors": [
+      {
+        "@pid": "37/2350-1",
+        "text": "Jonathan Stone 0001"
+      },
+      {
+        "@pid": "45/6587",
+        "text": "Craig Partridge"
+      }
+    ],
+    "year": "2000",
+    "doi": "10.1145/347059.347561"
+  },
+  {
+    "title": "On the proagation of long-range dependence in the internet.",
+    "authors": [
+      {
+        "@pid": "96/5487",
+        "text": "Andras Veres"
+      },
+      {
+        "@pid": "13/4906",
+        "text": "Zsolt Kenesi"
+      },
+      {
+        "@pid": "32/5556",
+        "text": "S\u00e1ndor Moln\u00e1r"
+      },
+      {
+        "@pid": "82/6832",
+        "text": "G\u00e1bor Vattay"
+      }
+    ],
+    "year": "2000",
+    "doi": "10.1145/347059.347551"
+  },
+  {
+    "title": "Decoupling QoS control from core routers: A novel bandwidth broker architecture for scalable support of guaranteed services.",
+    "authors": {
+      "@pid": "07/5905",
+      "text": "Zhi-Li Zhang"
+    },
+    "year": "2000",
+    "doi": "10.1145/347059.347403"
+  },
+  {
+    "title": "Proceedings of the ACM SIGCOMM 2000 Conference on Applications, Technologies, Architectures, and Protocols for Computer Communication, August 28 - September 1, 2000, Stockholm, Sweden",
+    "authors": {
+      "@pid": "45/6587",
+      "text": "Craig Partridge"
+    },
+    "year": "2000",
+    "doi": "10.1145/347059"
+  }
+]

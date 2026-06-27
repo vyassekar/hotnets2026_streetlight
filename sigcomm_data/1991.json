@@ -1,0 +1,445 @@
+[
+  {
+    "title": "Concurrent Online Tracking of Mobile Users.",
+    "authors": [
+      {
+        "@pid": "a/BaruchAwerbuch",
+        "text": "Baruch Awerbuch"
+      },
+      {
+        "@pid": "p/DavidPeleg",
+        "text": "David Peleg"
+      }
+    ],
+    "year": "1991",
+    "doi": "10.1145/115992.116013"
+  },
+  {
+    "title": "About Maximum Transfer Rates for Fast Packet Switching Networks.",
+    "authors": {
+      "@pid": "l/JYLeBoudec",
+      "text": "Jean-Yves Le Boudec"
+    },
+    "year": "1991",
+    "doi": "10.1145/115992.116019"
+  },
+  {
+    "title": "A High-Performance Host Interface for ATM Networks.",
+    "authors": [
+      {
+        "@pid": "15/1418",
+        "text": "C. Brandan S. Traw"
+      },
+      {
+        "@pid": "s/JonathanMSmith",
+        "text": "Jonathan M. Smith"
+      }
+    ],
+    "year": "1991",
+    "doi": "10.1145/115992.116021"
+  },
+  {
+    "title": "Characteristics of Wide-Area TCP/IP Conversations.",
+    "authors": [
+      {
+        "@pid": "69/1714",
+        "text": "Ram\u00f3n C\u00e1ceres"
+      },
+      {
+        "@pid": "d/PeterBDanzig",
+        "text": "Peter B. Danzig"
+      },
+      {
+        "@pid": "25/2793",
+        "text": "Sugih Jamin"
+      },
+      {
+        "@pid": "56/3218",
+        "text": "Danny J. Mitzel"
+      }
+    ],
+    "year": "1991",
+    "doi": "10.1145/115992.116003"
+  },
+  {
+    "title": "A Study of Priority Pricing in Multiple Service Class Networks.",
+    "authors": [
+      {
+        "@pid": "24/4124",
+        "text": "Ron Cocchi"
+      },
+      {
+        "@pid": "e/DeborahEstrin",
+        "text": "Deborah Estrin"
+      },
+      {
+        "@pid": "34/5593",
+        "text": "Scott Shenker"
+      },
+      {
+        "@pid": "z/LixiaZhang1",
+        "text": "Lixia Zhang 0001"
+      }
+    ],
+    "year": "1991",
+    "doi": "10.1145/115992.116005"
+  },
+  {
+    "title": "A Host-Network Interface Architecture for ATM.",
+    "authors": {
+      "@pid": "99/3875",
+      "text": "Bruce S. Davie"
+    },
+    "year": "1991",
+    "doi": "10.1145/115992.116020"
+  },
+  {
+    "title": "Hardware Flooding (preliminary version).",
+    "authors": [
+      {
+        "@pid": "56/5412",
+        "text": "Ajei S. Gopal"
+      },
+      {
+        "@pid": "19/3702",
+        "text": "Inder S. Gopal"
+      },
+      {
+        "@pid": "k/ShayKutten",
+        "text": "Shay Kutten"
+      }
+    ],
+    "year": "1991",
+    "doi": "10.1145/115992.116016"
+  },
+  {
+    "title": "MARS: The Magnet II Real-Time Scheduling Algorithm.",
+    "authors": [
+      {
+        "@pid": "73/2916",
+        "text": "Jay M. Hyman"
+      },
+      {
+        "@pid": "l/AurelALazar",
+        "text": "Aurel A. Lazar"
+      },
+      {
+        "@pid": "27/5135",
+        "text": "Giovanni Pacifici"
+      }
+    ],
+    "year": "1991",
+    "doi": "10.1145/115992.116018"
+  },
+  {
+    "title": "IP-Based Protocols for Mobile Internetworking.",
+    "authors": [
+      {
+        "@pid": "41/4152",
+        "text": "John Ioannidis"
+      },
+      {
+        "@pid": "d/DanDuchamp",
+        "text": "Dan Duchamp"
+      },
+      {
+        "@pid": "m/GQMaguireJr",
+        "text": "Gerald Q. Maguire Jr."
+      }
+    ],
+    "year": "1991",
+    "doi": "10.1145/115992.116014"
+  },
+  {
+    "title": "Design of an ATM-FDDI Gateway.",
+    "authors": [
+      {
+        "@pid": "00/393",
+        "text": "Sanjay Kapoor"
+      },
+      {
+        "@pid": "50/4579",
+        "text": "Guru M. Parulkar"
+      }
+    ],
+    "year": "1991",
+    "doi": "10.1145/115992.116009"
+  },
+  {
+    "title": "A Control-Theoretic Approach to Flow Control.",
+    "authors": {
+      "@pid": "59/739",
+      "text": "Srinivasan Keshav"
+    },
+    "year": "1991",
+    "doi": "10.1145/115992.115995"
+  },
+  {
+    "title": "Efficient Gateway Synthesis from Formal Specifications.",
+    "authors": [
+      {
+        "@pid": "02/5091",
+        "text": "David M. Kristol"
+      },
+      {
+        "@pid": "76/1630-1",
+        "text": "David Lee 0001"
+      },
+      {
+        "@pid": "n/ArunNNetravali",
+        "text": "Arun N. Netravali"
+      },
+      {
+        "@pid": "79/718",
+        "text": "Krishan K. Sabnani"
+      }
+    ],
+    "year": "1991",
+    "doi": "10.1145/115992.116002"
+  },
+  {
+    "title": "Fairisle: An ATM Network for the Local Area.",
+    "authors": [
+      {
+        "@pid": "l/IanMLeslie",
+        "text": "Ian M. Leslie"
+      },
+      {
+        "@pid": "57/6908",
+        "text": "Derek McAuley"
+      }
+    ],
+    "year": "1991",
+    "doi": "10.1145/115992.116022"
+  },
+  {
+    "title": "GSPN Models of Random, Cyclic, and Optimal 1-Limited Multiserver Multiqueue Systems.",
+    "authors": [
+      {
+        "@pid": "m/MarcoAjmoneMarsan",
+        "text": "Marco Ajmone Marsan"
+      },
+      {
+        "@pid": "d/SDonatelli",
+        "text": "Susanna Donatelli"
+      },
+      {
+        "@pid": "56/6742",
+        "text": "U. Rubino"
+      },
+      {
+        "@pid": "93/4926",
+        "text": "Fabio Neri"
+      }
+    ],
+    "year": "1991",
+    "doi": "10.1145/115992.116000"
+  },
+  {
+    "title": "Network Locality at the Scale of Processes.",
+    "authors": {
+      "@pid": "m/JeffreyCMogul",
+      "text": "Jeffrey C. Mogul"
+    },
+    "year": "1991",
+    "doi": "10.1145/115992.116017"
+  },
+  {
+    "title": "Analysis of Dynamic Congestion Control Protocols: A Fokker-Planck Approximation.",
+    "authors": [
+      {
+        "@pid": "55/5941",
+        "text": "Amarnath Mukherjee"
+      },
+      {
+        "@pid": "34/1025",
+        "text": "John C. Strikwerda"
+      }
+    ],
+    "year": "1991",
+    "doi": "10.1145/115992.116008"
+  },
+  {
+    "title": "Nomenclator Descriptive Query Optimization for Large X.500 Environments.",
+    "authors": [
+      {
+        "@pid": "o/JoannJOrdille",
+        "text": "Joann J. Ordille"
+      },
+      {
+        "@pid": "m/BartonPMiller",
+        "text": "Barton P. Miller"
+      }
+    ],
+    "year": "1991",
+    "doi": "10.1145/115992.116010"
+  },
+  {
+    "title": "Finding Disjoint Paths in Networks.",
+    "authors": [
+      {
+        "@pid": "54/2949",
+        "text": "Deepinder P. Sidhu"
+      },
+      {
+        "@pid": "56/6339",
+        "text": "Raj Nair"
+      },
+      {
+        "@pid": "64/183",
+        "text": "Shukri Abdallah"
+      }
+    ],
+    "year": "1991",
+    "doi": "10.1145/115992.115998"
+  },
+  {
+    "title": "A Network Architecture Providing Host Migration Transparency.",
+    "authors": [
+      {
+        "@pid": "64/6145",
+        "text": "Fumio Teraoka"
+      },
+      {
+        "@pid": "79/1477",
+        "text": "Yasuhiko Yokote"
+      },
+      {
+        "@pid": "t/MarioTokoro",
+        "text": "Mario Tokoro"
+      }
+    ],
+    "year": "1991",
+    "doi": "10.1145/115992.116012"
+  },
+  {
+    "title": "Flexible Protocol Stacks.",
+    "authors": {
+      "@pid": "45/5727",
+      "text": "Christian F. Tschudin"
+    },
+    "year": "1991",
+    "doi": "10.1145/115992.116011"
+  },
+  {
+    "title": "Efficient and Robust Policy Routing Using Multiple Hierarchical Addresses.",
+    "authors": {
+      "@pid": "55/3143",
+      "text": "Paul F. Tsuchiya"
+    },
+    "year": "1991",
+    "doi": "10.1145/115992.115999"
+  },
+  {
+    "title": "Performance Analysis of a Feedback Congestion Control Policy Under Non-Negligible Propagation Delay.",
+    "authors": [
+      {
+        "@pid": "50/4892",
+        "text": "Yung-Terng Wang"
+      },
+      {
+        "@pid": "82/6568",
+        "text": "Bhaskar Sengupta"
+      }
+    ],
+    "year": "1991",
+    "doi": "10.1145/115992.116007"
+  },
+  {
+    "title": "The LAMS-DLC ARQ Protocol.",
+    "authors": [
+      {
+        "@pid": "48/149",
+        "text": "Christopher Ward"
+      },
+      {
+        "@pid": "42/2230",
+        "text": "Cheong H. Choi"
+      }
+    ],
+    "year": "1991",
+    "doi": "10.1145/115992.116015"
+  },
+  {
+    "title": "Loss-Load Curves: Support for Rate-Based Congestion Control in High-Speed Datagram Networks.",
+    "authors": [
+      {
+        "@pid": "65/2966",
+        "text": "Carey L. Williamson"
+      },
+      {
+        "@pid": "c/DRCheriton",
+        "text": "David R. Cheriton"
+      }
+    ],
+    "year": "1991",
+    "doi": "10.1145/115992.115996"
+  },
+  {
+    "title": "Dynamics of Distributed Shortest-Path Routing Algorithms.",
+    "authors": [
+      {
+        "@pid": "88/5496",
+        "text": "William T. Zaumen"
+      },
+      {
+        "@pid": "g/JJGarciaLunaAceves",
+        "text": "J. J. Garcia-Luna-Aceves"
+      }
+    ],
+    "year": "1991",
+    "doi": "10.1145/115992.115997"
+  },
+  {
+    "title": "Queueing Analysis of a Statistical Multiplexer with Multiple Slow Terminals.",
+    "authors": {
+      "@pid": "73/2458",
+      "text": "Zhensheng Zhang"
+    },
+    "year": "1991",
+    "doi": "10.1145/115992.116001"
+  },
+  {
+    "title": "Comparison of Rate-Based Service Disciplines.",
+    "authors": [
+      {
+        "@pid": "z/HuiZhang1",
+        "text": "Hui Zhang 0001"
+      },
+      {
+        "@pid": "59/739",
+        "text": "Srinivasan Keshav"
+      }
+    ],
+    "year": "1991",
+    "doi": "10.1145/115992.116004"
+  },
+  {
+    "title": "Observations on the Dynamics of a Congestion Control Algorithm: The Effects of Two-Way Traffic.",
+    "authors": [
+      {
+        "@pid": "z/LixiaZhang1",
+        "text": "Lixia Zhang 0001"
+      },
+      {
+        "@pid": "34/5593",
+        "text": "Scott Shenker"
+      },
+      {
+        "@pid": "c/DavidDClark",
+        "text": "David D. Clark"
+      }
+    ],
+    "year": "1991",
+    "doi": "10.1145/115992.116006"
+  },
+  {
+    "title": "Proceedings of the Conference on Communications Architecture &amp; Protocols, SIGCOMM 1991, Z\u00fcrich, Switzerland, September 3-6, 1991",
+    "authors": {
+      "@pid": "51/3660",
+      "text": "Lyman Chapin"
+    },
+    "year": "1991",
+    "doi": "10.1145/115992"
+  }
+]

@@ -1,0 +1,471 @@
+[
+  {
+    "title": "Causal Ordering in Reliable Group Communications.",
+    "authors": [
+      {
+        "@pid": "71/4739",
+        "text": "Rosario Aiello"
+      },
+      {
+        "@pid": "08/3830",
+        "text": "Elena Pagani"
+      },
+      {
+        "@pid": "49/735-1",
+        "text": "Gian Paolo Rossi 0001"
+      }
+    ],
+    "year": "1993",
+    "doi": "10.1145/166237.166248"
+  },
+  {
+    "title": "Core Based Trees (CBT).",
+    "authors": [
+      {
+        "@pid": "68/6153",
+        "text": "Tony Ballardie"
+      },
+      {
+        "@pid": "f/PaulFrancis",
+        "text": "Paul Francis"
+      },
+      {
+        "@pid": "c/JonCrowcroft",
+        "text": "Jon Crowcroft"
+      }
+    ],
+    "year": "1993",
+    "doi": "10.1145/166237.166246"
+  },
+  {
+    "title": "Locking Effects in Multiprocessor Implementations of Protocols.",
+    "authors": [
+      {
+        "@pid": "01/4253",
+        "text": "Mats Bj\u00f6rkman"
+      },
+      {
+        "@pid": "56/6076",
+        "text": "Per Gunningberg"
+      }
+    ],
+    "year": "1993",
+    "doi": "10.1145/166237.166245"
+  },
+  {
+    "title": "End-to-End Packet Delay and Loss Behavior in the Internet.",
+    "authors": {
+      "@pid": "b/JCBolot",
+      "text": "Jean-Chrysostome Bolot"
+    },
+    "year": "1993",
+    "doi": "10.1145/166237.166265"
+  },
+  {
+    "title": "Dynamics of Internet Routing Information.",
+    "authors": {
+      "@pid": "16/2625",
+      "text": "Bilal Chinoy"
+    },
+    "year": "1993",
+    "doi": "10.1145/166237.166242"
+  },
+  {
+    "title": "Application of Sampling Methodologies to Network Traffic Characterization.",
+    "authors": [
+      {
+        "@pid": "68/4966",
+        "text": "Kimberly C. Claffy"
+      },
+      {
+        "@pid": "p/GCPolyzos",
+        "text": "George C. Polyzos"
+      },
+      {
+        "@pid": "18/6502",
+        "text": "Hans-Werner Braun"
+      }
+    ],
+    "year": "1993",
+    "doi": "10.1145/166237.166256"
+  },
+  {
+    "title": "A Case for Caching File Objects Inside Internetworks.",
+    "authors": [
+      {
+        "@pid": "d/PeterBDanzig",
+        "text": "Peter B. Danzig"
+      },
+      {
+        "@pid": "59/5726",
+        "text": "Richard S. Hall"
+      },
+      {
+        "@pid": "12/359",
+        "text": "Michael F. Schwartz"
+      }
+    ],
+    "year": "1993",
+    "doi": "10.1145/166237.166260"
+  },
+  {
+    "title": "Fault Detection in an Ethernet Network Using Anomaly Signature Matching.",
+    "authors": [
+      {
+        "@pid": "79/3745",
+        "text": "Frank Feather"
+      },
+      {
+        "@pid": "50/842",
+        "text": "Daniel P. Siewiorek"
+      },
+      {
+        "@pid": "27/7005",
+        "text": "Roy A. Maxion"
+      }
+    ],
+    "year": "1993",
+    "doi": "10.1145/166237.166264"
+  },
+  {
+    "title": "A Data Labelling Technique for High-Performance Protocol Processing and Its Consequences.",
+    "authors": {
+      "@pid": "37/6411",
+      "text": "David C. Feldmeier"
+    },
+    "year": "1993",
+    "doi": "10.1145/166237.166254"
+  },
+  {
+    "title": "An Adaptive Framework for Dynamic Access to Bandwith at High Speeds.",
+    "authors": [
+      {
+        "@pid": "29/1648",
+        "text": "Kerry W. Fendick"
+      },
+      {
+        "@pid": "06/3644",
+        "text": "Manoel A. Rodrigues"
+      }
+    ],
+    "year": "1993",
+    "doi": "10.1145/166237.166250"
+  },
+  {
+    "title": "The Synchronization of Periodic Routing Messages.",
+    "authors": [
+      {
+        "@pid": "25/1323",
+        "text": "Sally Floyd"
+      },
+      {
+        "@pid": "50/2038",
+        "text": "Van Jacobson"
+      }
+    ],
+    "year": "1993",
+    "doi": "10.1145/166237.166241"
+  },
+  {
+    "title": "Linear Recursive Networks and Their Applications in Topological Design and Data Routing.",
+    "authors": [
+      {
+        "@pid": "26/4850",
+        "text": "Wen-Jing Hsu"
+      },
+      {
+        "@pid": "06/3212",
+        "text": "Amitabha Das"
+      },
+      {
+        "@pid": "99/27",
+        "text": "Moon-Jung Chung"
+      }
+    ],
+    "year": "1993",
+    "doi": "10.1145/166237.166261"
+  },
+  {
+    "title": "An Adaptive Congestion Control Scheme for Real-Time Packet Video Transport.",
+    "authors": [
+      {
+        "@pid": "23/738",
+        "text": "Hemant Kanakia"
+      },
+      {
+        "@pid": "73/673",
+        "text": "Partho Pratim Mishra"
+      },
+      {
+        "@pid": "62/5025",
+        "text": "Amy R. Reibman"
+      }
+    ],
+    "year": "1993",
+    "doi": "10.1145/166237.166240"
+  },
+  {
+    "title": "The Importance of Non-Data Touching Processing Overheads in TCP/IP.",
+    "authors": [
+      {
+        "@pid": "27/6172",
+        "text": "Jonathan S. Kay"
+      },
+      {
+        "@pid": "p/JPasquale",
+        "text": "Joseph Pasquale"
+      }
+    ],
+    "year": "1993",
+    "doi": "10.1145/166237.166262"
+  },
+  {
+    "title": "On the Self-Similar Nature of Ethernet Traffic.",
+    "authors": [
+      {
+        "@pid": "52/4621",
+        "text": "Will E. Leland"
+      },
+      {
+        "@pid": "23/3310",
+        "text": "Murad S. Taqqu"
+      },
+      {
+        "@pid": "w/WalterWillinger",
+        "text": "Walter Willinger"
+      },
+      {
+        "@pid": "94/2854",
+        "text": "Daniel V. Wilson"
+      }
+    ],
+    "year": "1993",
+    "doi": "10.1145/166237.166255"
+  },
+  {
+    "title": "HAP: A New Model for Packet Arrivals.",
+    "authors": [
+      {
+        "@pid": "l/YingDarLin",
+        "text": "Ying-Dar Jason Lin"
+      },
+      {
+        "@pid": "54/6345",
+        "text": "Tzu-Chieh Tsai"
+      },
+      {
+        "@pid": "81/506",
+        "text": "San-Chiao Huang"
+      },
+      {
+        "@pid": "g/MarioGerla",
+        "text": "Mario Gerla"
+      }
+    ],
+    "year": "1993",
+    "doi": "10.1145/166237.166258"
+  },
+  {
+    "title": "Warp Control: A Dynamically Stable Congestion Protocol and Its Analysis.",
+    "authors": {
+      "@pid": "p/KihongPark",
+      "text": "Kihong Park"
+    },
+    "year": "1993",
+    "doi": "10.1145/166237.166251"
+  },
+  {
+    "title": "Structural Complexity and Execution Efficiency of Distributed Application Protocols.",
+    "authors": [
+      {
+        "@pid": "94/2985",
+        "text": "K. Ravindran"
+      },
+      {
+        "@pid": "39/1056",
+        "text": "X. T. Lin"
+      }
+    ],
+    "year": "1993",
+    "doi": "10.1145/166237.166253"
+  },
+  {
+    "title": "Management of Virtual Private Networks for Integrated Broadband Communication.",
+    "authors": [
+      {
+        "@pid": "53/1708",
+        "text": "J\u00fcrgen M. Schneider"
+      },
+      {
+        "@pid": "12/1930",
+        "text": "T. Preu\u00df"
+      },
+      {
+        "@pid": "38/6169",
+        "text": "P. S. Nielsen"
+      }
+    ],
+    "year": "1993",
+    "doi": "10.1145/166237.166259"
+  },
+  {
+    "title": "ATM Scheduling with Queuing Delay Predictions.",
+    "authors": {
+      "@pid": "74/2816",
+      "text": "Daniel B. Schwartz"
+    },
+    "year": "1993",
+    "doi": "10.1145/166237.166257"
+  },
+  {
+    "title": "Control Handling in Real-Time Communication Protocols.",
+    "authors": [
+      {
+        "@pid": "s/AtsushiShionozaki",
+        "text": "Atsushi Shionozaki"
+      },
+      {
+        "@pid": "t/MarioTokoro",
+        "text": "Mario Tokoro"
+      }
+    ],
+    "year": "1993",
+    "doi": "10.1145/166237.166252"
+  },
+  {
+    "title": "Open Shortest Path First (OSPF) Routing Protocol Simulation.",
+    "authors": [
+      {
+        "@pid": "54/2949",
+        "text": "Deepinder P. Sidhu"
+      },
+      {
+        "@pid": "37/2683",
+        "text": "Tayang Fu"
+      },
+      {
+        "@pid": "64/183",
+        "text": "Shukri Abdallah"
+      },
+      {
+        "@pid": "56/6339",
+        "text": "Raj Nair"
+      },
+      {
+        "@pid": "20/2602",
+        "text": "Rob Coltun"
+      }
+    ],
+    "year": "1993",
+    "doi": "10.1145/166237.166243"
+  },
+  {
+    "title": "Implementing Network Protocols at User Level.",
+    "authors": [
+      {
+        "@pid": "13/3927",
+        "text": "Chandramohan A. Thekkath"
+      },
+      {
+        "@pid": "n/ThuDNguyen",
+        "text": "Thu D. Nguyen"
+      },
+      {
+        "@pid": "62/3365",
+        "text": "Evelyn Moy"
+      },
+      {
+        "@pid": "l/EDLazowska",
+        "text": "Edward D. Lazowska"
+      }
+    ],
+    "year": "1993",
+    "doi": "10.1145/166237.166244"
+  },
+  {
+    "title": "Routing Reserved Bandwith Multi-Point Connections.",
+    "authors": [
+      {
+        "@pid": "45/4989",
+        "text": "Dinesh C. Verma"
+      },
+      {
+        "@pid": "50/6443",
+        "text": "Prabandham M. Gopal"
+      }
+    ],
+    "year": "1993",
+    "doi": "10.1145/166237.166247"
+  },
+  {
+    "title": "Analysis of Burstiness and Jitter in Real-Time Communications.",
+    "authors": [
+      {
+        "@pid": "w/ZhengWang26",
+        "text": "Zheng Wang 0026"
+      },
+      {
+        "@pid": "c/JonCrowcroft",
+        "text": "Jon Crowcroft"
+      }
+    ],
+    "year": "1993",
+    "doi": "10.1145/166237.166239"
+  },
+  {
+    "title": "Optimizing File Transfer Response Time Using the Loss-Load Curve Congestion Control Mechanism.",
+    "authors": {
+      "@pid": "65/2966",
+      "text": "Carey L. Williamson"
+    },
+    "year": "1993",
+    "doi": "10.1145/166237.166249"
+  },
+  {
+    "title": "A Distributed Queueing Random Access Protocol for a Broadcast Channel.",
+    "authors": [
+      {
+        "@pid": "43/2638",
+        "text": "Wenxin Xu"
+      },
+      {
+        "@pid": "02/1443-2",
+        "text": "Graham Campbell 0002"
+      }
+    ],
+    "year": "1993",
+    "doi": "10.1145/166237.166263"
+  },
+  {
+    "title": "On Per-Session End-to-End Delay Distributions and the Call Admission Problem for Real-Time Applications with QOS Requirements.",
+    "authors": [
+      {
+        "@pid": "y/DavidJYates",
+        "text": "David J. Yates"
+      },
+      {
+        "@pid": "k/JamesFKurose",
+        "text": "James F. Kurose"
+      },
+      {
+        "@pid": "t/DonaldFTowsley",
+        "text": "Donald F. Towsley"
+      },
+      {
+        "@pid": "10/3756",
+        "text": "Michael G. Hluchyj"
+      }
+    ],
+    "year": "1993",
+    "doi": "10.1145/166237.166238"
+  },
+  {
+    "title": "Proceedings of the ACM SIGCOMM 1993 Conference on Communications Architectures, Protocols and Applications, San Francisco, CA, USA, September 13-17, 1993",
+    "authors": {
+      "@pid": "c/ImrichChlamtac",
+      "text": "Imrich Chlamtac"
+    },
+    "year": "1993",
+    "doi": "10.1145/166237"
+  }
+]
