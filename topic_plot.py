@@ -1,8 +1,10 @@
 """
 Stage 2: Read paper_topics.csv → generate plots + interactive HTML.
 
-Uses 'manual_topic' column if non-empty, otherwise 'auto_topic'.
-Run after topic_model.py (and any manual edits to paper_topics.csv).
+Topic priority (first non-empty wins):
+  manual_topic  →  agent_topic  →  auto_topic
+
+Run after topic_model.py / topic_agent.py (and any manual edits to paper_topics.csv).
 """
 
 import json
@@ -31,17 +33,24 @@ raw = pd.read_csv(PAPERS_CSV, dtype=str).fillna("")
 raw["year"] = raw["year"].astype(int)
 raw["nmf_score"] = raw["nmf_score"].astype(float)
 
-# Use manual_topic if filled in, else auto_topic
-raw["topic"] = raw.apply(
-    lambda r: r["manual_topic"].strip() if r["manual_topic"].strip() else r["auto_topic"].strip(),
-    axis=1,
-)
+# Priority: manual_topic > agent_topic > auto_topic
+def resolve_topic(r):
+    if r.get("manual_topic", "").strip():
+        return r["manual_topic"].strip()
+    if r.get("agent_topic", "").strip():
+        return r["agent_topic"].strip()
+    return r["auto_topic"].strip()
 
-df = raw[raw["topic"] != ""].copy()
+raw["topic"] = raw.apply(resolve_topic, axis=1)
+
+df = raw[(raw["topic"] != "") & (raw["topic"] != "EXCLUDE")].copy()
 years = sorted(df["year"].unique())
 
-n_manual = (raw["manual_topic"].str.strip() != "").sum()
-print(f"Loaded {len(df)} papers · {n_manual} manual overrides · "
+n_manual  = (raw["manual_topic"].str.strip() != "").sum()
+n_agent   = (raw["agent_topic"].str.strip() != "").sum() if "agent_topic" in raw.columns else 0
+n_exclude = (raw.get("agent_topic", pd.Series(dtype=str)) == "EXCLUDE").sum()
+print(f"Loaded {len(df)} papers · {n_exclude} excluded (posters) · "
+      f"{n_manual} manual overrides · {n_agent} agent overrides · "
       f"{df['topic'].nunique()} distinct topics")
 
 # ── 2. Pivot tables ───────────────────────────────────────────────────────────
