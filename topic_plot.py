@@ -2,7 +2,10 @@
 Stage 2: Read paper_topics.csv → generate plots + interactive HTML.
 
 Topic priority (first non-empty wins):
-  manual_topic  →  agent_topic  →  auto_topic
+  manual_topic  →  agent_topics  →  auto_topics
+
+Each column may contain pipe-separated topic lists (e.g. "TCP and Congestion Control|RDMA").
+Papers with multiple topics are counted in each assigned topic independently.
 
 Run after topic_model.py / topic_agent.py (and any manual edits to paper_topics.csv).
 """
@@ -33,36 +36,65 @@ raw = pd.read_csv(PAPERS_CSV, dtype=str).fillna("")
 raw["year"] = raw["year"].astype(int)
 raw["nmf_score"] = raw["nmf_score"].astype(float)
 
-# Priority: manual_topic > agent_topic > auto_topic
-def resolve_topic(r):
-    if r.get("manual_topic", "").strip():
-        return r["manual_topic"].strip()
-    if r.get("agent_topic", "").strip():
-        return r["agent_topic"].strip()
-    return r["auto_topic"].strip()
+# Handle old single-column names from older CSV files
+if "auto_topic" in raw.columns and "auto_topics" not in raw.columns:
+    raw = raw.rename(columns={"auto_topic": "auto_topics"})
+if "agent_topic" in raw.columns and "agent_topics" not in raw.columns:
+    raw = raw.rename(columns={"agent_topic": "agent_topics"})
 
-raw["topic"] = raw.apply(resolve_topic, axis=1)
+def resolve_topics(r) -> list[str]:
+    """Return list of effective topics. Returns [] for excluded/empty papers."""
+    for col in ("manual_topic", "agent_topics", "auto_topics"):
+        val = r.get(col, "").strip()
+        if not val:
+            continue
+        if val == "EXCLUDE":
+            return []
+        topics = [t.strip() for t in val.split("|") if t.strip() and t.strip() != "EXCLUDE"]
+        if topics:
+            return topics
+    return []
 
-df = raw[(raw["topic"] != "") & (raw["topic"] != "EXCLUDE")].copy()
+raw["topics_list"] = raw.apply(resolve_topics, axis=1)
+
+# Papers with at least one topic (excludes posters / blanks)
+df = raw[raw["topics_list"].map(len) > 0].copy()
 years = sorted(df["year"].unique())
 
+# Explode so each (paper, topic) pair is one row — used for pivot tables
+df_exp = df.explode("topics_list").rename(columns={"topics_list": "topic"})
+df_exp = df_exp[df_exp["topic"] != ""]
+
 n_manual  = (raw["manual_topic"].str.strip() != "").sum()
-n_agent   = (raw["agent_topic"].str.strip() != "").sum() if "agent_topic" in raw.columns else 0
-n_exclude = (raw.get("agent_topic", pd.Series(dtype=str)) == "EXCLUDE").sum()
+agent_col = "agent_topics" if "agent_topics" in raw.columns else None
+n_agent   = (raw[agent_col].str.strip() != "").sum() if agent_col else 0
+
+def _is_excluded(r):
+    for col in ("agent_topics", "agent_topic", "manual_topic"):
+        if r.get(col, "").strip() == "EXCLUDE":
+            return True
+    return False
+
+n_exclude   = raw.apply(_is_excluded, axis=1).sum()
+n_multitopic = (df["topics_list"].map(len) > 1).sum()
 print(f"Loaded {len(df)} papers · {n_exclude} excluded (posters) · "
       f"{n_manual} manual overrides · {n_agent} agent overrides · "
-      f"{df['topic'].nunique()} distinct topics")
+      f"{n_multitopic} multi-topic papers · {df_exp['topic'].nunique()} distinct topics")
 
 # ── 2. Pivot tables ───────────────────────────────────────────────────────────
+# Each paper counts once per topic it is assigned to (full counting, not fractional).
 
 pivot = (
-    df.groupby(["year", "topic"])
+    df_exp.groupby(["year", "topic"])
     .size()
     .unstack(fill_value=0)
     .reindex(index=years)
     .fillna(0)
 )
-pivot_norm = pivot.div(pivot.sum(axis=1), axis=0)
+
+# Normalise by unique paper count per year (not by topic-assignment sum)
+papers_per_year = df.groupby("year").size().reindex(years).fillna(1)
+pivot_norm = pivot.div(papers_per_year, axis=0)
 
 topic_totals = pivot.sum().sort_values(ascending=False)
 top_topics   = topic_totals.index[:TOP_N].tolist()
@@ -72,9 +104,9 @@ pivot_top_abs  = pivot[top_topics]
 
 print(f"\n── Top {TOP_N} topics ──")
 for rank, (t, n) in enumerate(topic_totals.head(TOP_N).items(), 1):
-    manual_n = (df[df["topic"] == t]["manual_topic"].str.strip() != "").sum()
+    manual_n = (df[df["topics_list"].apply(lambda ts: t in ts)]["manual_topic"].str.strip() != "").sum()
     flag = f"  [{manual_n} manual]" if manual_n else ""
-    print(f"  {rank:2d}. {t:<40s} {int(n):4d} papers{flag}")
+    print(f"  {rank:2d}. {t:<40s} {int(n):4d} paper-topic pairs{flag}")
 
 # ── 3. Colour palette ─────────────────────────────────────────────────────────
 
@@ -159,10 +191,11 @@ plt.close()
 # ── 7. Interactive HTML ───────────────────────────────────────────────────────
 
 # Paper title lookup per topic per year (top 5 by nmf_score)
+# Uses the original df (not exploded) so each title appears once per topic.
 title_lookup = {}
 for topic in top_topics:
     title_lookup[topic] = {}
-    sub = df[df["topic"] == topic]
+    sub = df[df["topics_list"].apply(lambda ts: topic in ts)]
     for year in years:
         yr_sub = sub[sub["year"] == year].nlargest(5, "nmf_score")
         title_lookup[topic][year] = yr_sub["title"].tolist()
@@ -260,7 +293,7 @@ bar_html  = fig_bar.to_html(full_html=False, include_plotlyjs=False)
 # Table rows
 table_rows = []
 for rank, (topic, count) in enumerate(topic_totals.head(TOP_N).items(), 1):
-    manual_n = (df[df["topic"] == topic]["manual_topic"].str.strip() != "").sum()
+    manual_n = (df[df["topics_list"].apply(lambda ts: topic in ts)]["manual_topic"].str.strip() != "").sum()
     badge = f' <span class="badge">✎ {manual_n}</span>' if manual_n else ""
     table_rows.append(f"""
       <tr onclick="selectTopic('{topic}')" style="cursor:pointer">
@@ -336,7 +369,7 @@ html = f"""<!DOCTYPE html>
 <header>
   <h1>SIGCOMM Research Topic Analysis — 1990 to 2025</h1>
   <p>{len(df)} papers · {df['year'].nunique()} years · Top {TOP_N} topics shown
-     · {n_manual} manual overrides applied · Hover charts for detail</p>
+     · {n_manual} manual overrides applied · {n_multitopic} multi-topic papers · Hover charts for detail</p>
 </header>
 
 <nav>
@@ -349,14 +382,15 @@ html = f"""<!DOCTYPE html>
 
 <div id="heatmap" class="section active">
   <h2>Topic Heatmap</h2>
-  <p class="desc">Fraction of each year's papers per topic.
-    Darker = higher share. Hover for exact counts.</p>
+  <p class="desc">Share of each year's papers that are assigned to each topic.
+    Darker = higher share. Papers with multiple topics count once per topic, so shares can exceed 100% in aggregate.
+    Hover for exact counts.</p>
   <div class="chart-wrap">{heat_html}</div>
 </div>
 
 <div id="area" class="section">
   <h2>Stacked Area</h2>
-  <p class="desc">Absolute paper counts stacked by topic.</p>
+  <p class="desc">Paper-topic assignment counts stacked by topic. Multi-topic papers count once per assigned topic, so the total may exceed the raw paper count.</p>
   <div class="chart-wrap">{area_html}</div>
 </div>
 
@@ -388,8 +422,8 @@ html = f"""<!DOCTYPE html>
 
 <div id="table" class="section">
   <h2>Topic Summary Table</h2>
-  <p class="desc">Top {TOP_N} topics. ✎ badge = manual overrides applied.
-    Click a row to jump to its timeline.</p>
+  <p class="desc">Top {TOP_N} topics by paper-topic assignment count. Multi-topic papers appear in multiple rows.
+    ✎ badge = manual overrides applied. Click a row to jump to its timeline.</p>
   <div class="chart-wrap">
     <table>
       <thead><tr><th>#</th><th>Topic</th><th>Total Papers</th></tr></thead>

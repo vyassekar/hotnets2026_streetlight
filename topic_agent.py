@@ -1,11 +1,13 @@
 """
-Stage 1.5: Agentic topic classifier → writes agent_topic column to paper_topics.csv
+Stage 1.5: Agentic topic classifier → writes agent_topics column to paper_topics.csv
 
 Candidates sent to the LLM:
   1. Papers with NMF score below CONFIDENCE_THRESHOLD (default: 0.05)
-  2. Papers whose auto_topic violates a temporal rule in RULES.md
+  2. Papers whose primary auto_topic violates a temporal rule in RULES.md
 
-Priority in topic_plot.py:  manual_topic > agent_topic > auto_topic
+Priority in topic_plot.py:  manual_topic > agent_topics > auto_topics
+
+The agent may assign 1–3 topics per paper (pipe-separated in agent_topics).
 
 Usage:
   python topic_agent.py                  # run with defaults
@@ -68,10 +70,14 @@ def select_candidates(df: pd.DataFrame, constraints: dict[str, int],
     if rerun_all:
         return df.copy()
 
-    low_conf     = df["nmf_score"] < threshold
+    low_conf = df["nmf_score"] < threshold
+
+    # Use primary topic (first entry in pipe-separated auto_topics) for rule checks
+    primary_topic = df["auto_topics"].str.split("|").str[0]
+
     rule_violates = pd.Series(False, index=df.index)
     for topic, min_year in constraints.items():
-        violates = (df["auto_topic"] == topic) & (df["year"] < min_year)
+        violates = (primary_topic == topic) & (df["year"] < min_year)
         rule_violates = rule_violates | violates
 
     mask = low_conf | rule_violates
@@ -95,19 +101,24 @@ You will receive a batch of papers as a JSON array. Each entry has:
   - id: integer row identifier (preserve exactly)
   - year: publication year
   - title: paper title
-  - nmf_topic: topic suggested by an NMF model (may be wrong)
-  - nmf_score: NMF confidence (0–1; low values mean the model was uncertain)
+  - nmf_topics: list of topics suggested by an NMF model (primary first; may be wrong)
+  - nmf_score: NMF confidence for the primary topic (0–1; low values mean the model was uncertain)
   - reason: why this paper needs review (low_confidence | rule_violation | both)
 
 For each paper:
-1. Use nmf_topic as a starting hint, but override it when needed.
+1. Use nmf_topics as a starting hint, but override when needed.
 2. Apply the temporal constraints strictly — a topic cannot appear before its listed year.
-3. If no topic fits well, use "Miscellaneous".
-4. Assign exactly one topic from the Valid Topics list.
+3. Assign 1 to 3 topics from the Valid Topics list. Multiple topics are appropriate when a paper
+   genuinely spans two or three areas (e.g. a congestion control paper for RDMA should get both
+   "TCP and Congestion Control" and "RDMA"; a BGP hijack detection paper should get both
+   "BGP and Inter-domain Routing" and "Security & Privacy").
+4. If no topic fits well, use ["Miscellaneous"] as a single-element list.
+5. Do NOT assign a topic just because it is tangentially mentioned — secondary topics must be
+   central to the paper's contribution.
 
 Respond with a JSON array (no markdown, no explanation) in this exact format:
 [
-  {{"id": <int>, "topic": "<topic string>", "reason": "<one short sentence>"}},
+  {{"id": <int>, "topics": ["<topic1>", "<topic2>"], "reason": "<one short sentence>"}},
   ...
 ]
 """
@@ -132,12 +143,23 @@ def classify_batch(client: anthropic.Anthropic, batch: list[dict],
 
     results = json.loads(raw)
 
-    # Validate topics against known list; EXCLUDE is a special sentinel for poster papers
+    # Normalize: accept both old {"topic": "X"} and new {"topics": ["X", "Y"]} formats
     valid_set = set(valid_topics) | {"EXCLUDE"}
     for r in results:
-        if r["topic"] not in valid_set:
-            print(f"  WARNING: model returned unknown topic '{r['topic']}' — keeping auto_topic for id {r['id']}")
-            r["topic"] = None  # will be left blank in output
+        # Normalize to list
+        if "topics" not in r:
+            single = r.get("topic", "")
+            r["topics"] = [single] if single else []
+
+        # Validate each topic; keep only known ones
+        good = []
+        for t in r["topics"]:
+            if t in valid_set:
+                good.append(t)
+            else:
+                print(f"  WARNING: unknown topic '{t}' for id {r['id']} — dropped")
+        r["topics"] = good if good else None  # None → leave agent_topics blank
+
     return results
 
 # ── Main ──────────────────────────────────────────────────────────────────────
@@ -167,15 +189,21 @@ def main():
     df["year"]      = df["year"].astype(int)
     df["nmf_score"] = df["nmf_score"].astype(float)
 
-    # Ensure agent_topic column exists
-    if "agent_topic" not in df.columns:
-        df["agent_topic"] = ""
+    # Handle old column names from CSV written by an older topic_model.py run
+    if "auto_topic" in df.columns and "auto_topics" not in df.columns:
+        df = df.rename(columns={"auto_topic": "auto_topics"})
+    if "agent_topic" in df.columns and "agent_topics" not in df.columns:
+        df = df.rename(columns={"agent_topic": "agent_topics"})
+
+    # Ensure agent_topics column exists
+    if "agent_topics" not in df.columns:
+        df["agent_topics"] = ""
 
     # Mark poster papers immediately without an API call
     poster_mask = df["title"].str.contains(r"\bposter\b", case=False, na=False)
     n_posters = poster_mask.sum()
     if n_posters:
-        df.loc[poster_mask, "agent_topic"] = "EXCLUDE"
+        df.loc[poster_mask, "agent_topics"] = "EXCLUDE"
         print(f"  Marked {n_posters} poster papers as EXCLUDE (no API call needed)")
 
     candidates = select_candidates(df, constraints, args.threshold, args.rerun_all)
@@ -187,7 +215,7 @@ def main():
 
     if args.dry_run:
         print("\n── Candidate papers (dry run) ──")
-        cols = ["year", "title", "auto_topic", "nmf_score"]
+        cols = ["year", "title", "auto_topics", "nmf_score"]
         if "_reason" in candidates.columns:
             cols.append("_reason")
         print(candidates[cols].to_string(index=False))
@@ -202,13 +230,14 @@ def main():
     # Build batch inputs
     rows = []
     for _, row in candidates.iterrows():
+        nmf_topics = [t.strip() for t in row["auto_topics"].split("|") if t.strip()]
         rows.append({
-            "id":        int(row.name),
-            "year":      int(row["year"]),
-            "title":     row["title"],
-            "nmf_topic": row["auto_topic"],
-            "nmf_score": round(float(row["nmf_score"]), 4),
-            "reason":    row.get("_reason", "rerun_all"),
+            "id":         int(row.name),
+            "year":       int(row["year"]),
+            "title":      row["title"],
+            "nmf_topics": nmf_topics,
+            "nmf_score":  round(float(row["nmf_score"]), 4),
+            "reason":     row.get("_reason", "rerun_all"),
         })
 
     # Process in batches
@@ -235,16 +264,16 @@ def main():
     # Write results back
     updated = 0
     for row_id, result in results_map.items():
-        if result["topic"] is not None:
-            df.at[row_id, "agent_topic"] = result["topic"]
+        if result["topics"] is not None:
+            df.at[row_id, "agent_topics"] = "|".join(result["topics"])
             updated += 1
 
-    out_cols = ["year", "title", "auto_topic", "nmf_score", "manual_topic", "agent_topic"]
-    df[out_cols].sort_values(["year", "auto_topic", "title"]).to_csv(PAPERS_CSV, index=False)
+    out_cols = ["year", "title", "auto_topics", "nmf_score", "manual_topic", "agent_topics"]
+    df[out_cols].sort_values(["year", "auto_topics", "title"]).to_csv(PAPERS_CSV, index=False)
 
-    print(f"\nUpdated agent_topic for {updated} papers → {PAPERS_CSV}")
+    print(f"\nUpdated agent_topics for {updated} papers → {PAPERS_CSV}")
     print("\nNext steps:")
-    print("  1. Review paper_topics.csv — compare auto_topic vs agent_topic")
+    print("  1. Review paper_topics.csv — compare auto_topics vs agent_topics")
     print("  2. Add rules to RULES.md and re-run for remaining issues")
     print("  3. Run: python topic_plot.py")
 
