@@ -56,6 +56,9 @@ KEYWORD_TRIGGERS: dict[str, set[str]] = {
     "AI/ML for Networking": {
         "intent-driven", "intent-based", "multi-agent llm",
     },
+    "Packet Classification and Processing": {
+        "router buffer", "buffer sizing", "protocol processing",
+    },
 }
 
 # ── Parse RULES.md ────────────────────────────────────────────────────────────
@@ -248,7 +251,8 @@ def main():
     poster_mask = df["title"].str.contains(r"\bposter\b", case=False, na=False)
     proceedings_mask = (
         df["title"].str.contains(r"^proceedings\b", case=False, na=False) |
-        df["title"].str.match(r"^(acm\s+)?sigcomm\s+\d{4}", case=False, na=False)
+        df["title"].str.match(r"^(acm\s+)?sigcomm\s+\d{4}", case=False, na=False) |
+        df["title"].str.match(r"^sigcomm\s+(&apos;|')\d{2}", case=False, na=False)
     )
     exclude_mask = poster_mask | proceedings_mask
     n_excluded = exclude_mask.sum()
