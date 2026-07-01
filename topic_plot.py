@@ -97,13 +97,16 @@ papers_per_year = df.groupby("year").size().reindex(years).fillna(1)
 pivot_norm = pivot.div(papers_per_year, axis=0)
 
 topic_totals = pivot.sum().sort_values(ascending=False)
-top_topics   = topic_totals.index[:TOP_N].tolist()
+top_topics   = topic_totals.index[:TOP_N].tolist()   # for static PNGs only
+all_topics   = topic_totals.index.tolist()            # all topics for interactive HTML
 
 pivot_top_norm = pivot_norm[top_topics]
 pivot_top_abs  = pivot[top_topics]
+pivot_all_norm = pivot_norm[all_topics]
+pivot_all_abs  = pivot[all_topics]
 
-print(f"\n── Top {TOP_N} topics ──")
-for rank, (t, n) in enumerate(topic_totals.head(TOP_N).items(), 1):
+print(f"\n── All {len(all_topics)} topics ──")
+for rank, (t, n) in enumerate(topic_totals.items(), 1):
     manual_n = (df[df["topics_list"].apply(lambda ts: t in ts)]["manual_topic"].str.strip() != "").sum()
     flag = f"  [{manual_n} manual]" if manual_n else ""
     print(f"  {rank:2d}. {t:<40s} {int(n):4d} paper-topic pairs{flag}")
@@ -111,7 +114,7 @@ for rank, (t, n) in enumerate(topic_totals.head(TOP_N).items(), 1):
 # ── 3. Colour palette ─────────────────────────────────────────────────────────
 
 COLORS = px.colors.qualitative.Dark24 + px.colors.qualitative.Light24
-colors = {t: COLORS[i % len(COLORS)] for i, t in enumerate(top_topics)}
+colors = {t: COLORS[i % len(COLORS)] for i, t in enumerate(all_topics)}
 mpl_colors = (
     sns.color_palette("tab20", 20) +
     sns.color_palette("tab20b", max(0, TOP_N - 20))
@@ -193,7 +196,7 @@ plt.close()
 # Paper title lookup per topic per year (top 5 by nmf_score)
 # Uses the original df (not exploded) so each title appears once per topic.
 title_lookup = {}
-for topic in top_topics:
+for topic in all_topics:
     title_lookup[topic] = {}
     sub = df[df["topics_list"].apply(lambda ts: topic in ts)]
     for year in years:
@@ -202,17 +205,18 @@ for topic in top_topics:
 
 # Plotly: heatmap
 hover_text = []
-for topic in top_topics:
+for topic in all_topics:
     row = []
     for year in years:
-        frac = float(pivot_top_norm.loc[year, topic]) if year in pivot_top_norm.index else 0
-        cnt  = int(pivot_top_abs.loc[year, topic]) if year in pivot_top_abs.index else 0
+        frac = float(pivot_all_norm.loc[year, topic]) if year in pivot_all_norm.index else 0
+        cnt  = int(pivot_all_abs.loc[year, topic]) if year in pivot_all_abs.index else 0
         row.append(f"<b>{topic}</b><br>Year: {year}<br>Papers: {cnt} ({frac:.1%})")
     hover_text.append(row)
 
+heatmap_height = max(680, len(all_topics) * 22)
 fig_heat = go.Figure(go.Heatmap(
-    z=pivot_top_norm[top_topics].T.values,
-    x=[str(y) for y in years], y=top_topics,
+    z=pivot_all_norm[all_topics].T.values,
+    x=[str(y) for y in years], y=all_topics,
     text=hover_text, hovertemplate="%{text}<extra></extra>",
     colorscale="YlOrRd",
     colorbar=dict(title="Fraction of<br>year's papers", thickness=14, len=0.7),
@@ -222,15 +226,15 @@ fig_heat.update_layout(
     title=dict(text="SIGCOMM Topic Landscape Over Time (1990–2025)", font_size=18, x=0.5),
     xaxis=dict(title="Year", tickangle=45, tickfont_size=11),
     yaxis=dict(autorange="reversed", tickfont_size=11),
-    height=680, margin=dict(l=200, r=120, t=70, b=80), plot_bgcolor="white",
+    height=heatmap_height, margin=dict(l=220, r=120, t=70, b=80), plot_bgcolor="white",
 )
 
 # Plotly: stacked area
 totals = pivot.sum(axis=1).reindex(years).fillna(0).values
 area_traces = []
-for topic in reversed(top_topics):
-    ys    = pivot_top_abs[topic].reindex(years).fillna(0).values
-    norms = pivot_top_norm[topic].reindex(years).fillna(0).values
+for topic in reversed(all_topics):
+    ys    = pivot_all_abs[topic].reindex(years).fillna(0).values
+    norms = pivot_all_norm[topic].reindex(years).fillna(0).values
     hover = [
         f"<b>{topic}</b><br>Year: {yr}<br>Papers: {int(y)} / {int(tot)} ({n:.1%})"
         for yr, y, n, tot in zip(years, ys, norms, totals)
@@ -254,29 +258,30 @@ fig_area.update_layout(
 fig_area.update_xaxes(showgrid=True, gridcolor="#eeeeee")
 fig_area.update_yaxes(showgrid=True, gridcolor="#eeeeee")
 
-# Plotly: bar
+# Plotly: bar (all topics)
+bar_height = max(680, len(all_topics) * 26)
 fig_bar = go.Figure(go.Bar(
-    x=topic_totals.head(TOP_N).values[::-1],
-    y=topic_totals.head(TOP_N).index[::-1],
+    x=topic_totals.values[::-1],
+    y=topic_totals.index[::-1],
     orientation="h",
-    marker_color=[colors[t] for t in topic_totals.head(TOP_N).index[::-1]],
-    text=[f"{int(v)}" for v in topic_totals.head(TOP_N).values[::-1]],
+    marker_color=[colors[t] for t in topic_totals.index[::-1]],
+    text=[f"{int(v)}" for v in topic_totals.values[::-1]],
     textposition="outside",
     hovertemplate="<b>%{y}</b><br>Papers: %{x}<extra></extra>",
 ))
 fig_bar.update_layout(
-    title=dict(text="Top 25 Topics by Total Paper Count (1990–2025)", font_size=18, x=0.5),
+    title=dict(text="All Topics by Total Paper Count (1990–2025)", font_size=18, x=0.5),
     xaxis=dict(title="Total Papers", tickfont_size=11),
     yaxis=dict(tickfont_size=11),
-    height=680, margin=dict(l=200, r=60, t=70, b=60), plot_bgcolor="white",
+    height=bar_height, margin=dict(l=220, r=60, t=70, b=60), plot_bgcolor="white",
 )
 fig_bar.update_xaxes(showgrid=True, gridcolor="#eeeeee")
 
-# Timeline data for JS
+# Timeline data for JS (all topics)
 timeline_data = {}
-for topic in top_topics:
-    counts = [int(pivot_top_abs.loc[y, topic]) if y in pivot_top_abs.index else 0 for y in years]
-    fracs  = [round(float(pivot_top_norm.loc[y, topic]), 4) if y in pivot_top_norm.index else 0.0 for y in years]
+for topic in all_topics:
+    counts = [int(pivot_all_abs.loc[y, topic]) if y in pivot_all_abs.index else 0 for y in years]
+    fracs  = [round(float(pivot_all_norm.loc[y, topic]), 4) if y in pivot_all_norm.index else 0.0 for y in years]
     timeline_data[topic] = {
         "years":  [int(y) for y in years],
         "counts": counts, "fracs": fracs,
@@ -290,9 +295,9 @@ heat_html = fig_heat.to_html(full_html=False, include_plotlyjs=False)
 area_html = fig_area.to_html(full_html=False, include_plotlyjs=False)
 bar_html  = fig_bar.to_html(full_html=False, include_plotlyjs=False)
 
-# Table rows
+# Table rows (all topics)
 table_rows = []
-for rank, (topic, count) in enumerate(topic_totals.head(TOP_N).items(), 1):
+for rank, (topic, count) in enumerate(topic_totals.items(), 1):
     manual_n = (df[df["topics_list"].apply(lambda ts: topic in ts)]["manual_topic"].str.strip() != "").sum()
     badge = f' <span class="badge">✎ {manual_n}</span>' if manual_n else ""
     table_rows.append(f"""
@@ -305,7 +310,7 @@ table_html = "".join(table_rows)
 
 topic_options = "\n".join(
     f'<option value="{t}"{" selected" if i == 0 else ""}>{t}</option>'
-    for i, t in enumerate(top_topics)
+    for i, t in enumerate(all_topics)
 )
 
 html = f"""<!DOCTYPE html>
@@ -368,7 +373,7 @@ html = f"""<!DOCTYPE html>
 
 <header>
   <h1>SIGCOMM Research Topic Analysis — 1990 to 2025</h1>
-  <p>{len(df)} papers · {df['year'].nunique()} years · Top {TOP_N} topics shown
+  <p>{len(df)} papers · {df['year'].nunique()} years · {len(all_topics)} topics
      · {n_manual} manual overrides applied · {n_multitopic} multi-topic papers · Hover charts for detail</p>
 </header>
 
@@ -422,7 +427,7 @@ html = f"""<!DOCTYPE html>
 
 <div id="table" class="section">
   <h2>Topic Summary Table</h2>
-  <p class="desc">Top {TOP_N} topics by paper-topic assignment count. Multi-topic papers appear in multiple rows.
+  <p class="desc">All {len(all_topics)} topics by paper-topic assignment count. Multi-topic papers appear in multiple rows.
     ✎ badge = manual overrides applied. Click a row to jump to its timeline.</p>
   <div class="chart-wrap">
     <table>
