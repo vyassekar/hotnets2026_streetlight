@@ -31,6 +31,7 @@ These are the only topics the agent may assign (plus Miscellaneous):
 - Networking for AI/ML
 - Multicast and Anycast
 - Datacenter Networking
+- Network Architecture
 - Satellite Networks
 - Quantum Networks
 - Testing & Verification
@@ -146,6 +147,19 @@ Apply these strictly before falling back to general reasoning. When in doubt, ap
   - Example: "Intent-Driven Network Management with Multi-Agent LLMs" → `AI/ML for Networking`
   - Reason: LLM-driven network management is AI/ML applied to networking, not resource management.
 
+### Network Architecture
+- `Network Architecture` covers papers about **internet design philosophy**, **future internet architecture**, **clean-slate network design**, **identifier/locator separation**, **naming architectures**, **protocol stack evolution**, and **architectural principles** for the internet.
+- If the title contains **evolvable internet**, **future internet architecture**, **clean-slate**, **knowledge plane**, **internet identifiers**, **identifier.*locator**, **hourglass architecture**, **internet architecture**, **tussle in cyberspace**, **axiomatic basis**, **data-oriented.*network**, **accountable internet**, **next generation.*internet**, **internet of ideas** → `Network Architecture`
+  - Examples: "Tussle in cyberspace: defining tomorrow's internet", "A knowledge plane for the internet", "A data-oriented (and beyond) network architecture", "Towards an evolvable internet architecture", "An axiomatic basis for communication"
+- Papers about **internet naming** at an architectural level (naming hierarchies, identifier frameworks, not DNS operations) → `Network Architecture`
+- Papers about **protocol stack** evolution, **hourglass model**, or **layering design** → `Network Architecture`
+- Papers about **delay-tolerant networking (DTN)** architecture → `Network Architecture` (possibly also `Routing, BGP, and Routing Security`)
+- Papers about **network architecture for specific deployments** (edge, next-gen backbone) → `Network Architecture`
+- Do NOT assign `Network Architecture` to:
+  - Specific routing protocol papers (BGP, OSPF, IS-IS) → `Routing, BGP, and Routing Security`
+  - SDN architecture papers → `Software-Defined Networking`
+  - Datacenter network topology papers → `Datacenter Networking`
+
 ### Satellite Networks
 - If the title contains **satellite**, **LEO**, **low-earth orbit**, **low earth orbit**, **MEO**, **GEO**, **non-terrestrial**, **starlink**, **cubesat**, **orbital** → `Satellite Networks`
 - Satellite image delivery, satellite backhaul, LEO constellation networking → `Satellite Networks`
@@ -187,6 +201,20 @@ Apply these strictly before falling back to general reasoning. When in doubt, ap
   - Example: "Chameleon: scalable adaptation of video analytics" → `AI/ML for Networking`
   - Example: "Reducto: On-Camera Filtering for Resource-Efficient Real-Time Video Analytics" → `AI/ML for Networking`
   - Distinction: video *streaming* (delivery, ABR, QoE, codec) vs video *analytics* (inference, model adaptation, smart cameras).
+
+### NOT TCP and Congestion Control
+- **Service chaining / NFV papers** that use TCP as an underlying transport → `Network Virtualization`. The contribution is the chaining/virtualization, not TCP itself.
+  - Example: "Dynamic Service Chaining with Dysco" → `Network Virtualization`
+- **Adaptive bitrate (ABR) video streaming algorithms** that build on top of HTTP/TCP → `Video Streaming`. The contribution is video delivery, not congestion control.
+  - Example: "A Control-Theoretic Approach for Dynamic Adaptive Video Streaming over HTTP" → `Video Streaming`
+- **NFV papers with customized TCP stacks** → `Network Virtualization`. The TCP customization is an implementation detail, not the topic.
+  - Example: "Microboxes: high performance NFV with customizable, asynchronous TCP stacks" → `Network Virtualization`
+- **Wireless MAC-layer** contention/scheduling papers → `Mobile, Wireless, and Cellular`. MAC contention windows (802.11 CW) are not TCP congestion.
+- **SIP / VoIP signaling overload** papers → `Miscellaneous`. Backpressure in SIP is not TCP congestion control.
+- **Queue scheduling algorithms** (GPS, WFQ, DRR, service curves) → `Packet Classification and Processing`. Scheduling at the queue level is distinct from end-to-end congestion control.
+- **Protocol conformance testing** papers (even when the tested protocol is TCP) → `Testing & Verification`. The subject is the testing methodology, not TCP.
+  - Example: "Rigorous specification and conformance testing techniques for network protocols, as applied to TCP" → `Testing & Verification`
+- **Rate limiting in cloud/datacenter contexts** without end-to-end CC focus → `Datacenter Networking`.
 
 ### NOT Software-Defined Networking
 - Papers about **protocol implementation**, **protocol software**, **software support for networking**, **communication processor**, **outboard buffering**, **protocol layering**, **stub compiler** → `Packet Classification and Processing` or `Miscellaneous`. These are about software protocol stacks, not SDN control planes.

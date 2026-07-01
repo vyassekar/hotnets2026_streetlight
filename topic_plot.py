@@ -322,7 +322,7 @@ html = f"""<!DOCTYPE html>
 <header>
   <h1>SIGCOMM Research Topic Analysis — 1990 to 2025</h1>
   <p>{len(df)} papers · {df['year'].nunique()} years · {len(all_topics)} topics
-     · {n_manual} manual overrides applied · {n_multitopic} multi-topic papers · Hover charts for detail</p>
+     · {n_multitopic} multi-topic papers · Hover charts for detail</p>
 </header>
 
 <nav>
