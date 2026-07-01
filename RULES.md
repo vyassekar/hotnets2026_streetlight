@@ -69,9 +69,13 @@ These constraints apply to **all** assigned topics, not just the primary one.
 Apply these strictly before falling back to general reasoning. When in doubt, apply the rule.
 
 ### Routing, BGP, and Routing Security
-- This topic covers: BGP, inter-domain routing, intra-domain routing protocols (OSPF, IS-IS), routing policy, traffic engineering on WANs, prefix hijacking, route security.
+- This topic covers: BGP, inter-domain routing, intra-domain routing protocols (OSPF, IS-IS), routing policy, traffic engineering on WANs, prefix hijacking, route security, internet peering and interconnection, scalable Ethernet routing for large networks.
 - If the title contains **BGP**, **OSPF**, **IS-IS**, **prefix hijacking**, **route hijack**, **ARTEMIS**, **BGPsec**, **RPKI**, **interdomain**, **inter-domain** → `Routing, BGP, and Routing Security`
 - If the title contains **BGP** and a security word (**hijack**, **security**, **attack**, **mitigation**, **detection**) → both `Routing, BGP, and Routing Security` and `Security & Privacy`
+- If the title contains **internet peering**, **public option** (in a networking/routing context), or **internet interconnection** → `Routing, BGP, and Routing Security`
+  - Example: "A Public Option for the Core" → `Routing, BGP, and Routing Security`
+- Papers about **scalable Ethernet routing** for large enterprises or campus networks → `Routing, BGP, and Routing Security` (not Datacenter Networking)
+  - Example: "Floodless in Seattle" → `Routing, BGP, and Routing Security`
 
 ### Software-Defined Networking
 - If the title contains **OpenFlow** → `Software-Defined Networking`
@@ -89,6 +93,9 @@ Apply these strictly before falling back to general reasoning. When in doubt, ap
 ### Packet Classification and Processing
 - If the title contains **software router** → `Packet Classification and Processing`
   - Reason: software routers are about packet processing, not SDN.
+- If the title contains **router buffer**, **buffer sizing**, or **protocol processing** → `Packet Classification and Processing`
+  - Router buffer sizing is a router architecture/design problem, not a congestion control algorithm; classify here even when combined with throughput analysis.
+  - High-speed protocol processing (e.g. "at Gbps rates") is about implementation efficiency, not transport behavior; use `Packet Classification and Processing`, not `TCP and Congestion Control`.
 
 ### Sketches
 - If the title contains **sketch**, **SketchVisor**, **NitroSketch**, or **data plane measurement sketch** → `Sketches`
@@ -144,6 +151,26 @@ Apply these strictly before falling back to general reasoning. When in doubt, ap
 
 ## Anti-Pattern Rules (things that are NOT a given topic)
 
+### NOT Testing & Verification
+- Papers about **network emulation testbeds** or **experimental infrastructure** (VINI, Mininet, PlanetLab, Emulab, ModelNet) → `Miscellaneous` or `Wide-Area Networks`. These platforms enable experiments but are not about formal verification or conformance testing.
+  - Example: "In VINI veritas: realistic and controlled network experimentation" → `Miscellaneous`
+- Papers about **replay/reproducibility of experiments** → `Miscellaneous`, not Testing & Verification.
+- `Testing & Verification` = formal methods, model checking, reachability analysis, conformance testing of protocol specifications, data-plane verification (e.g. Header Space Analysis, VeriFlow, Minesweeper, p4v).
+
+### NOT Programmable Switches
+- Papers about **programmable hardware** or **FPGA-based platforms** from **before 2014** → `Packet Classification and Processing` or `Active Networks`.
+  - Example: "SwitchBlade: a platform for rapid deployment of network protocols on programmable hardware" (2010) → `Packet Classification and Processing`
+  - Reason: the Programmable Switches topic is anchored to P4 (2014+) and RMT-style reconfigurable match-action pipelines.
+
+### NOT Video Streaming
+- Papers about **metasurface**, **reconfigurable intelligent surface (RIS)**, **over-the-air computing**, **over-the-air AI**, **physical neural network**, **beamforming**, **IRS** → `Wireless & Interference` (possibly also `AI/ML for Networking`), not Video Streaming.
+  - Example: "Enabling Over-the-Air AI for Edge Computing via Metasurface-Driven Physical Neural Networks" → `Wireless & Interference`
+  - Reason: NMF T07 (Video Streaming) picks up "neural" and "super resolution" keywords, but metasurface/over-the-air papers are fundamentally wireless research.
+- Papers about **video analytics**, **video inference pipelines**, **on-camera filtering**, **smart city cameras**, **frame sampling for ML inference** → `AI/ML for Networking`, not Video Streaming.
+  - Example: "Chameleon: scalable adaptation of video analytics" → `AI/ML for Networking`
+  - Example: "Reducto: On-Camera Filtering for Resource-Efficient Real-Time Video Analytics" → `AI/ML for Networking`
+  - Distinction: video *streaming* (delivery, ABR, QoE, codec) vs video *analytics* (inference, model adaptation, smart cameras).
+
 ### NOT Software-Defined Networking
 - Papers about **protocol implementation**, **protocol software**, **software support for networking**, **communication processor**, **outboard buffering**, **protocol layering**, **stub compiler** → `Packet Classification and Processing` or `Miscellaneous`. These are about software protocol stacks, not SDN control planes.
 - Papers about **broadband** → NOT SDN. Use `Wide-Area Networks`, `TCP and Congestion Control`, or `Wireless & Interference`.
@@ -158,6 +185,8 @@ Apply these strictly before falling back to general reasoning. When in doubt, ap
 - Papers about general **transport protocol** design or **protocol layering** without explicit datacenter context → `TCP and Congestion Control` or `Miscellaneous`.
 - Papers about **Ethernet bridging**, **spanning tree** from before 2008 → `Wide-Area Networks` or `Routing, BGP, and Routing Security`.
 - Papers about **tussle**, **internet governance**, **network neutrality**, **internet economics** → `Miscellaneous`.
+- Papers about **scalable Ethernet** or **floodless** routing for **enterprise** or **campus** networks → `Routing, BGP, and Routing Security`. Enterprise ≠ datacenter.
+  - Example: "Floodless in Seattle: A Scalable Ethernet Architecture for Large Enterprises" → NOT Datacenter Networking.
 
 ### NOT Multicast and Anycast
 - `Multicast and Anycast` = papers about multicast routing protocols, reliable multicast delivery, multicast trees, anycast addressing, or anycast-based services. "Reliable" or "scalable" alone in a title does NOT imply Multicast.
@@ -168,10 +197,15 @@ Apply these strictly before falling back to general reasoning. When in doubt, ap
 - Papers about **next-generation network deployment**, **network architecture evolution**, **future internet** → `Miscellaneous` or `Wide-Area Networks`, not Multicast and Anycast.
   - Example: "Scaling SCIERA: A Journey Through the Deployment of a Next-generation Network" → `Miscellaneous`
 
-### NOT Video Streaming
-- Papers about **metasurface**, **reconfigurable intelligent surface (RIS)**, **over-the-air computing**, **over-the-air AI**, **physical neural network**, **beamforming**, **IRS** → `Wireless & Interference` (possibly also `AI/ML for Networking`), not Video Streaming.
-  - Example: "Enabling Over-the-Air AI for Edge Computing via Metasurface-Driven Physical Neural Networks" → `Wireless & Interference`
-  - Reason: NMF T07 (Video Streaming) picks up "neural" and "super resolution" keywords, but metasurface/over-the-air papers are fundamentally wireless research.
+### ICN / NDN / Content-Centric Networking
+- Papers about **Named Data Networking (NDN)**, **Information-Centric Networking (ICN)**, **content-centric networking (CCN)** are often routed to `Routing, BGP, and Routing Security` by NMF (routing vocabulary). Use these refined rules instead:
+  - Papers about **ICN/NDN forwarding at high speed**, **FIB design for NDN**, **packet processing for ICN** → `Packet Classification and Processing`
+    - Example: "Named data networking on a router: forwarding at 20Gbps and beyond" → `Packet Classification and Processing`
+  - Papers about **ICN/NDN caching**, **content placement**, **CDN-style content delivery via ICN** → `CDN & Web`
+    - Examples: "Collaborative caching based on hash-routing for ICN", "Topology-aware content-centric networking" → `CDN & Web`
+  - Papers about **NDN transport**, **NDN interest aggregation**, **consumer-driven transport in ICN** → `TCP and Congestion Control`
+    - Example: "Interest set mechanism to improve the transport of named data networking" → `TCP and Congestion Control`
+  - Papers about **ICN architecture**, **ICN naming schemes**, **future internet using ICN** → `Wide-Area Networks` or `Miscellaneous`
 
 ### NOT Mobile, Wireless, and Cellular
 - Papers about **multimedia networks**, **multi-media** (in the context of QoS or streaming) → `Video Streaming`, `Multicast and Anycast`, or `Miscellaneous`. The "multi-media" label triggered Cellular & Radio in the NMF due to shared vocabulary; do not assign mobile/cellular.
