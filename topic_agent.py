@@ -45,6 +45,17 @@ KEYWORD_TRIGGERS: dict[str, set[str]] = {
     "Sketches": {
         "sketch", "sketchvisor", "nitrosketch",
     },
+    "Satellite Networks": {
+        "satellite", "leo satellite", "non-terrestrial", "low-earth orbit",
+        "low earth orbit", "starlink", "cubesat",
+    },
+    "Quantum Networks": {
+        "quantum", "entanglement", "qubit", "qkd",
+        "quantum key distribution", "quantum network",
+    },
+    "AI/ML for Networking": {
+        "intent-driven", "intent-based", "multi-agent llm",
+    },
 }
 
 # ── Parse RULES.md ────────────────────────────────────────────────────────────

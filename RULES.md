@@ -31,6 +31,8 @@ These are the only topics the agent may assign (plus Miscellaneous):
 - Networking for AI/ML
 - Multicast and Anycast
 - Datacenter Networking
+- Satellite Networks
+- Quantum Networks
 - Testing & Verification
 - Miscellaneous
 
@@ -116,6 +118,20 @@ Apply these strictly before falling back to general reasoning. When in doubt, ap
 
 ### AI/ML for Networking
 - If the title contains **deep learning**, **reinforcement learning**, **neural network**, or **machine learning** combined with a networking context → `AI/ML for Networking`
+- If the title contains **intent-driven**, **intent-based**, or **multi-agent LLM** combined with network management → `AI/ML for Networking`
+  - Example: "Intent-Driven Network Management with Multi-Agent LLMs" → `AI/ML for Networking`
+  - Reason: LLM-driven network management is AI/ML applied to networking, not resource management.
+
+### Satellite Networks
+- If the title contains **satellite**, **LEO**, **low-earth orbit**, **low earth orbit**, **MEO**, **GEO**, **non-terrestrial**, **starlink**, **cubesat**, **orbital** → `Satellite Networks`
+- Satellite image delivery, satellite backhaul, LEO constellation networking → `Satellite Networks`
+  - Example: "DeepSpace: Super Resolution Powered Efficient and Reliable Satellite Image Data Acquisition" → `Satellite Networks`
+- Papers about satellite-based internet (Starlink, OneWeb) → `Satellite Networks` (may also get `Wide-Area Networks`)
+
+### Quantum Networks
+- If the title contains **quantum**, **entanglement**, **qubit**, **QKD**, **quantum key distribution**, **quantum communication**, **quantum repeater**, or **quantum internet** → `Quantum Networks`
+  - Example: "Concurrent Entanglement Routing for Quantum Networks: Model and Designs" → `Quantum Networks`
+- Quantum networking papers may also get `Routing, BGP, and Routing Security` when the paper is specifically about routing algorithms for quantum networks.
 
 ### Testing & Verification
 - If the title contains **verification**, **verif**, **conformance**, **model checking**, **model-checking**, **formal verification**, **formal method**, **reachability**, **test generation**, **protocol testing**, or **network verification** → `Testing & Verification`
@@ -143,12 +159,26 @@ Apply these strictly before falling back to general reasoning. When in doubt, ap
 - Papers about **Ethernet bridging**, **spanning tree** from before 2008 → `Wide-Area Networks` or `Routing, BGP, and Routing Security`.
 - Papers about **tussle**, **internet governance**, **network neutrality**, **internet economics** → `Miscellaneous`.
 
+### NOT Multicast and Anycast
+- `Multicast and Anycast` = papers about multicast routing protocols, reliable multicast delivery, multicast trees, anycast addressing, or anycast-based services. "Reliable" or "scalable" alone in a title does NOT imply Multicast.
+- Papers about **satellite** → `Satellite Networks`, not Multicast and Anycast.
+- Papers about **quantum** networks → `Quantum Networks`, not Multicast and Anycast.
+- Papers about **certificate revocation**, **PKI**, **revocation**, **DNS security**, **DNSSEC** → `Security & Privacy` (or `Routing, BGP, and Routing Security` for DNS/BGP overlap), not Multicast and Anycast.
+  - Example: "Reliable and Decentralized Certificate Revocation via DNS: The Case for RevDNS" → `Security & Privacy`
+- Papers about **next-generation network deployment**, **network architecture evolution**, **future internet** → `Miscellaneous` or `Wide-Area Networks`, not Multicast and Anycast.
+  - Example: "Scaling SCIERA: A Journey Through the Deployment of a Next-generation Network" → `Miscellaneous`
+
+### NOT Video Streaming
+- Papers about **metasurface**, **reconfigurable intelligent surface (RIS)**, **over-the-air computing**, **over-the-air AI**, **physical neural network**, **beamforming**, **IRS** → `Wireless & Interference` (possibly also `AI/ML for Networking`), not Video Streaming.
+  - Example: "Enabling Over-the-Air AI for Edge Computing via Metasurface-Driven Physical Neural Networks" → `Wireless & Interference`
+  - Reason: NMF T07 (Video Streaming) picks up "neural" and "super resolution" keywords, but metasurface/over-the-air papers are fundamentally wireless research.
+
 ### NOT Mobile, Wireless, and Cellular
 - Papers about **multimedia networks**, **multi-media** (in the context of QoS or streaming) → `Video Streaming`, `Multicast and Anycast`, or `Miscellaneous`. The "multi-media" label triggered Cellular & Radio in the NMF due to shared vocabulary; do not assign mobile/cellular.
 - Papers about **directory services**, **naming**, **internet directory** → `Miscellaneous`, not Mobile.
 - Papers about **high-speed** or **long-haul** communication protocols (not cellular radio) → `Wide-Area Networks` or `TCP and Congestion Control`.
 - Papers about **multiple access protocols** in a LAN/WAN context (not cellular) → `Packet Classification and Processing` or `Wide-Area Networks`.
-- `Mobile, Wireless, and Cellular` = mobile networking, cellular systems (3G/4G/5G), WiFi/802.11, backscatter, IoT, satellite.
+- `Mobile, Wireless, and Cellular` = mobile networking, cellular systems (3G/4G/5G), WiFi/802.11, backscatter, IoT. Satellite is its own topic (`Satellite Networks`).
 
 ---
 
@@ -166,5 +196,5 @@ Apply these strictly before falling back to general reasoning. When in doubt, ap
 <!-- Add new rules here as you iterate over the data.
 - Consider: active network papers pre-2002 that look like packet processing
 - Consider: Load Balancing — merge into Datacenter Networking or keep separate?
-- Consider: Resource Management — merge into Datacenter Networking?
+- Consider: Satellite Networks temporal constraint — most satellite networking papers are post-2015 (LEO constellations). Earlier papers about satellite protocols may need a different treatment.
 -->
