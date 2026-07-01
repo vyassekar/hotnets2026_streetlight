@@ -1,0 +1,82 @@
+# ── NMF model parameters ──────────────────────────────────────────────────────
+
+n_topics: 28
+multi_topic_threshold: 0.03   # minimum absolute NMF score for secondary/tertiary topics
+multi_topic_relative:  0.25   # secondary score must be ≥ this fraction of primary score
+max_topics: 3
+
+# ── Raw NMF topic labels ───────────────────────────────────────────────────────
+# Stable with random_state=42 on the current dataset.
+# Edit a string here to rename that topic everywhere downstream.
+# Do NOT change the integer keys unless you also change N_TOPICS and retrain.
+
+raw_labels:
+  0:  "Congestion Control"
+  1:  "Routing & Policy"
+  2:  "Traffic Engineering"
+  3:  "Packet Classification"
+  4:  "SDN / OpenFlow (early)"
+  5:  "Software-Defined Networking"
+  6:  "Low-Latency Transport"
+  7:  "Video Streaming"
+  8:  "Cloud & RDMA"
+  9:  "TCP & Multipath"
+  10: "Wireless & Interference"
+  11: "Programmable Switches"
+  12: "Wide-Area Networks"
+  13: "SDN Programming"
+  14: "BGP & Security"
+  15: "CDN & Web"
+  16: "IP Lookup"
+  17: "Inter-domain Routing"
+  18: "Load Balancing"
+  19: "P2P & Overlay"
+  20: "Network Virtualization"
+  21: "Resource Management"
+  22: "Mobile & Backscatter"
+  23: "Control Plane"
+  24: "ML & Scheduling (mixed)"
+  25: "Cellular & Radio"
+  26: "Multicast"
+  27: "Datacenter Transport"
+
+# ── Topic merges ───────────────────────────────────────────────────────────────
+# Maps a raw NMF label → the canonical topic name used in paper_topics.csv.
+# Multiple raw labels can map to the same canonical name (consolidation).
+# Raw labels not listed here keep their name unchanged.
+
+topic_merges:
+  "SDN / OpenFlow (early)":  "Software-Defined Networking"
+  "SDN Programming":          "Software-Defined Networking"
+  "Packet Classification":    "Packet Classification and Processing"
+  "IP Lookup":                "Packet Classification and Processing"
+  "BGP & Security":           "Routing, BGP, and Routing Security"
+  "Routing & Policy":         "Routing, BGP, and Routing Security"
+  "Inter-domain Routing":     "Routing, BGP, and Routing Security"
+  "Mobile & Backscatter":     "Mobile, Wireless, and Cellular"
+  "Cellular & Radio":         "Mobile, Wireless, and Cellular"
+  "Multicast":                "Multicast and Anycast"
+  "Control Plane":            "Miscellaneous"
+
+# ── ML & Scheduling split heuristic (for raw topic T24) ───────────────────────
+# If any word in the paper title matches ml_keywords → ml_topic.
+# Otherwise → fallback_topic (agent will reclassify from there).
+
+ml_keywords:
+  - learning
+  - neural
+  - deep
+  - inference
+  - training
+  - prediction
+  - detection
+  - classification
+  - reinforcement
+  - generative
+  - transformer
+  - llm
+  - ai
+  - ml
+
+ml_topic:       "AI/ML for Networking"
+fallback_topic: "Miscellaneous"

@@ -42,6 +42,9 @@ KEYWORD_TRIGGERS: dict[str, set[str]] = {
         "reachability", "test generation", "protocol testing",
         "network verification", "symbolic execution",
     },
+    "Sketches": {
+        "sketch", "sketchvisor", "nitrosketch",
+    },
 }
 
 # ── Parse RULES.md ────────────────────────────────────────────────────────────
@@ -230,12 +233,18 @@ def main():
     if "agent_topics" not in df.columns:
         df["agent_topics"] = ""
 
-    # Mark poster papers immediately without an API call
+    # Mark poster and proceedings entries as EXCLUDE without an API call
     poster_mask = df["title"].str.contains(r"\bposter\b", case=False, na=False)
-    n_posters = poster_mask.sum()
-    if n_posters:
-        df.loc[poster_mask, "agent_topics"] = "EXCLUDE"
-        print(f"  Marked {n_posters} poster papers as EXCLUDE (no API call needed)")
+    proceedings_mask = (
+        df["title"].str.contains(r"^proceedings\b", case=False, na=False) |
+        df["title"].str.match(r"^(acm\s+)?sigcomm\s+\d{4}", case=False, na=False)
+    )
+    exclude_mask = poster_mask | proceedings_mask
+    n_excluded = exclude_mask.sum()
+    if n_excluded:
+        df.loc[exclude_mask, "agent_topics"] = "EXCLUDE"
+        print(f"  Marked {poster_mask.sum()} posters and "
+              f"{proceedings_mask.sum()} proceedings entries as EXCLUDE")
 
     candidates = select_candidates(df, constraints, args.threshold, args.rerun_all)
     print(f"\nCandidates: {len(candidates)} / {len(df)} papers")

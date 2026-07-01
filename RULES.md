@@ -12,7 +12,7 @@ These are the only topics the agent may assign (plus Miscellaneous):
 - Active Networks
 - Optical Networks
 - Measurement & Troubleshooting
-- Routing & Traffic Engineering
+- Routing, BGP, and Routing Security
 - Software-Defined Networking
 - Video Streaming
 - RDMA
@@ -20,17 +20,16 @@ These are the only topics the agent may assign (plus Miscellaneous):
 - Wireless & Interference
 - Programmable Switches
 - Wide-Area Networks
-- BGP and Inter-domain Routing
 - CDN & Web
 - Packet Classification and Processing
 - Sketches
 - Security & Privacy
 - P2P & Overlay
 - Network Virtualization
-- Mobile and Cellular
+- Mobile, Wireless, and Cellular
 - AI/ML for Networking
 - Networking for AI/ML
-- Multicast
+- Multicast and Anycast
 - Datacenter Networking
 - Testing & Verification
 - Miscellaneous
@@ -39,32 +38,38 @@ These are the only topics the agent may assign (plus Miscellaneous):
 
 ## Exclusions
 
-- **Exclude poster papers**: any paper whose title contains the word "poster" (case-insensitive) should be excluded entirely. Do not assign it any topic — return topic `EXCLUDE`.
+- **Exclude poster papers**: any paper whose title contains the word "poster" (case-insensitive) → return topic `EXCLUDE`.
+- **Exclude proceedings entries**: any paper whose title starts with "Proceedings" or matches a bare conference name (e.g. "SIGCOMM 2003, …") → return topic `EXCLUDE`. These are metadata entries, not research papers.
 
 ---
 
 ## Temporal Constraints
 
 Rules of the form: topic X cannot be assigned to papers published before year Y.
-Violations are re-classified by the agent. These constraints apply to **all** assigned topics, not just the primary.
+These constraints apply to **all** assigned topics, not just the primary one.
 
 - `Software-Defined Networking`: not before **2008**
-  - Reason: OpenFlow/SDN as a concept did not exist before the Casado et al. Ethane paper (SIGCOMM 2007) and McKeown et al. OpenFlow paper (CCR 2008). Papers before 2008 labelled SDN are almost certainly misclassified.
+  - Reason: OpenFlow/SDN did not exist before Casado et al. (Ethane, SIGCOMM 2007) and McKeown et al. (OpenFlow, CCR 2008). Pre-2008 papers labelled SDN are almost certainly about protocol software stacks or active networks.
 
 - `Programmable Switches`: not before **2014**
   - Reason: P4 (Bosshart et al.) was introduced at SIGCOMM 2014. Earlier "programmable" papers refer to active networks or software routers, not P4-style data-plane programmability.
 
 - `Datacenter Networking`: not before **2008**
-  - Reason: Datacenter networking as a distinct research area emerged with the Al-Fares et al. Fat-Tree paper (SIGCOMM 2008) and VL2 (SIGCOMM 2009). Papers before 2008 about transport protocols or general architecture are not datacenter networking papers.
+  - Reason: Datacenter networking as a distinct area emerged with Fat-Tree (SIGCOMM 2008) and VL2 (SIGCOMM 2009). Earlier papers on transport protocols or general architecture are not datacenter papers.
 
 - `RDMA`: not before **2010**
-  - Reason: RDMA in the datacenter context (RoCE, iWARP at scale) emerged around 2010. Earlier papers mentioning RDMA are typically about HPC interconnects and should be classified differently.
+  - Reason: Datacenter RDMA (RoCE, iWARP at scale) emerged around 2010. Earlier RDMA papers are about HPC interconnects.
 
 ---
 
 ## Keyword-Based Inference Rules
 
-These rules override NMF suggestions. Apply them strictly before falling back to general reasoning.
+Apply these strictly before falling back to general reasoning. When in doubt, apply the rule.
+
+### Routing, BGP, and Routing Security
+- This topic covers: BGP, inter-domain routing, intra-domain routing protocols (OSPF, IS-IS), routing policy, traffic engineering on WANs, prefix hijacking, route security.
+- If the title contains **BGP**, **OSPF**, **IS-IS**, **prefix hijacking**, **route hijack**, **ARTEMIS**, **BGPsec**, **RPKI**, **interdomain**, **inter-domain** → `Routing, BGP, and Routing Security`
+- If the title contains **BGP** and a security word (**hijack**, **security**, **attack**, **mitigation**, **detection**) → both `Routing, BGP, and Routing Security` and `Security & Privacy`
 
 ### Software-Defined Networking
 - If the title contains **OpenFlow** → `Software-Defined Networking`
@@ -74,73 +79,85 @@ These rules override NMF suggestions. Apply them strictly before falling back to
 
 ### Security & Privacy
 - If the title contains **persona**, **deanonymiz**, **anonymiz**, **privacy**, **de-anonymiz** → `Security & Privacy`
-  - Reason: these are privacy/security papers; NMF sometimes misclassifies them as SDN due to shared vocabulary.
 
 ### Wireless & Interference
 - If the title contains **software radio** or **software-defined radio** → `Wireless & Interference`
   - Reason: software radio is a wireless technology, not SDN.
 
-### IP Lookup, Packet Classification, and Packet Processing
-- If the title contains **software router** → `IP Lookup, Packet Classification, and Packet Processing`
+### Packet Classification and Processing
+- If the title contains **software router** → `Packet Classification and Processing`
   - Reason: software routers are about packet processing, not SDN.
 
 ### Sketches
 - If the title contains **sketch**, **SketchVisor**, **NitroSketch**, or **data plane measurement sketch** → `Sketches`
-  - Reason: sketching algorithms for network measurement are their own research area.
+  - Reason: sketching algorithms for network measurement are a distinct research area.
 
 ### Measurement & Troubleshooting
 - If the title contains **root cause**, **troubleshoot**, **fault localization**, **diagnosis**, or **anomaly detection** → `Measurement & Troubleshooting`
-  - Reason: root cause analysis and fault diagnosis belong in measurement/troubleshooting, not SDN or general networking.
+
+### Multicast and Anycast
+- This topic covers multicast routing, reliable multicast, anycast addressing, and anycast routing.
+- If the title contains **anycast** → `Multicast and Anycast`
+- If the title contains **multicast** → `Multicast and Anycast`
 
 ### Datacenter Networking
 - If the title contains **datacenter topology**, **data center topology**, **datacenter fabric**, **data center fabric**, **fat tree**, **jellyfish**, **optical circuit switch**, **free space optic**, **reconfigurable datacenter**, or **firefly** → `Datacenter Networking`
-  - Reason: datacenter topology, fabric design, and intra-datacenter optical/wireless links all belong under Datacenter Networking regardless of transport protocol.
-- `Datacenter Networking` covers all research set *inside* a datacenter: topology, transport, fabric, scheduling, RDMA at datacenter scale, optical switching, and wireless datacenter links.
-- The old label `Datacenter Transport` is now `Datacenter Networking` — treat them as the same topic.
+- `Datacenter Networking` covers all research set *inside* a datacenter: topology, transport, fabric, scheduling, RDMA at datacenter scale, optical switching, wireless datacenter links.
+- The old NMF label `Datacenter Transport` maps to `Datacenter Networking` — treat them as the same topic.
 
 ### Network Virtualization
-- **Virtual Private Networks (VPN) do not belong here.** VPN papers should go to `Security & Privacy` (if the focus is on privacy/encryption) or `Wide-Area Networks` (if the focus is on connectivity/overlay across WANs).
-- `Network Virtualization` is reserved for papers about virtualizing network infrastructure itself: NFV, network slicing, virtual switches (e.g. OVS), hypervisor networking, and VM/container networking.
+- **VPN papers do not belong here.** Route them to `Security & Privacy` (privacy/encryption focus) or `Wide-Area Networks` (connectivity/overlay focus).
+- `Network Virtualization` = virtualizing the network infrastructure itself: NFV, network slicing, virtual switches (OVS), hypervisor networking, VM/container networking.
 
 ### Networking for AI/ML
-- If the title contains **CXL**, **NVLink**, **GPU network**, **collective communication**, **AllReduce**, **model parallel**, or **LLM serving** → `Networking for AI/ML`
-  - Reason: CXL and similar interconnects are primarily driven by AI/ML workloads.
+- If the title contains **CXL**, **NVLink**, **GPU network**, **collective communication**, **AllReduce**, **model parallel**, **LLM serving**, **CCL**, or **parameter server** → `Networking for AI/ML`
+- Papers about scheduling or resource management *specifically for* ML training/inference clusters → `Networking for AI/ML`
+  - Examples: ResCCL, SyCCL, and similar collective-communication or GPU-cluster scheduling papers.
 
 ### AI/ML for Networking
-- If the title contains **deep learning**, **reinforcement learning**, **neural network**, **machine learning** combined with a networking context → `AI/ML for Networking`
+- If the title contains **deep learning**, **reinforcement learning**, **neural network**, or **machine learning** combined with a networking context → `AI/ML for Networking`
 
 ### Testing & Verification
-- If the title contains **verification**, **verif**, **conformance**, **model checking**, **model-checking**, **formal verification**, **formal method**, **reachability**, **symbolic execution**, **test generation**, **protocol testing**, or **network verification** → `Testing & Verification`
+- If the title contains **verification**, **verif**, **conformance**, **model checking**, **model-checking**, **formal verification**, **formal method**, **reachability**, **test generation**, **protocol testing**, or **network verification** → `Testing & Verification`
   - Examples: VeriFlow, Header Space Analysis, Minesweeper, Bagpipe, ERA, Kinetic
-  - Papers about BGP correctness/safety → both `BGP and Inter-domain Routing` and `Testing & Verification`
+  - Papers about BGP correctness/safety → both `Routing, BGP, and Routing Security` and `Testing & Verification`
   - Papers about SDN program verification → `Software-Defined Networking` and `Testing & Verification`
   - Papers about P4/data-plane verification → `Programmable Switches` and `Testing & Verification`
 
-### Software-Defined Networking (anti-patterns — things that are NOT SDN)
-- Papers about **protocol implementation**, **protocol software**, **software support for networking**, **communication processor**, **outboard buffering**, **protocol layering**, **stub compiler** → `IP Lookup, Packet Classification, and Packet Processing` or `Miscellaneous`. These are about implementing protocol stacks in software, not about SDN control planes.
-- Papers about **broadband** (broadband access, broadband communication, broadband networks) → NOT SDN. Use `Wide-Area Networks`, `TCP and Congestion Control`, or `Wireless & Interference` as appropriate.
-- Papers about **fair queueing**, **deficit round robin**, **weighted fair queueing**, **WFQ**, **DRR** → `TCP and Congestion Control` or `IP Lookup, Packet Classification, and Packet Processing`, not SDN.
-- Papers about **key graphs**, **secure group communication**, **group key management** without network control plane context → `Security & Privacy`, not SDN.
-- Papers about **software-defined radio**, **software radio** → `Wireless & Interference` (already listed above).
-- Papers about **checksum**, **CRC**, **MD5**, **hash function** in a networking context → `IP Lookup, Packet Classification, and Packet Processing` or `Miscellaneous`, not SDN.
+---
 
-### Datacenter Networking (anti-patterns — things that are NOT Datacenter Networking)
-- Papers about **internet architecture**, **internet evolution**, **evolvable internet**, **future internet**, **clean slate**, **internet design**, **internet identifiers**, **identifier/locator separation** → these are general internet architecture papers; use `Routing & Traffic Engineering`, `Wide-Area Networks`, or `Miscellaneous`.
-- Papers about **AIP**, **LISP** (in the internet-scale context), **HIP**, **i3**, **DOA** → internet indirection/architecture, not datacenter. Use `Routing & Traffic Engineering` or `Wide-Area Networks`.
-- Papers about general **transport protocol** design, **protocol stacks**, **protocol layering**, **end-to-end argument** without explicit datacenter context → `TCP and Congestion Control` or `Miscellaneous`, not `Datacenter Networking`.
-- Papers about **Ethernet bridging**, **spanning tree**, **Ethernet topology** from before 2008 → `Wide-Area Networks` or `Routing & Traffic Engineering`, not `Datacenter Networking`.
-- Papers about **tussle**, **internet governance**, **network neutrality**, **internet economics** → `Miscellaneous`, not `Datacenter Networking`.
+## Anti-Pattern Rules (things that are NOT a given topic)
+
+### NOT Software-Defined Networking
+- Papers about **protocol implementation**, **protocol software**, **software support for networking**, **communication processor**, **outboard buffering**, **protocol layering**, **stub compiler** → `Packet Classification and Processing` or `Miscellaneous`. These are about software protocol stacks, not SDN control planes.
+- Papers about **broadband** → NOT SDN. Use `Wide-Area Networks`, `TCP and Congestion Control`, or `Wireless & Interference`.
+- Papers about **fair queueing**, **deficit round robin**, **weighted fair queueing**, **WFQ**, **DRR** → `TCP and Congestion Control` or `Packet Classification and Processing`, not SDN.
+- Papers about **key graphs**, **secure group communication**, **group key management** → `Security & Privacy`, not SDN.
+- Papers about **checksum**, **CRC**, **MD5**, **hash function** in a networking context → `Packet Classification and Processing` or `Miscellaneous`, not SDN.
+- Papers about **feedback flow control**, **flow control** in a congestion context → `TCP and Congestion Control`, not SDN or Miscellaneous.
+
+### NOT Datacenter Networking
+- Papers about **internet architecture**, **evolvable internet**, **future internet**, **clean slate**, **internet identifiers**, **identifier/locator separation** → `Routing, BGP, and Routing Security`, `Wide-Area Networks`, or `Miscellaneous`.
+- Papers about **AIP**, **LISP** (internet-scale), **HIP**, **i3**, **DOA** → `Routing, BGP, and Routing Security` or `Wide-Area Networks`.
+- Papers about general **transport protocol** design or **protocol layering** without explicit datacenter context → `TCP and Congestion Control` or `Miscellaneous`.
+- Papers about **Ethernet bridging**, **spanning tree** from before 2008 → `Wide-Area Networks` or `Routing, BGP, and Routing Security`.
+- Papers about **tussle**, **internet governance**, **network neutrality**, **internet economics** → `Miscellaneous`.
+
+### NOT Mobile, Wireless, and Cellular
+- Papers about **multimedia networks**, **multi-media** (in the context of QoS or streaming) → `Video Streaming`, `Multicast and Anycast`, or `Miscellaneous`. The "multi-media" label triggered Cellular & Radio in the NMF due to shared vocabulary; do not assign mobile/cellular.
+- Papers about **directory services**, **naming**, **internet directory** → `Miscellaneous`, not Mobile.
+- Papers about **high-speed** or **long-haul** communication protocols (not cellular radio) → `Wide-Area Networks` or `TCP and Congestion Control`.
+- Papers about **multiple access protocols** in a LAN/WAN context (not cellular) → `Packet Classification and Processing` or `Wide-Area Networks`.
+- `Mobile, Wireless, and Cellular` = mobile networking, cellular systems (3G/4G/5G), WiFi/802.11, backscatter, IoT, satellite.
 
 ---
 
 ## Semantic Rules
 
-- `Miscellaneous` is always a valid assignment. Use it when a paper does not cleanly fit any topic above — do not force a poor fit.
-
-- Do not split the same concept across two topics just because the NMF suggested one of them. Use whichever topic is the best single fit.
-
-- `Networking for AI/ML` = the network is being designed/optimized *to serve* AI/ML workloads (e.g. training clusters, inference serving, GPU interconnects).
-- `AI/ML for Networking` = ML/AI techniques are being *applied to* solve a networking problem (e.g. traffic prediction, congestion control with RL).
+- `Miscellaneous` is always valid. Use it when no topic above is a strong fit — do not force a poor fit.
+- Assign multiple topics only when the paper's *central contribution* genuinely spans both areas.
+- `Networking for AI/ML` = network designed/optimized *to serve* AI/ML workloads (training clusters, inference, GPU interconnects, collective comms).
+- `AI/ML for Networking` = ML/AI techniques *applied to* a networking problem (traffic prediction, congestion control with RL, etc.).
 
 ---
 
@@ -148,5 +165,6 @@ These rules override NMF suggestions. Apply them strictly before falling back to
 
 <!-- Add new rules here as you iterate over the data.
 - Consider: active network papers pre-2002 that look like packet processing
-- Consider: RDMA temporal constraint (not before ~2010 for datacenter RDMA)
+- Consider: Load Balancing — merge into Datacenter Networking or keep separate?
+- Consider: Resource Management — merge into Datacenter Networking?
 -->
