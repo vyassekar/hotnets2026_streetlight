@@ -10,6 +10,8 @@ Add, remove, or edit rules here — re-run `topic_agent.py` to apply.
 These are the only topics the agent may assign (plus Miscellaneous):
 
 - Active Networks
+- ATM Networks
+- Link and Physical Layer
 - Optical Networks
 - Measurement & Troubleshooting
 - Routing, BGP, and Routing Security
@@ -67,6 +69,22 @@ These constraints apply to **all** assigned topics, not just the primary one.
 ## Keyword-Based Inference Rules
 
 Apply these strictly before falling back to general reasoning. When in doubt, apply the rule.
+
+### Link and Physical Layer
+- `Link and Physical Layer` covers MAC protocols, framing, link-layer error control, and physical-layer communication research — primarily from the 1990s when these were active SIGCOMM topics.
+- If the title contains **medium access**, **MAC protocol**, **token ring**, **token bus**, **FDDI**, **frame relay**, **ARQ**, **data link control**, **DLC**, **link access**, **framing**, **frame stripping**, **multiplexing** (in a link/channel context), **burst erasure**, **error correction code** (in a link context), or **wireless MAC** → `Link and Physical Layer`
+  - Examples: "The LAMS-DLC ARQ Protocol", "Frame Content Independent Stripping", "Link Access Blocking in Very Large Multi-Media Networks"
+- Papers about **FDDI** may belong to either `ATM Networks` (if comparing or integrating with ATM) or `Link and Physical Layer` (if solely about the FDDI ring protocol).
+- Papers about **multiplexing** at the channel/circuit level (TDM, statistical mux, WDM) → `Link and Physical Layer` (possibly also `ATM Networks` or `Optical Networks`)
+- Papers about **wireless MAC** (802.11, CSMA, TDMA scheduling at the link layer) from the 1990s → `Link and Physical Layer`; from 2000s onward these fit better in `Wireless & Interference` or `Mobile, Wireless, and Cellular`.
+
+### ATM Networks
+- `ATM Networks` covers Asynchronous Transfer Mode and the related 1990s cell-switching ecosystem.
+- If the title contains **ATM**, **asynchronous transfer mode**, **ATM switch**, **ATM network**, **cell relay**, **cell switching**, **FDDI**, **virtual circuit** (in a pre-2000 paper), or **statistical multiplex** (in a cell-network context) → `ATM Networks`
+  - Examples: "Gauss: A Simple High Performance Switch Architecture for ATM", "Design of an ATM-FDDI Gateway", "Fairisle: An ATM Network for the Local Area"
+- ATM papers that are specifically about **congestion/flow control in ATM** (e.g. credit-based flow control, rate-based flow control for ATM) → both `ATM Networks` and `TCP and Congestion Control`
+- ATM papers that are specifically about **cell scheduling, priority scheduling in ATM** → both `ATM Networks` and `Packet Classification and Processing`
+- ATM papers that are about **IP-over-ATM integration** → both `ATM Networks` and `Wide-Area Networks`
 
 ### Routing, BGP, and Routing Security
 - This topic covers: BGP, inter-domain routing, intra-domain routing protocols (OSPF, IS-IS), routing policy, traffic engineering on WANs, prefix hijacking, route security, internet peering and interconnection, scalable Ethernet routing for large networks.

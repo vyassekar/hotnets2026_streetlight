@@ -36,6 +36,17 @@ MODEL               = "claude-sonnet-4-6"
 # Keyword triggers: surface papers likely belonging to niche/new topics even
 # when NMF is confident.  Keys must match a Valid Topic in RULES.md exactly.
 KEYWORD_TRIGGERS: dict[str, set[str]] = {
+    "ATM Networks": {
+        "atm network", "atm switch", "atm cell", "atm traffic",
+        "asynchronous transfer mode", "cell relay", "cell switching",
+        "atm-fddi", "native-mode atm", "atm scheduling",
+    },
+    "Link and Physical Layer": {
+        "medium access", "mac protocol", "token ring", "token bus",
+        "fddi", "frame relay", "arq protocol", "data link control", "dlc",
+        "link access", "frame stripping", "burst erasure",
+        "statistical multiplex", "channel multiplex",
+    },
     "Testing & Verification": {
         "verification", "verif", "conformance", "model checking",
         "model-checking", "formal verification", "formal method",
