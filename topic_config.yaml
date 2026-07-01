@@ -58,6 +58,8 @@ topic_merges:
   "Multicast":                "Multicast and Anycast"
   "Control Plane":            "Miscellaneous"
   "Resource Management":      "Miscellaneous"
+  "Wide-Area Networks":       "Miscellaneous"
+  "Wireless & Interference":  "Mobile, Wireless, and Cellular"
 
 # ── ML & Scheduling split heuristic (for raw topic T24) ───────────────────────
 # If any word in the paper title matches ml_keywords → ml_topic.

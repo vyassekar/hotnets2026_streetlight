@@ -19,9 +19,7 @@ These are the only topics the agent may assign (plus Miscellaneous):
 - Video Streaming
 - RDMA
 - TCP and Congestion Control
-- Wireless & Interference
 - Programmable Switches
-- Wide-Area Networks
 - CDN & Web
 - Packet Classification and Processing
 - Sketches
@@ -76,7 +74,7 @@ Apply these strictly before falling back to general reasoning. When in doubt, ap
   - Examples: "The LAMS-DLC ARQ Protocol", "Frame Content Independent Stripping", "Link Access Blocking in Very Large Multi-Media Networks"
 - Papers about **FDDI** may belong to either `ATM Networks` (if comparing or integrating with ATM) or `Link and Physical Layer` (if solely about the FDDI ring protocol).
 - Papers about **multiplexing** at the channel/circuit level (TDM, statistical mux, WDM) → `Link and Physical Layer` (possibly also `ATM Networks` or `Optical Networks`)
-- Papers about **wireless MAC** (802.11, CSMA, TDMA scheduling at the link layer) from the 1990s → `Link and Physical Layer`; from 2000s onward these fit better in `Wireless & Interference` or `Mobile, Wireless, and Cellular`.
+- Papers about **wireless MAC** (802.11, CSMA, TDMA scheduling at the link layer) from the 1990s → `Link and Physical Layer`; from 2000s onward these fit better in `Mobile, Wireless, and Cellular`.
 
 ### ATM Networks
 - `ATM Networks` covers Asynchronous Transfer Mode and the related 1990s cell-switching ecosystem.
@@ -84,7 +82,7 @@ Apply these strictly before falling back to general reasoning. When in doubt, ap
   - Examples: "Gauss: A Simple High Performance Switch Architecture for ATM", "Design of an ATM-FDDI Gateway", "Fairisle: An ATM Network for the Local Area"
 - ATM papers that are specifically about **congestion/flow control in ATM** (e.g. credit-based flow control, rate-based flow control for ATM) → both `ATM Networks` and `TCP and Congestion Control`
 - ATM papers that are specifically about **cell scheduling, priority scheduling in ATM** → both `ATM Networks` and `Packet Classification and Processing`
-- ATM papers that are about **IP-over-ATM integration** → both `ATM Networks` and `Wide-Area Networks`
+- ATM papers that are about **IP-over-ATM integration** → `ATM Networks` (possibly also `Routing, BGP, and Routing Security`)
 
 ### Routing, BGP, and Routing Security
 - This topic covers: BGP, inter-domain routing, intra-domain routing protocols (OSPF, IS-IS), routing policy, traffic engineering on WANs, prefix hijacking, route security, internet peering and interconnection, scalable Ethernet routing for large networks.
@@ -104,9 +102,10 @@ Apply these strictly before falling back to general reasoning. When in doubt, ap
 ### Security & Privacy
 - If the title contains **persona**, **deanonymiz**, **anonymiz**, **privacy**, **de-anonymiz** → `Security & Privacy`
 
-### Wireless & Interference
-- If the title contains **software radio** or **software-defined radio** → `Wireless & Interference`
+### Mobile, Wireless, and Cellular (keyword rules)
+- If the title contains **software radio** or **software-defined radio** → `Mobile, Wireless, and Cellular`
   - Reason: software radio is a wireless technology, not SDN.
+- This topic now covers all wireless and mobile research: WiFi/802.11, interference management, MIMO, beamforming, spectrum, cellular (3G/4G/5G), mobile networking, backscatter, and IoT wireless.
 
 ### Packet Classification and Processing
 - If the title contains **software router** → `Packet Classification and Processing`
@@ -133,7 +132,7 @@ Apply these strictly before falling back to general reasoning. When in doubt, ap
 - The old NMF label `Datacenter Transport` maps to `Datacenter Networking` — treat them as the same topic.
 
 ### Network Virtualization
-- **VPN papers do not belong here.** Route them to `Security & Privacy` (privacy/encryption focus) or `Wide-Area Networks` (connectivity/overlay focus).
+- **VPN papers do not belong here.** Route them to `Security & Privacy` (privacy/encryption focus) or `Routing, BGP, and Routing Security` (connectivity/overlay focus).
 - `Network Virtualization` = virtualizing the network infrastructure itself: NFV, network slicing, virtual switches (OVS), hypervisor networking, VM/container networking.
 
 ### Networking for AI/ML
@@ -151,7 +150,7 @@ Apply these strictly before falling back to general reasoning. When in doubt, ap
 - If the title contains **satellite**, **LEO**, **low-earth orbit**, **low earth orbit**, **MEO**, **GEO**, **non-terrestrial**, **starlink**, **cubesat**, **orbital** → `Satellite Networks`
 - Satellite image delivery, satellite backhaul, LEO constellation networking → `Satellite Networks`
   - Example: "DeepSpace: Super Resolution Powered Efficient and Reliable Satellite Image Data Acquisition" → `Satellite Networks`
-- Papers about satellite-based internet (Starlink, OneWeb) → `Satellite Networks` (may also get `Wide-Area Networks`)
+- Papers about satellite-based internet (Starlink, OneWeb) → `Satellite Networks` (may also get `Routing, BGP, and Routing Security` for inter-satellite routing papers)
 
 ### Quantum Networks
 - If the title contains **quantum**, **entanglement**, **qubit**, **QKD**, **quantum key distribution**, **quantum communication**, **quantum repeater**, or **quantum internet** → `Quantum Networks`
@@ -170,7 +169,7 @@ Apply these strictly before falling back to general reasoning. When in doubt, ap
 ## Anti-Pattern Rules (things that are NOT a given topic)
 
 ### NOT Testing & Verification
-- Papers about **network emulation testbeds** or **experimental infrastructure** (VINI, Mininet, PlanetLab, Emulab, ModelNet) → `Miscellaneous` or `Wide-Area Networks`. These platforms enable experiments but are not about formal verification or conformance testing.
+- Papers about **network emulation testbeds** or **experimental infrastructure** (VINI, Mininet, PlanetLab, Emulab, ModelNet) → `Miscellaneous`. These platforms enable experiments but are not about formal verification or conformance testing.
   - Example: "In VINI veritas: realistic and controlled network experimentation" → `Miscellaneous`
 - Papers about **replay/reproducibility of experiments** → `Miscellaneous`, not Testing & Verification.
 - `Testing & Verification` = formal methods, model checking, reachability analysis, conformance testing of protocol specifications, data-plane verification (e.g. Header Space Analysis, VeriFlow, Minesweeper, p4v).
@@ -181,8 +180,8 @@ Apply these strictly before falling back to general reasoning. When in doubt, ap
   - Reason: the Programmable Switches topic is anchored to P4 (2014+) and RMT-style reconfigurable match-action pipelines.
 
 ### NOT Video Streaming
-- Papers about **metasurface**, **reconfigurable intelligent surface (RIS)**, **over-the-air computing**, **over-the-air AI**, **physical neural network**, **beamforming**, **IRS** → `Wireless & Interference` (possibly also `AI/ML for Networking`), not Video Streaming.
-  - Example: "Enabling Over-the-Air AI for Edge Computing via Metasurface-Driven Physical Neural Networks" → `Wireless & Interference`
+- Papers about **metasurface**, **reconfigurable intelligent surface (RIS)**, **over-the-air computing**, **over-the-air AI**, **physical neural network**, **beamforming**, **IRS** → `Mobile, Wireless, and Cellular` (possibly also `AI/ML for Networking`), not Video Streaming.
+  - Example: "Enabling Over-the-Air AI for Edge Computing via Metasurface-Driven Physical Neural Networks" → `Mobile, Wireless, and Cellular`
   - Reason: NMF T07 (Video Streaming) picks up "neural" and "super resolution" keywords, but metasurface/over-the-air papers are fundamentally wireless research.
 - Papers about **video analytics**, **video inference pipelines**, **on-camera filtering**, **smart city cameras**, **frame sampling for ML inference** → `AI/ML for Networking`, not Video Streaming.
   - Example: "Chameleon: scalable adaptation of video analytics" → `AI/ML for Networking`
@@ -191,17 +190,17 @@ Apply these strictly before falling back to general reasoning. When in doubt, ap
 
 ### NOT Software-Defined Networking
 - Papers about **protocol implementation**, **protocol software**, **software support for networking**, **communication processor**, **outboard buffering**, **protocol layering**, **stub compiler** → `Packet Classification and Processing` or `Miscellaneous`. These are about software protocol stacks, not SDN control planes.
-- Papers about **broadband** → NOT SDN. Use `Wide-Area Networks`, `TCP and Congestion Control`, or `Wireless & Interference`.
+- Papers about **broadband** → NOT SDN. Use `TCP and Congestion Control` or `Mobile, Wireless, and Cellular`.
 - Papers about **fair queueing**, **deficit round robin**, **weighted fair queueing**, **WFQ**, **DRR** → `TCP and Congestion Control` or `Packet Classification and Processing`, not SDN.
 - Papers about **key graphs**, **secure group communication**, **group key management** → `Security & Privacy`, not SDN.
 - Papers about **checksum**, **CRC**, **MD5**, **hash function** in a networking context → `Packet Classification and Processing` or `Miscellaneous`, not SDN.
 - Papers about **feedback flow control**, **flow control** in a congestion context → `TCP and Congestion Control`, not SDN or Miscellaneous.
 
 ### NOT Datacenter Networking
-- Papers about **internet architecture**, **evolvable internet**, **future internet**, **clean slate**, **internet identifiers**, **identifier/locator separation** → `Routing, BGP, and Routing Security`, `Wide-Area Networks`, or `Miscellaneous`.
-- Papers about **AIP**, **LISP** (internet-scale), **HIP**, **i3**, **DOA** → `Routing, BGP, and Routing Security` or `Wide-Area Networks`.
+- Papers about **internet architecture**, **evolvable internet**, **future internet**, **clean slate**, **internet identifiers**, **identifier/locator separation** → `Routing, BGP, and Routing Security` or `Miscellaneous`.
+- Papers about **AIP**, **LISP** (internet-scale), **HIP**, **i3**, **DOA** → `Routing, BGP, and Routing Security` or `Miscellaneous`.
 - Papers about general **transport protocol** design or **protocol layering** without explicit datacenter context → `TCP and Congestion Control` or `Miscellaneous`.
-- Papers about **Ethernet bridging**, **spanning tree** from before 2008 → `Wide-Area Networks` or `Routing, BGP, and Routing Security`.
+- Papers about **Ethernet bridging**, **spanning tree** from before 2008 → `Routing, BGP, and Routing Security`.
 - Papers about **tussle**, **internet governance**, **network neutrality**, **internet economics** → `Miscellaneous`.
 - Papers about **scalable Ethernet** or **floodless** routing for **enterprise** or **campus** networks → `Routing, BGP, and Routing Security`. Enterprise ≠ datacenter.
   - Example: "Floodless in Seattle: A Scalable Ethernet Architecture for Large Enterprises" → NOT Datacenter Networking.
@@ -212,7 +211,7 @@ Apply these strictly before falling back to general reasoning. When in doubt, ap
 - Papers about **quantum** networks → `Quantum Networks`, not Multicast and Anycast.
 - Papers about **certificate revocation**, **PKI**, **revocation**, **DNS security**, **DNSSEC** → `Security & Privacy` (or `Routing, BGP, and Routing Security` for DNS/BGP overlap), not Multicast and Anycast.
   - Example: "Reliable and Decentralized Certificate Revocation via DNS: The Case for RevDNS" → `Security & Privacy`
-- Papers about **next-generation network deployment**, **network architecture evolution**, **future internet** → `Miscellaneous` or `Wide-Area Networks`, not Multicast and Anycast.
+- Papers about **next-generation network deployment**, **network architecture evolution**, **future internet** → `Miscellaneous`, not Multicast and Anycast.
   - Example: "Scaling SCIERA: A Journey Through the Deployment of a Next-generation Network" → `Miscellaneous`
 
 ### ICN / NDN / Content-Centric Networking
@@ -223,14 +222,14 @@ Apply these strictly before falling back to general reasoning. When in doubt, ap
     - Examples: "Collaborative caching based on hash-routing for ICN", "Topology-aware content-centric networking" → `CDN & Web`
   - Papers about **NDN transport**, **NDN interest aggregation**, **consumer-driven transport in ICN** → `TCP and Congestion Control`
     - Example: "Interest set mechanism to improve the transport of named data networking" → `TCP and Congestion Control`
-  - Papers about **ICN architecture**, **ICN naming schemes**, **future internet using ICN** → `Wide-Area Networks` or `Miscellaneous`
+  - Papers about **ICN architecture**, **ICN naming schemes**, **future internet using ICN** → `Routing, BGP, and Routing Security` or `Miscellaneous`
 
 ### NOT Mobile, Wireless, and Cellular
 - Papers about **multimedia networks**, **multi-media** (in the context of QoS or streaming) → `Video Streaming`, `Multicast and Anycast`, or `Miscellaneous`. The "multi-media" label triggered Cellular & Radio in the NMF due to shared vocabulary; do not assign mobile/cellular.
 - Papers about **directory services**, **naming**, **internet directory** → `Miscellaneous`, not Mobile.
-- Papers about **high-speed** or **long-haul** communication protocols (not cellular radio) → `Wide-Area Networks` or `TCP and Congestion Control`.
-- Papers about **multiple access protocols** in a LAN/WAN context (not cellular) → `Packet Classification and Processing` or `Wide-Area Networks`.
-- `Mobile, Wireless, and Cellular` = mobile networking, cellular systems (3G/4G/5G), WiFi/802.11, backscatter, IoT. Satellite is its own topic (`Satellite Networks`).
+- Papers about **high-speed** or **long-haul** communication protocols (not cellular radio) → `TCP and Congestion Control` or `Miscellaneous`.
+- Papers about **multiple access protocols** in a LAN/WAN context (not cellular) → `Packet Classification and Processing` or `Miscellaneous`.
+- `Mobile, Wireless, and Cellular` = mobile networking, cellular (3G/4G/5G), WiFi/802.11, interference management, MIMO, spectrum research, backscatter, IoT wireless. Satellite is its own topic (`Satellite Networks`).
 
 ---
 

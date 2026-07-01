@@ -229,35 +229,6 @@ fig_heat.update_layout(
     height=heatmap_height, margin=dict(l=220, r=120, t=70, b=80), plot_bgcolor="white",
 )
 
-# Plotly: stacked area
-totals = pivot.sum(axis=1).reindex(years).fillna(0).values
-area_traces = []
-for topic in reversed(all_topics):
-    ys    = pivot_all_abs[topic].reindex(years).fillna(0).values
-    norms = pivot_all_norm[topic].reindex(years).fillna(0).values
-    hover = [
-        f"<b>{topic}</b><br>Year: {yr}<br>Papers: {int(y)} / {int(tot)} ({n:.1%})"
-        for yr, y, n, tot in zip(years, ys, norms, totals)
-    ]
-    area_traces.append(go.Scatter(
-        x=years, y=ys, name=topic, stackgroup="one", mode="lines",
-        line=dict(width=0.5, color=colors[topic]), fillcolor=colors[topic],
-        text=hover, hovertemplate="%{text}<extra></extra>",
-    ))
-fig_area = go.Figure(area_traces)
-fig_area.update_layout(
-    title=dict(text="SIGCOMM Topic Trends — Stacked Paper Counts (1990–2025)", font_size=18, x=0.5),
-    xaxis=dict(title="Year", tickangle=45, tickfont_size=11, dtick=2),
-    yaxis=dict(title="Number of Papers", tickfont_size=11),
-    height=620,
-    legend=dict(orientation="v", x=1.01, y=1, xanchor="left",
-                font_size=10, bgcolor="rgba(255,255,255,0.85)",
-                bordercolor="#ccc", borderwidth=1),
-    hovermode="x unified", margin=dict(l=60, r=220, t=70, b=80), plot_bgcolor="white",
-)
-fig_area.update_xaxes(showgrid=True, gridcolor="#eeeeee")
-fig_area.update_yaxes(showgrid=True, gridcolor="#eeeeee")
-
 # Plotly: bar (all topics)
 bar_height = max(680, len(all_topics) * 26)
 fig_bar = go.Figure(go.Bar(
@@ -292,21 +263,7 @@ for topic in all_topics:
 timeline_json = json.dumps(timeline_data)
 
 heat_html = fig_heat.to_html(full_html=False, include_plotlyjs=False)
-area_html = fig_area.to_html(full_html=False, include_plotlyjs=False)
 bar_html  = fig_bar.to_html(full_html=False, include_plotlyjs=False)
-
-# Table rows (all topics)
-table_rows = []
-for rank, (topic, count) in enumerate(topic_totals.items(), 1):
-    manual_n = (df[df["topics_list"].apply(lambda ts: topic in ts)]["manual_topic"].str.strip() != "").sum()
-    badge = f' <span class="badge">✎ {manual_n}</span>' if manual_n else ""
-    table_rows.append(f"""
-      <tr onclick="selectTopic('{topic}')" style="cursor:pointer">
-        <td>{rank}</td>
-        <td><span class="dot" style="background:{colors[topic]}"></span>{topic}{badge}</td>
-        <td>{int(count)}</td>
-      </tr>""")
-table_html = "".join(table_rows)
 
 topic_options = "\n".join(
     f'<option value="{t}"{" selected" if i == 0 else ""}>{t}</option>'
@@ -356,17 +313,8 @@ html = f"""<!DOCTYPE html>
                 padding: 12px 18px; margin-bottom: 14px;
                 font-size: 0.86rem; line-height: 1.6; }}
   #topicMeta strong {{ color: #1a1a2e; font-size: 1rem; }}
-  /* Table */
-  table {{ border-collapse: collapse; width: 100%; font-size: 0.85rem; }}
-  th {{ background: #1a1a2e; color: #eee; padding: 9px 12px;
-        text-align: left; font-weight: 600; }}
-  td {{ padding: 7px 12px; border-bottom: 1px solid #eee; vertical-align: middle; }}
-  tr:hover td {{ background: #f4f6fb; }}
   .dot {{ display: inline-block; width: 11px; height: 11px;
           border-radius: 50%; margin-right: 7px; vertical-align: middle; }}
-  .badge {{ display: inline-block; background: #e94560; color: #fff;
-            font-size: 0.72rem; padding: 1px 6px; border-radius: 10px;
-            margin-left: 6px; vertical-align: middle; }}
 </style>
 </head>
 <body>
@@ -379,10 +327,8 @@ html = f"""<!DOCTYPE html>
 
 <nav>
   <a href="#" class="active" onclick="show('heatmap',this);return false">Heatmap</a>
-  <a href="#" onclick="show('area',this);return false">Stacked Area</a>
   <a href="#" onclick="show('bar',this);return false">Topic Totals</a>
   <a href="#" onclick="show('timeline',this);return false">Topic Timeline ▾</a>
-  <a href="#" onclick="show('table',this);return false">Table</a>
 </nav>
 
 <div id="heatmap" class="section active">
@@ -391,12 +337,6 @@ html = f"""<!DOCTYPE html>
     Darker = higher share. Papers with multiple topics count once per topic, so shares can exceed 100% in aggregate.
     Hover for exact counts.</p>
   <div class="chart-wrap">{heat_html}</div>
-</div>
-
-<div id="area" class="section">
-  <h2>Stacked Area</h2>
-  <p class="desc">Paper-topic assignment counts stacked by topic. Multi-topic papers count once per assigned topic, so the total may exceed the raw paper count.</p>
-  <div class="chart-wrap">{area_html}</div>
 </div>
 
 <div id="bar" class="section">
@@ -425,18 +365,6 @@ html = f"""<!DOCTYPE html>
   </div>
 </div>
 
-<div id="table" class="section">
-  <h2>Topic Summary Table</h2>
-  <p class="desc">All {len(all_topics)} topics by paper-topic assignment count. Multi-topic papers appear in multiple rows.
-    ✎ badge = manual overrides applied. Click a row to jump to its timeline.</p>
-  <div class="chart-wrap">
-    <table>
-      <thead><tr><th>#</th><th>Topic</th><th>Total Papers</th></tr></thead>
-      <tbody>{table_html}</tbody>
-    </table>
-  </div>
-</div>
-
 <script>
 const DATA = {timeline_json};
 let currentView = 'count';
@@ -454,11 +382,6 @@ function setView(v) {{
   document.querySelectorAll('.view-btn').forEach(b => b.classList.remove('active'));
   document.getElementById('btn-' + v).classList.add('active');
   renderTimeline();
-}}
-
-function selectTopic(topic) {{
-  document.getElementById('topicSelect').value = topic;
-  show('timeline', document.querySelectorAll('nav a')[3]);
 }}
 
 function renderTimeline() {{
