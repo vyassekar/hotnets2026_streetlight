@@ -1,13 +1,22 @@
 #!/usr/bin/env python3
 """
-Pipeline runner: topic_model.py → topic_agent.py
+Pipeline runner: topic_model.py → topic_agent.py → (learn_rules.py → topic_agent.py)
+
+Full workflow:
+  1. python run_pipeline.py          # NMF model + LLM agent
+  2. Edit manual_topic in paper_topics.csv to fix remaining errors
+  3. python learn_rules.py           # learn keyword rules from manual fixes, re-run agent
+  4. python topic_plot.py            # regenerate charts
 
 Usage:
   python run_pipeline.py                   # model + agent
-  python run_pipeline.py --skip-agent      # model only
+  python run_pipeline.py --skip-agent      # model only (no API calls)
   python run_pipeline.py --all             # model + agent (re-classify every paper)
   python run_pipeline.py --dry-run         # model + agent dry-run (no API calls)
   python run_pipeline.py --threshold 0.10  # widen low-confidence window for agent
+  python run_pipeline.py --learn           # also run learn_rules.py after the agent
+  python run_pipeline.py --list-versions   # list saved CSV snapshots
+  python run_pipeline.py --restore NAME    # restore a saved snapshot
 """
 
 import argparse
@@ -109,6 +118,8 @@ def main():
                         help="Ask the agent to re-classify every paper, not just candidates.")
     parser.add_argument("--dry-run", action="store_true",
                         help="Run topic_agent.py in dry-run mode (no API calls).")
+    parser.add_argument("--learn", action="store_true",
+                        help="After the agent, run learn_rules.py to extract rules from manual overrides.")
     parser.add_argument("--list-versions", action="store_true",
                         help="List saved CSV versions and exit.")
     parser.add_argument("--restore", metavar="NAME",
@@ -152,6 +163,11 @@ def main():
     # Save a post-agent snapshot
     snap = save_version("post_agent")
     print(f"\nSnapshot saved → {snap.name}")
+
+    if args.learn:
+        print("\n── Stage 3: learn_rules.py ─────────────────────────────────────────")
+        run("learn_rules.py", ["--no-agent"] if args.dry_run else [])
+
     print("\nPipeline complete.  Next step:  python topic_plot.py")
 
 
