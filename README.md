@@ -160,4 +160,4 @@ Python 3.10+. An Anthropic API key is required for `topic_agent.py` (set `ANTHRO
 
 ## Data
 
-`sigcomm_data/` contains one JSON file per year scraped from the [DBLP API](https://dblp.org/faq/How+to+use+the+dblp+search+API.html). 2012 has no data due to a DBLP gap for that year's proceedings.
+`sigcomm_data/` contains one JSON file per year scraped from the [DBLP API](https://dblp.org/faq/How+to+use+the+dblp+search+API.html).
