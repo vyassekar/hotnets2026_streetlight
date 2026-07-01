@@ -33,6 +33,17 @@ CONFIDENCE_THRESHOLD = 0.05   # NMF scores below this are "low confidence"
 BATCH_SIZE          = 30      # papers per API call
 MODEL               = "claude-sonnet-4-6"
 
+# Keyword triggers: surface papers likely belonging to niche/new topics even
+# when NMF is confident.  Keys must match a Valid Topic in RULES.md exactly.
+KEYWORD_TRIGGERS: dict[str, set[str]] = {
+    "Testing & Verification": {
+        "verification", "verif", "conformance", "model checking",
+        "model-checking", "formal verification", "formal method",
+        "reachability", "test generation", "protocol testing",
+        "network verification", "symbolic execution",
+    },
+}
+
 # ── Parse RULES.md ────────────────────────────────────────────────────────────
 
 def load_rules() -> str:
@@ -72,20 +83,40 @@ def select_candidates(df: pd.DataFrame, constraints: dict[str, int],
 
     low_conf = df["nmf_score"] < threshold
 
-    # Use primary topic (first entry in pipe-separated auto_topics) for rule checks
-    primary_topic = df["auto_topics"].str.split("|").str[0]
-
+    # Check temporal constraints against ALL topics in auto_topics (not just primary).
+    # This catches papers where a constrained topic appears as a secondary/tertiary label.
     rule_violates = pd.Series(False, index=df.index)
     for topic, min_year in constraints.items():
-        violates = (primary_topic == topic) & (df["year"] < min_year)
-        rule_violates = rule_violates | violates
+        topic_anywhere = df["auto_topics"].apply(
+            lambda s: topic in [t.strip() for t in s.split("|")]
+        )
+        rule_violates |= topic_anywhere & (df["year"] < min_year)
 
-    mask = low_conf | rule_violates
+    # Keyword triggers: surface papers that likely belong to a niche/new topic
+    # even when NMF confidence is high and no temporal rule fires.
+    keyword_mask = pd.Series(False, index=df.index)
+    for topic_name, keywords in KEYWORD_TRIGGERS.items():
+        already_correct = df["agent_topics"].str.contains(
+            re.escape(topic_name), case=False, na=False
+        )
+        title_hit = df["title"].apply(
+            lambda t: any(kw in t.lower() for kw in keywords)
+        )
+        keyword_mask |= title_hit & ~already_correct
+
+    mask = low_conf | rule_violates | keyword_mask
     candidates = df[mask].copy()
-    candidates["_reason"] = ""
-    candidates.loc[low_conf & ~rule_violates, "_reason"] = "low_confidence"
-    candidates.loc[~low_conf & rule_violates, "_reason"] = "rule_violation"
-    candidates.loc[low_conf & rule_violates,  "_reason"] = "low_confidence+rule_violation"
+
+    # Build human-readable reason tags (may combine multiple)
+    reasons = []
+    for idx in candidates.index:
+        parts = []
+        if low_conf[idx]:       parts.append("low_confidence")
+        if rule_violates[idx]:  parts.append("rule_violation")
+        if keyword_mask[idx]:   parts.append("keyword_trigger")
+        reasons.append("+".join(parts))
+    candidates["_reason"] = reasons
+
     return candidates
 
 # ── LLM classification ────────────────────────────────────────────────────────
@@ -103,7 +134,7 @@ You will receive a batch of papers as a JSON array. Each entry has:
   - title: paper title
   - nmf_topics: list of topics suggested by an NMF model (primary first; may be wrong)
   - nmf_score: NMF confidence for the primary topic (0–1; low values mean the model was uncertain)
-  - reason: why this paper needs review (low_confidence | rule_violation | both)
+  - reason: why this paper needs review (low_confidence | rule_violation | keyword_trigger | combinations)
 
 For each paper:
 1. Use nmf_topics as a starting hint, but override when needed.
@@ -209,9 +240,14 @@ def main():
     candidates = select_candidates(df, constraints, args.threshold, args.rerun_all)
     print(f"\nCandidates: {len(candidates)} / {len(df)} papers")
     if not args.rerun_all:
-        reason_counts = candidates["_reason"].value_counts()
-        for reason, n in reason_counts.items():
-            print(f"  {reason}: {n}")
+        # Count each reason tag independently (a paper may have multiple)
+        from collections import Counter
+        tag_counts: Counter = Counter()
+        for reason in candidates["_reason"]:
+            for tag in reason.split("+"):
+                tag_counts[tag] += 1
+        for tag, n in sorted(tag_counts.items()):
+            print(f"  {tag}: {n}")
 
     if args.dry_run:
         print("\n── Candidate papers (dry run) ──")

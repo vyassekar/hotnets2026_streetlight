@@ -131,6 +131,9 @@ TOPIC_MERGES = {
     # SDN consolidation
     "SDN / OpenFlow (early)":       "Software-Defined Networking",
     "SDN Programming":               "Software-Defined Networking",
+    # Packet processing consolidation (IP Lookup + Packet Classification → one topic)
+    "Packet Classification":         "Packet Classification and Processing",
+    "IP Lookup":                     "Packet Classification and Processing",
     # keep Network Virtualization separate from SDN (NFV, VMs, slicing)
     # split ML & Scheduling via keyword heuristic below
 }
