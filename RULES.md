@@ -54,8 +54,8 @@ These constraints apply to **all** assigned topics, not just the primary one.
 - `Software-Defined Networking`: not before **2008**
   - Reason: OpenFlow/SDN did not exist before Casado et al. (Ethane, SIGCOMM 2007) and McKeown et al. (OpenFlow, CCR 2008). Pre-2008 papers labelled SDN are almost certainly about protocol software stacks or active networks.
 
-- `Programmable Switches`: not before **2014**
-  - Reason: P4 (Bosshart et al.) was introduced at SIGCOMM 2014. Earlier "programmable" papers refer to active networks or software routers, not P4-style data-plane programmability.
+- `Programmable Switches`: not before **2013**
+  - Reason: The RMT / reconfigurable match-action architecture ("Forwarding Metamorphosis", Bosshart et al., SIGCOMM 2013) is the direct precursor to P4 (SIGCOMM 2014) and defines this topic. Papers before 2013 that mention "programmable" refer to active networks or software routers, not RMT/P4-style data-plane programmability.
 
 - `Datacenter Networking`: not before **2008**
   - Reason: Datacenter networking as a distinct area emerged with Fat-Tree (SIGCOMM 2008) and VL2 (SIGCOMM 2009). Earlier papers on transport protocols or general architecture are not datacenter papers.
@@ -189,9 +189,10 @@ Apply these strictly before falling back to general reasoning. When in doubt, ap
 - `Testing & Verification` = formal methods, model checking, reachability analysis, conformance testing of protocol specifications, data-plane verification (e.g. Header Space Analysis, VeriFlow, Minesweeper, p4v).
 
 ### NOT Programmable Switches
-- Papers about **programmable hardware** or **FPGA-based platforms** from **before 2014** → `Packet Classification and Processing` or `Active Networks`.
+- Papers about **programmable hardware** or **FPGA-based platforms** from **before 2013** → `Packet Classification and Processing` or `Active Networks`.
   - Example: "SwitchBlade: a platform for rapid deployment of network protocols on programmable hardware" (2010) → `Packet Classification and Processing`
-  - Reason: the Programmable Switches topic is anchored to P4 (2014+) and RMT-style reconfigurable match-action pipelines.
+  - Reason: the Programmable Switches topic is anchored to RMT-style reconfigurable match-action pipelines (2013+) and P4 (2014+).
+  - **Exception:** "Forwarding Metamorphosis" (RMT, 2013) IS the anchor for this topic → `Programmable Switches`. The RMT keyword rule takes precedence for this paper.
 
 ### NOT Video Streaming
 - Papers about **metasurface**, **reconfigurable intelligent surface (RIS)**, **over-the-air computing**, **over-the-air AI**, **physical neural network**, **beamforming**, **IRS** → `Mobile, Wireless, and Cellular` (possibly also `AI/ML for Networking`), not Video Streaming.

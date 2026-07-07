@@ -8,21 +8,21 @@ year,title,auto_topics,nmf_score,manual_topic,agent_topics
 1990,A Simple Multiple Access Protocol for Metropolitan Area Networks,Miscellaneous,0.1993,,Link and Physical Layer
 1990,Efficient Use of Workstations for Passive Monitoring of Local Area Networks,Miscellaneous,0.1022,,Measurement & Troubleshooting
 1990,Link Access Blocking in Very Large Multi-Media Networks,Miscellaneous,0.2049,,Link and Physical Layer
-1990,Machnet: A Simple Access Protocol for High Speed or Long Haul Communications,Miscellaneous,0.1582,,Link and Physical Layer
+1990,Machnet: A Simple Access Protocol for High Speed or Long Haul Communications,Miscellaneous,0.1582,,TCP and Congestion Control
 1990,Performance Analysis of FDDI Token Ring Networks: Effect of Parameters and Guidelines for Setting TTRT,Miscellaneous,0.0052,,Link and Physical Layer
 1990,The DARPA Wideband Network Protocol,Miscellaneous,0.0115,,Network Architecture
 1990,Uniform Access to Internet Directory Services,Miscellaneous,0.2248,,Miscellaneous
-1990,A Data Processing Performance Model for the OSI Application Layer Protocols,"Mobile, Wireless, and Cellular",0.0302,,Packet Classification and Processing
+1990,A Data Processing Performance Model for the OSI Application Layer Protocols,"Mobile, Wireless, and Cellular",0.0302,,Miscellaneous
 1990,An Inclusive Session Level Protocol for Distributed Applications,"Mobile, Wireless, and Cellular",0.0103,,Miscellaneous
 1990,Avoiding Name Resolution Loops and Duplications in Group Communications,"Mobile, Wireless, and Cellular",0.0231,,Miscellaneous
 1990,Multiplexing Issues in Communication System Design,"Mobile, Wireless, and Cellular",0.0244,,Link and Physical Layer
-1990,A Stop-and-Go Queueing Framework for Congestion Management,"Mobile, Wireless, and Cellular|Congestion Control",0.2349,,TCP and Congestion Control|Packet Classification and Processing
+1990,A Stop-and-Go Queueing Framework for Congestion Management,"Mobile, Wireless, and Cellular|Congestion Control",0.2349,,TCP and Congestion Control
 1990,Mechanisms for Integrated Voice and Data Conferencing,"Mobile, Wireless, and Cellular|Video Streaming",0.0426,,Miscellaneous
 1990,Fast Connection Establishment in High Speed Networks,Network Virtualization,0.0087,,TCP and Congestion Control
 1990,Dynamic Adaptive Windows for High Speed Data Networks: Theory and Simulations,P2P & Overlay,0.0366,,TCP and Congestion Control
 1990,Pulsa: Non-Blocking Packet Switching with Shift-Register Rings,Packet Classification and Processing,0.1202,,Packet Classification and Processing
 1990,Design of Inter-Administrative Domain Routing Protocols,"Packet Classification and Processing|Routing, BGP, and Routing Security",0.2382,,"Routing, BGP, and Routing Security"
-1990,Virtual Clock: A New Traffic Control Algorithm for Packet Switching Networks,"Packet Classification and Processing|Traffic Engineering|Mobile, Wireless, and Cellular",0.0854,,Packet Classification and Processing|TCP and Congestion Control
+1990,Virtual Clock: A New Traffic Control Algorithm for Packet Switching Networks,"Packet Classification and Processing|Traffic Engineering|Mobile, Wireless, and Cellular",0.0854,,Packet Classification and Processing
 1990,Efficient At-Most-Once Messages Based on Synchronized Clocks,"Routing, BGP, and Routing Security",0.0089,,Miscellaneous
 1990,Topology Distribution Cost vs. Efficient Routing in Large Networks,"Routing, BGP, and Routing Security",0.1123,,"Routing, BGP, and Routing Security"
 1990,Shortest Paths and Loop-Free Routing in Dynamic Networks,"Routing, BGP, and Routing Security|P2P & Overlay",0.1197,,"Routing, BGP, and Routing Security"
@@ -35,7 +35,7 @@ year,title,auto_topics,nmf_score,manual_topic,agent_topics
 1991,Performance Analysis of a Feedback Congestion Control Policy Under Non-Negligible Propagation Delay,Congestion Control,0.1719,,TCP and Congestion Control
 1991,Loss-Load Curves: Support for Rate-Based Congestion Control in High-Speed Datagram Networks,Congestion Control|Load Balancing,0.1421,,TCP and Congestion Control
 1991,Observations on the Dynamics of a Congestion Control Algorithm: The Effects of Two-Way Traffic,Congestion Control|Traffic Engineering,0.1836,,TCP and Congestion Control
-1991,Network Locality at the Scale of Processes,Datacenter Transport,0.0,,Miscellaneous
+1991,Network Locality at the Scale of Processes,Datacenter Transport,0.0,,Measurement & Troubleshooting
 1991,The LAMS-DLC ARQ Protocol,Datacenter Transport,0.0,,Link and Physical Layer
 1991,A Control-Theoretic Approach to Flow Control,Datacenter Transport|Multicast and Anycast|Congestion Control,0.2238,,TCP and Congestion Control
 1991,A High-Performance Host Interface for ATM Networks,Miscellaneous,0.0178,,ATM Networks
@@ -45,9 +45,9 @@ year,title,auto_topics,nmf_score,manual_topic,agent_topics
 1991,Fairisle: An ATM Network for the Local Area,Miscellaneous,0.1318,,ATM Networks
 1991,"GSPN Models of Random, Cyclic, and Optimal 1-Limited Multiserver Multiqueue Systems",Miscellaneous,0.0286,,Miscellaneous
 1991,Nomenclator Descriptive Query Optimization for Large X.500 Environments,Miscellaneous,0.0197,,Miscellaneous
-1991,Queueing Analysis of a Statistical Multiplexer with Multiple Slow Terminals,Miscellaneous,0.0555,,ATM Networks
-1991,Characteristics of Wide-Area TCP/IP Conversations,Miscellaneous|TCP & Multipath|P2P & Overlay,0.3401,,Measurement & Troubleshooting|TCP and Congestion Control
-1991,A Network Architecture Providing Host Migration Transparency,"Mobile, Wireless, and Cellular",0.0182,,"Network Architecture|Mobile, Wireless, and Cellular"
+1991,Queueing Analysis of a Statistical Multiplexer with Multiple Slow Terminals,Miscellaneous,0.0555,,Link and Physical Layer
+1991,Characteristics of Wide-Area TCP/IP Conversations,Miscellaneous|TCP & Multipath|P2P & Overlay,0.3401,,Measurement & Troubleshooting
+1991,A Network Architecture Providing Host Migration Transparency,"Mobile, Wireless, and Cellular",0.0182,,Network Architecture
 1991,Comparison of Rate-Based Service Disciplines,"Mobile, Wireless, and Cellular",0.0185,,Packet Classification and Processing
 1991,Finding Disjoint Paths in Networks,Multicast and Anycast,0.0055,,"Routing, BGP, and Routing Security"
 1991,IP-Based Protocols for Mobile Internetworking,P2P & Overlay|Miscellaneous,0.1777,,"Mobile, Wireless, and Cellular"
@@ -70,7 +70,7 @@ year,title,auto_topics,nmf_score,manual_topic,agent_topics
 1992,Reliability and Scaling Issues in Multicast Communication,"Mobile, Wireless, and Cellular",0.2652,,Multicast and Anycast
 1992,A Language-Based Approach to Protocol Implementation,Multicast and Anycast,0.0229,,Miscellaneous
 1992,An Efficient Communication Protocol for High-Speed Packet-Switched Multichannel Networks,Packet Classification and Processing,0.0976,,Packet Classification and Processing
-1992,Supporting Real-Time Applications in an Integrated Services Packet Network: Architecture and Mechanism,Packet Classification and Processing,0.0686,,Packet Classification and Processing
+1992,Supporting Real-Time Applications in an Integrated Services Packet Network: Architecture and Mechanism,Packet Classification and Processing,0.0686,,Miscellaneous
 1992,Visualizing Packet Traces,Packet Classification and Processing,0.3318,,Measurement & Troubleshooting
 1992,Dynamic Time Windows: Packet Admission control with Feedback,Packet Classification and Processing|Multicast and Anycast|Congestion Control,0.0976,,TCP and Congestion Control
 1992,Scalable Inter-Domain Routing Architecture,"Packet Classification and Processing|Routing, BGP, and Routing Security",0.3395,,"Routing, BGP, and Routing Security"
@@ -121,7 +121,7 @@ year,title,auto_topics,nmf_score,manual_topic,agent_topics
 1994,User-Space Protocols Deliver High Performance to Applications on a Low-Cost Gb/s LAN,Low-Latency Transport,0.0842,,Packet Classification and Processing
 1994,USC: A Universal Stub Compiler,Miscellaneous,0.0189,,Miscellaneous
 1994,Experiences of Building an ATM Switch for the Local Area,Miscellaneous|Datacenter Transport,0.1191,,ATM Networks
-1994,MACAW: A Media Access Protocol for Wireless LAN&apos;s,"Miscellaneous|Mobile, Wireless, and Cellular",0.1805,,"Mobile, Wireless, and Cellular"
+1994,MACAW: A Media Access Protocol for Wireless LAN&apos;s,"Miscellaneous|Mobile, Wireless, and Cellular",0.1805,,Link and Physical Layer
 1994,An Architecture for Wide-Area Multicast Routing,"Miscellaneous|Mobile, Wireless, and Cellular|Routing, BGP, and Routing Security",0.3578,,"Multicast and Anycast|Routing, BGP, and Routing Security"
 1994,Wide-Area Traffic: The Failure of Poisson Modeling,Miscellaneous|Traffic Engineering,0.3882,,Measurement & Troubleshooting
 1994,Asymptotic Resource Consumption in Multicast Reservation Styles,"Mobile, Wireless, and Cellular",0.2213,,Multicast and Anycast
@@ -145,21 +145,21 @@ year,title,auto_topics,nmf_score,manual_topic,agent_topics
 1995,The Conference Control Channel Protocol (CCCP): A Scalable Base for Building Conference Control Applications,Congestion Control|Multicast and Anycast,0.0737,,Multicast and Anycast
 1995,A System for Constructing Configurable High-Level Protocols,Datacenter Transport,0.0,,Miscellaneous
 1995,Performance Analysis of MD5,Datacenter Transport,0.0,,Miscellaneous
-1995,Performance of Checksums and CRCs over Real Data,Datacenter Transport,0.0,,Packet Classification and Processing
+1995,Performance of Checksums and CRCs over Real Data,Datacenter Transport,0.0,,Miscellaneous
 1995,A Mobile User Location Update and Paging Mechanism Under Delay Constraints,Miscellaneous,0.048,,"Mobile, Wireless, and Cellular"
 1995,An Automatic Trace Analysis Tool Generator for Estelle Specifications,Miscellaneous,0.0268,,Testing & Verification
 1995,Floor Acquisition Multiple Access (FAMA) for Packet-Radio Networks,Miscellaneous|Packet Classification and Processing,0.2614,,"Mobile, Wireless, and Cellular|Link and Physical Layer"
 1995,A Reliable Multicast Framework for Light-Weight Sessions and Application Level Framing,"Mobile, Wireless, and Cellular",0.2159,,Multicast and Anycast
 1995,Locating Nearby Copies of Replicated Internet Servers,"Mobile, Wireless, and Cellular",0.0064,,CDN & Web
 1995,Log-Based Receiver-Reliable Multicast for Distributed Interactive Simulation,"Mobile, Wireless, and Cellular",0.2301,,Multicast and Anycast
-1995,Performance Bounds in Communication Networks with Variable-Rate Links,"Mobile, Wireless, and Cellular",0.0215,,Miscellaneous
+1995,Performance Bounds in Communication Networks with Variable-Rate Links,"Mobile, Wireless, and Cellular",0.0215,,Packet Classification and Processing
 1995,Sharing the &quot;Cost&quot; of Multicast Trees: An Axiomatic Analysis,"Mobile, Wireless, and Cellular",0.2026,,Multicast and Anycast
-1995,Two Issues in Reservation Establishment,"Mobile, Wireless, and Cellular",0.0383,,Miscellaneous
+1995,Two Issues in Reservation Establishment,"Mobile, Wireless, and Cellular",0.0383,,TCP and Congestion Control
 1995,Hierarchical Distance-Vector Multicast Routing for the MBone,"Mobile, Wireless, and Cellular|Routing, BGP, and Routing Security",0.2121,,"Multicast and Anycast|Routing, BGP, and Routing Security"
-1995,aItPm: A Strategy for Integrating IP with ATM,P2P & Overlay,0.1729,,ATM Networks
+1995,aItPm: A Strategy for Integrating IP with ATM,P2P & Overlay,0.1729,,"ATM Networks|Routing, BGP, and Routing Security"
 1995,Leave-in-Time: A New Service Discipline for Real-Time Communications in a Packet-Switching Network,Packet Classification and Processing,0.08,,Packet Classification and Processing
 1995,Trading Packet Headers for Packet Processing,Packet Classification and Processing,0.2714,,Packet Classification and Processing
-1995,A Measurement-Based Admission Control Algorithm for Integrated Services Packet Networks,Packet Classification and Processing|Multicast and Anycast|Congestion Control,0.0635,,Packet Classification and Processing|Measurement & Troubleshooting
+1995,A Measurement-Based Admission Control Algorithm for Integrated Services Packet Networks,Packet Classification and Processing|Multicast and Anycast|Congestion Control,0.0635,,TCP and Congestion Control
 1995,Pipelined Memory Shared Buffer for VLSI Switches,"Programmable Switches|Mobile, Wireless, and Cellular",0.1015,,Packet Classification and Processing
 1995,Authentication Protocols for Personal Communication Systems,Software-Defined Networking,0.0106,,"Security & Privacy|Mobile, Wireless, and Cellular"
 1995,"Design, Implementation, and Evaluation of a Software-Based Real-Time Ethernet Protocol",Software-Defined Networking,0.1301,,Link and Physical Layer
@@ -168,8 +168,8 @@ year,title,auto_topics,nmf_score,manual_topic,agent_topics
 1995,Software Support for Outboard Buffering and Checksumming,Software-Defined Networking,0.2699,,Packet Classification and Processing
 1995,Evaluation of TCP Vegas: Emulation and Experiment,TCP & Multipath,0.2429,,TCP and Congestion Control
 1995,Self-Similarity Through High-Variability: Statistical Analysis of Ethernet LAN Traffic at the Source Level,Traffic Engineering,0.0976,,Measurement & Troubleshooting
-1995,RCBR: A Simple and Efficient Service for Multiple Time-Scale Traffic,Traffic Engineering|Miscellaneous,0.1135,,Packet Classification and Processing
-1995,Modeling and Simulation of Self-Similar Variable Bit Rate Compressed Video: A Unified Approach,Video Streaming,0.1221,,Video Streaming|Measurement & Troubleshooting
+1995,RCBR: A Simple and Efficient Service for Multiple Time-Scale Traffic,Traffic Engineering|Miscellaneous,0.1135,,TCP and Congestion Control
+1995,Modeling and Simulation of Self-Similar Variable Bit Rate Compressed Video: A Unified Approach,Video Streaming,0.1221,,Video Streaming
 1995,The Case for Persistent-Connection HTTP,Video Streaming,0.0102,,CDN & Web
 1996,Forward Acknowledgement: Refining TCP Congestion Control,Congestion Control|TCP & Multipath,0.2604,,TCP and Congestion Control
 1996,Improving the Start-Up Behavior of a Congestion Control Scheme for TCP,Congestion Control|TCP & Multipath,0.1864,,TCP and Congestion Control
@@ -186,24 +186,24 @@ year,title,auto_topics,nmf_score,manual_topic,agent_topics
 1996,Receiver-Driven Layered Multicast,"Mobile, Wireless, and Cellular",0.2478,,Multicast and Anycast
 1996,A Comparison of Mechanisms for Improving TCP Performance over Wireless Links,"Mobile, Wireless, and Cellular|TCP & Multipath",0.2,,"TCP and Congestion Control|Mobile, Wireless, and Cellular"
 1996,Generating Efficient Protocol Code from an Abstract Specification,Multicast and Anycast,0.0152,,Miscellaneous
-1996,Measuring the Performance of Communication Middleware on High-Speed Networks,Network Virtualization,0.0101,,Measurement & Troubleshooting
+1996,Measuring the Performance of Communication Middleware on High-Speed Networks,Network Virtualization,0.0101,,Miscellaneous
 1996,Hierarchical Packet Fair Queueing Algorithms,Packet Classification and Processing,0.1145,,Packet Classification and Processing
 1996,Efficient Support of Delay and Rate Guarantees in an Internet,"Routing, BGP, and Routing Security",0.0264,,Packet Classification and Processing
 1996,End-to-end Routing Behavior in the Internet,"Routing, BGP, and Routing Security",0.1204,,"Routing, BGP, and Routing Security|Measurement & Troubleshooting"
 1996,Simulation Study of the Capacity Effects of Dispersity Routing for Fault Tolerant Realtime Channels,"Routing, BGP, and Routing Security",0.0957,,"Routing, BGP, and Routing Security"
-1996,Speeding up Protocols for Small Messages,"Routing, BGP, and Routing Security",0.0078,,Packet Classification and Processing
+1996,Speeding up Protocols for Small Messages,"Routing, BGP, and Routing Security",0.0078,,Miscellaneous
 1996,"Multicasting Protocols for High-Speed, Wormhole-Routing Local Area Networks","Routing, BGP, and Routing Security|Miscellaneous",0.0976,,Multicast and Anycast
 1996,Start-Time Fair Queueing: A Scheduling Algorithm for Integrated Services Packet Switching Networks,"Routing, BGP, and Routing Security|Packet Classification and Processing",0.0786,,Packet Classification and Processing
-1996,Routing High-Bandwidth Traffic in Max-Min Fair Share Networks,"Routing, BGP, and Routing Security|Traffic Engineering",0.1006,,"Routing, BGP, and Routing Security"
+1996,Routing High-Bandwidth Traffic in Max-Min Fair Share Networks,"Routing, BGP, and Routing Security|Traffic Engineering",0.1006,,"Routing, BGP, and Routing Security|TCP and Congestion Control"
 1996,"DPF: Fast, Flexible Message Demultiplexing Using Dynamic Code Generation",Software-Defined Networking|P2P & Overlay,0.0744,,Packet Classification and Processing
 1996,On the Relevance of Long-Range Dependence in Network Traffic,Traffic Engineering,0.103,,Measurement & Troubleshooting
-1996,The Importance of Long-Range Dependence of VBR Video Traffic in ATM Traffic Engineering: Myths and Realities,Traffic Engineering|Video Streaming,0.2058,,ATM Networks|Measurement & Troubleshooting
+1996,The Importance of Long-Range Dependence of VBR Video Traffic in ATM Traffic Engineering: Myths and Realities,Traffic Engineering|Video Streaming,0.2058,,Measurement & Troubleshooting|ATM Networks
 1997,Dynamics of Random Early Detection,AI/ML for Networking|TCP & Multipath|Miscellaneous,0.0639,,TCP and Congestion Control
 1997,Fast Restoration of Real-Time Communication Service from Component Failures in Multi-Hop Networks,Datacenter Transport,0.012,,"Routing, BGP, and Routing Security"
 1997,A Flow-Based Approach to Datagram Security,Datacenter Transport|Miscellaneous,0.1787,,Security & Privacy
 1997,Effective Bandwidths for a Class of Non Markovian Fluid Sources,Miscellaneous,0.0307,,Miscellaneous
-1997,Trace-Based Mobile Network Emulation,Miscellaneous,0.0618,,"Mobile, Wireless, and Cellular"
-1997,Iolus: A Framework for Scalable Secure Multicasting,Miscellaneous|Network Virtualization,0.0425,,Multicast and Anycast|Security & Privacy
+1997,Trace-Based Mobile Network Emulation,Miscellaneous,0.0618,,"Mobile, Wireless, and Cellular|Measurement & Troubleshooting"
+1997,Iolus: A Framework for Scalable Secure Multicasting,Miscellaneous|Network Virtualization,0.0425,,Security & Privacy|Multicast and Anycast
 1997,Active Bridging,"Mobile, Wireless, and Cellular",0.0736,,Active Networks
 1997,Parity-Based Loss Recovery for Reliable Multicast Transmission,"Mobile, Wireless, and Cellular",0.2087,,Multicast and Anycast
 1997,Solutions to Hidden Terminal Problems in Wireless Networks,"Mobile, Wireless, and Cellular",0.2888,,"Mobile, Wireless, and Cellular"
@@ -219,9 +219,9 @@ year,title,auto_topics,nmf_score,manual_topic,agent_topics
 1997,"A Hierarchical Fair Service Curve Algorithm for Link-Sharing, Real-Time and Priority Services","Routing, BGP, and Routing Security",0.0263,,Packet Classification and Processing
 1997,Internet Routing Instability,"Routing, BGP, and Routing Security",0.1998,,"Routing, BGP, and Routing Security"
 1997,Small Forwarding Tables for Fast Routing Lookups,"Routing, BGP, and Routing Security",0.1176,,"Routing, BGP, and Routing Security|Packet Classification and Processing"
-1997,Automated Packet Trace Analysis of TCP Implementations,TCP & Multipath|Packet Classification and Processing,0.1479,,TCP and Congestion Control|Testing & Verification
+1997,Automated Packet Trace Analysis of TCP Implementations,TCP & Multipath|Packet Classification and Processing,0.1479,,TCP and Congestion Control|Measurement & Troubleshooting
 1997,"Network Performance Effects of HTTP/1.1, CSS1, and PNG",Video Streaming,0.0108,,CDN & Web
-1997,Skyscraper Broadcasting: A New Broadcasting Scheme for Metropolitan Video-on-Demand Systems,Video Streaming,0.1575,,Video Streaming|Multicast and Anycast
+1997,Skyscraper Broadcasting: A New Broadcasting Scheme for Metropolitan Video-on-Demand Systems,Video Streaming,0.1575,,Video Streaming
 1998,Best-Effort versus Reservations: A Simple Comparative Analysis,Datacenter Transport,0.018,,TCP and Congestion Control
 1998,Scoped Hybrid Automatic Repeat reQuest with Forward Error Correction (SHARQFEC),Miscellaneous,0.0302,,Link and Physical Layer
 1998,Summary Cache: A Scalable Wide-Area Web Cache Sharing Protocol,Miscellaneous,0.2964,,CDN & Web
@@ -232,10 +232,10 @@ year,title,auto_topics,nmf_score,manual_topic,agent_topics
 1998,QoSMIC: Quality of Service Sensitive Multicast Internet Protocol,"Mobile, Wireless, and Cellular",0.1904,,Multicast and Anycast
 1998,Scalable QoS Provision Through Buffer Management,"Mobile, Wireless, and Cellular",0.2609,,Packet Classification and Processing
 1998,Session Directories and Scalable Internet Multicast Address Allocation,"Mobile, Wireless, and Cellular",0.198,,Multicast and Anycast
-1998,Achieving Bounded Fairness for Multicast and TCP Traffic in the Internet,"Mobile, Wireless, and Cellular|TCP & Multipath|Traffic Engineering",0.2014,,TCP and Congestion Control|Multicast and Anycast
+1998,Achieving Bounded Fairness for Multicast and TCP Traffic in the Internet,"Mobile, Wireless, and Cellular|TCP & Multipath|Traffic Engineering",0.2014,,Multicast and Anycast|TCP and Congestion Control
 1998,Predictive and Adaptive Bandwidth Reservation for Hand-Offs in QoS-Sensitive Cellular Networks,Multicast and Anycast,0.0392,,"Mobile, Wireless, and Cellular"
 1998,An Extensible Probe Architecture for Network Protocol Performance Measurement,Packet Classification and Processing,0.0168,,Measurement & Troubleshooting
-1998,Core-Stateless Fair Queueing: Achieving Approximately Fair Bandwidth Allocations in High Speed Networks,Packet Classification and Processing,0.0204,,TCP and Congestion Control|Packet Classification and Processing
+1998,Core-Stateless Fair Queueing: Achieving Approximately Fair Bandwidth Allocations in High Speed Networks,Packet Classification and Processing,0.0204,,Packet Classification and Processing
 1998,The MASC/BGMP Architecture for Inter-Domain Multicast Routing,"Packet Classification and Processing|Mobile, Wireless, and Cellular|Routing, BGP, and Routing Security",0.2735,,"Multicast and Anycast|Routing, BGP, and Routing Security"
 1998,High-Speed Policy-Based Packet Forwarding Using Efficient Multi-Dimensional Range Matching,Packet Classification and Processing|Software-Defined Networking,0.0769,,Packet Classification and Processing
 1998,Quality of Service Based Routing: A Performance Perspective,"Routing, BGP, and Routing Security",0.105,,"Routing, BGP, and Routing Security"
@@ -253,7 +253,7 @@ year,title,auto_topics,nmf_score,manual_topic,agent_topics
 1999,BPF+: Exploiting Global Data-Flow Optimization in a Generalized Packet Filter Architecture,Datacenter Transport|Packet Classification and Processing,0.1653,,Packet Classification and Processing
 1999,An Analysis of BGP Convergence Properties,Miscellaneous,0.2323,,"Routing, BGP, and Routing Security"
 1999,On Power-law Relationships of the Internet Topology,Miscellaneous,0.0161,,Measurement & Troubleshooting
-1999,A Flexible Model for Resource Management in Virtual Private Networks,"Mobile, Wireless, and Cellular",0.2971,,"Routing, BGP, and Routing Security"
+1999,A Flexible Model for Resource Management in Virtual Private Networks,"Mobile, Wireless, and Cellular",0.2971,,Miscellaneous
 1999,"A Model, Analysis, and Protocol Framework for Soft State-Based Communication","Mobile, Wireless, and Cellular",0.0197,,Network Architecture
 1999,Scaling of Multicast Trees: Comments on the Chuang-Sirbu Scaling Law,"Mobile, Wireless, and Cellular",0.2684,,Multicast and Anycast
 1999,The Impact of Multicast Layering on Network Fairness,"Mobile, Wireless, and Cellular",0.2855,,Multicast and Anycast|TCP and Congestion Control
@@ -277,19 +277,19 @@ year,title,auto_topics,nmf_score,manual_topic,agent_topics
 2000,Equation-based congestion control for unicast applications,Congestion Control,0.2011,,TCP and Congestion Control
 2000,SmartBridge: A scalable bridge architecture,Datacenter Transport,0.0,,"Routing, BGP, and Routing Security"
 2000,On the proagation of long-range dependence in the internet,Miscellaneous,0.0224,,Measurement & Troubleshooting
-2000,Fault isolation in multicast trees,"Mobile, Wireless, and Cellular",0.2968,,Multicast and Anycast|Measurement & Troubleshooting
+2000,Fault isolation in multicast trees,"Mobile, Wireless, and Cellular",0.2968,,Measurement & Troubleshooting|Multicast and Anycast
 2000,Memory-efficient state lookups with fast updates,"Mobile, Wireless, and Cellular",0.0201,,Packet Classification and Processing
 2000,pgmcc: a TCP-friendly single-rate multicast,"Mobile, Wireless, and Cellular|TCP & Multipath",0.2197,,Multicast and Anycast|TCP and Congestion Control
-2000,Decoupling QoS control from core routers: A novel bandwidth broker architecture for scalable support of guaranteed services,Multicast and Anycast|Congestion Control,0.0477,,"TCP and Congestion Control|Routing, BGP, and Routing Security"
+2000,Decoupling QoS control from core routers: A novel bandwidth broker architecture for scalable support of guaranteed services,Multicast and Anycast|Congestion Control,0.0477,,"Routing, BGP, and Routing Security|TCP and Congestion Control"
 2000,Endpoint admission control: Architectural issues and performance,Multicast and Anycast|Congestion Control,0.0876,,TCP and Congestion Control
 2000,A framework for scalable global IP-anycast (GIA),P2P & Overlay,0.1334,,"Multicast and Anycast|Routing, BGP, and Routing Security"
 2000,Practical network support for IP traceback,P2P & Overlay,0.1335,,Security & Privacy
-2000,Deriving traffic demands for operational IP networks: methodology and experience,P2P & Overlay|Traffic Engineering,0.1139,,"Measurement & Troubleshooting|Routing, BGP, and Routing Security"
+2000,Deriving traffic demands for operational IP networks: methodology and experience,P2P & Overlay|Traffic Engineering,0.1139,,Measurement & Troubleshooting
 2000,Packet Types: Abstract specifications of network protocol messages,Packet Classification and Processing,0.0985,,Packet Classification and Processing
 2000,Measuring link bandwidths using a deterministic model of packet delay,Packet Classification and Processing|Software-Defined Networking,0.1105,,Measurement & Troubleshooting
 2000,Delayed internet routing convergence,"Routing, BGP, and Routing Security",0.1286,,"Routing, BGP, and Routing Security"
 2000,FIRE: Flexible intra-AS routing environment,"Routing, BGP, and Routing Security",0.1545,,"Routing, BGP, and Routing Security"
-2000,Routability stability in congested networks: experimentation and analysis,"Routing, BGP, and Routing Security",0.0054,,"Routing, BGP, and Routing Security|TCP and Congestion Control"
+2000,Routability stability in congested networks: experimentation and analysis,"Routing, BGP, and Routing Security",0.0054,,"Routing, BGP, and Routing Security"
 2000,Fluid-based analysis of a network of AQM routers supporting TCP flows with an application to RED,TCP & Multipath,0.1429,,TCP and Congestion Control
 2000,TCP is max-plus linear: and what tells us on its throughput,TCP & Multipath,0.288,,TCP and Congestion Control
 2000,When the CRC and TCP checksum disagree,TCP & Multipath,0.4968,,TCP and Congestion Control|Packet Classification and Processing
@@ -306,7 +306,7 @@ year,title,auto_topics,nmf_score,manual_topic,agent_topics
 2001,Fair queuing for aggregated multiple links,Miscellaneous,0.0488,,Packet Classification and Processing
 2001,IPNL: A NAT-extended internet architecture,Miscellaneous,0.0046,Network Architecture,Network Architecture
 2001,Topology discovery for large ethernet networks,Miscellaneous,0.0125,,Measurement & Troubleshooting
-2001,Algorithms for provisioning virtual private networks in the hose model,"Mobile, Wireless, and Cellular",0.1265,,"Routing, BGP, and Routing Security"
+2001,Algorithms for provisioning virtual private networks in the hose model,"Mobile, Wireless, and Cellular",0.1265,,Network Virtualization
 2001,Analysis and design of an adaptive virtual queue (AVQ) algorithm for active queue management,"Mobile, Wireless, and Cellular",0.2664,,TCP and Congestion Control
 2001,Reliable group rekeying: a performance analysis,"Mobile, Wireless, and Cellular",0.0426,,Security & Privacy
 2001,Hop by hop multicast routing protocol,"Mobile, Wireless, and Cellular|Routing, BGP, and Routing Security",0.1781,,"Multicast and Anycast|Routing, BGP, and Routing Security"
@@ -317,11 +317,11 @@ year,title,auto_topics,nmf_score,manual_topic,agent_topics
 2001,Scalable packet classification,Packet Classification and Processing,0.3476,,Packet Classification and Processing
 2001,Scalable on-demand media streaming with packet loss recovery,Packet Classification and Processing|Video Streaming,0.0883,,Video Streaming
 2001,Stability issues in OSPF routing,"Routing, BGP, and Routing Security",0.1405,,"Routing, BGP, and Routing Security"
-2001,Enabling conferencing applications on the internet using an overlay muilticast architecture,Software-Defined Networking,0.0848,,Multicast and Anycast|P2P & Overlay
+2001,Enabling conferencing applications on the internet using an overlay muilticast architecture,Software-Defined Networking,0.0848,,P2P & Overlay|Multicast and Anycast
 2001,An investigation of geographic mapping techniques for internet hosts,TCP & Multipath,0.0122,,Measurement & Troubleshooting
 2001,On inferring TCP behavior,TCP & Multipath,0.2718,,TCP and Congestion Control|Measurement & Troubleshooting
 2001,On the impact of policing and rate guarantees in DiffServ networks: a video streaming application perspective,Video Streaming,0.248,,Video Streaming|TCP and Congestion Control
-2002,Informed content delivery across adaptive overlay networks,CDN & Web,0.1805,,CDN & Web|P2P & Overlay
+2002,Informed content delivery across adaptive overlay networks,CDN & Web,0.1805,,P2P & Overlay|CDN & Web
 2002,Internet indirection infrastructure,CDN & Web,0.0157,,Network Architecture
 2002,Congestion control for high bandwidth-delay product networks,Congestion Control,0.1936,,TCP and Congestion Control
 2002,On the long-run behavior of equation-based rate control,Congestion Control|Multicast and Anycast,0.0603,,TCP and Congestion Control
@@ -336,9 +336,9 @@ year,title,auto_topics,nmf_score,manual_topic,agent_topics
 2002,Routers with a single stage of buffering,"Mobile, Wireless, and Cellular",0.0302,,Packet Classification and Processing
 2002,Scalable application layer multicast,"Mobile, Wireless, and Cellular",0.2792,,Multicast and Anycast
 2002,Wave and equation based rate control using multicast round trip time,"Mobile, Wireless, and Cellular|Software-Defined Networking|Congestion Control",0.1504,,TCP and Congestion Control|Multicast and Anycast
-2002,Measuring ISP topologies with rocketfuel,Network Virtualization,0.0198,,"Measurement & Troubleshooting|Routing, BGP, and Routing Security"
+2002,Measuring ISP topologies with rocketfuel,Network Virtualization,0.0198,,Measurement & Troubleshooting
 2002,Replication strategies in unstructured peer-to-peer networks,Network Virtualization,0.552,,P2P & Overlay
-2002,SOS: secure overlay services,Network Virtualization|Miscellaneous,0.0675,,P2P & Overlay|Security & Privacy
+2002,SOS: secure overlay services,Network Virtualization|Miscellaneous,0.0675,,Security & Privacy|P2P & Overlay
 2002,Route flap damping exacerbates internet routing convergence,"Routing, BGP, and Routing Security|Miscellaneous",0.1315,,"Routing, BGP, and Routing Security"
 2002,On fundamental tradeoffs between delay bounds and computational complexity in packet scheduling algorithms,"Routing, BGP, and Routing Security|Packet Classification and Processing",0.1261,,Packet Classification and Processing
 2002,An end-to-end approach to globally scalable network storage,Software-Defined Networking,0.0093,,Miscellaneous
@@ -350,8 +350,8 @@ year,title,auto_topics,nmf_score,manual_topic,agent_topics
 2003,Robustness to inflated subscription in multicast congestion control,"Congestion Control|Mobile, Wireless, and Cellular",0.2587,,TCP and Congestion Control|Multicast and Anycast
 2003,Estimating flow distributions from sampled flow statistics,Datacenter Transport,0.3814,,Measurement & Troubleshooting
 2003,Greening of the internet,Datacenter Transport,0.0,,Miscellaneous
-2003,Towards an accurate AS-level traceroute tool,Datacenter Transport,0.0138,,"Measurement & Troubleshooting|Routing, BGP, and Routing Security"
-2003,Quantum cryptography in practice,Miscellaneous,0.0272,,Security & Privacy|Quantum Networks
+2003,Towards an accurate AS-level traceroute tool,Datacenter Transport,0.0138,,Measurement & Troubleshooting
+2003,Quantum cryptography in practice,Miscellaneous,0.0272,,Security & Privacy
 2003,A comparison of hard-state and soft-state signaling protocols,"Mobile, Wireless, and Cellular",0.0341,,Miscellaneous
 2003,Design of a robust active queue management algorithm based on feedback compensation,"Mobile, Wireless, and Cellular",0.2293,,TCP and Congestion Control
 2003,The effects of active queue management on web performance,"Mobile, Wireless, and Cellular",0.2457,,TCP and Congestion Control|CDN & Web
@@ -364,15 +364,15 @@ year,title,auto_topics,nmf_score,manual_topic,agent_topics
 2003,Making intra-domain routing robust to changing and uncertain traffic demands: understanding fundamental tradeoffs,"Packet Classification and Processing|Routing, BGP, and Routing Security|Traffic Engineering",0.1392,,"Routing, BGP, and Routing Security"
 2003,Packet classification using multidimensional cutting,Packet Classification and Processing|Software-Defined Networking,0.349,,Packet Classification and Processing
 2003,A delay-tolerant network architecture for challenged internets,"Routing, BGP, and Routing Security",0.02,,Network Architecture
-2003,A measurement-based analysis of multihoming,"Routing, BGP, and Routing Security",0.0028,,"Routing, BGP, and Routing Security|Measurement & Troubleshooting"
+2003,A measurement-based analysis of multihoming,"Routing, BGP, and Routing Security",0.0028,,"Measurement & Troubleshooting|Routing, BGP, and Routing Security"
 2003,A routing underlay for overlay networks,"Routing, BGP, and Routing Security",0.1613,,"Routing, BGP, and Routing Security|P2P & Overlay"
 2003,On selfish routing in internet-like environments,"Routing, BGP, and Routing Security",0.1585,,"Routing, BGP, and Routing Security"
-2003,The impact of DHT routing geometry on resilience and proximity,"Routing, BGP, and Routing Security",0.1471,,"P2P & Overlay|Routing, BGP, and Routing Security"
+2003,The impact of DHT routing geometry on resilience and proximity,"Routing, BGP, and Routing Security",0.1471,,P2P & Overlay
 2003,The impact of address allocation and routing on the structure and implementation of routing tables,"Routing, BGP, and Routing Security",0.2064,,"Routing, BGP, and Routing Security"
 2003,Routing using potentials: a dynamic traffic-aware routing algorithm,"Routing, BGP, and Routing Security|Traffic Engineering|Software-Defined Networking",0.2291,,"Routing, BGP, and Routing Security"
 2003,A framework for classifying denial of service attacks,Software-Defined Networking,0.0218,,Security & Privacy
 2003,Design principles of policy languages for path vector protocols,Software-Defined Networking,0.1624,,"Routing, BGP, and Routing Security"
-2003,Longest prefix matching using bloom filters,Software-Defined Networking,0.0916,,"Packet Classification and Processing|Routing, BGP, and Routing Security"
+2003,Longest prefix matching using bloom filters,Software-Defined Networking,0.0916,,Packet Classification and Processing
 2003,The causes of path inflation,Software-Defined Networking,0.3938,,"Routing, BGP, and Routing Security|Measurement & Troubleshooting"
 2003,Scaling internet routers using optics,"Software-Defined Networking|Mobile, Wireless, and Cellular",0.0957,,Optical Networks|Packet Classification and Processing
 2003,Network routing with path vector protocols: theory and applications,"Software-Defined Networking|Routing, BGP, and Routing Security",0.1473,,"Routing, BGP, and Routing Security"
@@ -384,14 +384,14 @@ year,title,auto_topics,nmf_score,manual_topic,agent_topics
 2004,Delayed stability and performance of distributed congestion control,Congestion Control,0.2194,,TCP and Congestion Control
 2004,An algebraic approach to practical and scalable overlay network monitoring,Datacenter Transport,0.0217,,P2P & Overlay|Measurement & Troubleshooting
 2004,CapProbe: a simple and accurate capacity estimation technique,Datacenter Transport,0.023,,Measurement & Troubleshooting
-2004,Network sensitivity to hot-potato disruptions,Datacenter Transport,0.0,,"Routing, BGP, and Routing Security|Measurement & Troubleshooting"
+2004,Network sensitivity to hot-potato disruptions,Datacenter Transport,0.0,,"Routing, BGP, and Routing Security"
 2004,A first-principles approach to understanding the internet&apos;s router-level topology,Miscellaneous,0.0905,,Measurement & Troubleshooting|Network Architecture
 2004,Shield: vulnerability-driven network filters for preventing known vulnerability exploits,Miscellaneous,0.0171,,Security & Privacy
 2004,SPV: secure path vector routing for securing BGP,"Miscellaneous|Software-Defined Networking|Routing, BGP, and Routing Security",0.1986,,"Routing, BGP, and Routing Security|Security & Privacy"
 2004,Diagnosing network-wide traffic anomalies,Miscellaneous|Traffic Engineering,0.1422,,Measurement & Troubleshooting
 2004,A layered naming architecture for the internet,"Mobile, Wireless, and Cellular",0.0236,Network Architecture,Network Architecture
 2004,A scalable distributed information management system,"Mobile, Wireless, and Cellular",0.2566,,P2P & Overlay
-2004,Link-level measurements from an 802.11b mesh network,"Mobile, Wireless, and Cellular",0.0222,,"Mobile, Wireless, and Cellular"
+2004,Link-level measurements from an 802.11b mesh network,"Mobile, Wireless, and Cellular",0.0222,,"Mobile, Wireless, and Cellular|Measurement & Troubleshooting"
 2004,"Locating internet bottlenecks: algorithms, measurements, and implications","Mobile, Wireless, and Cellular",0.016,,Measurement & Troubleshooting
 2004,Work-conserving distributed schedulers for Terabit routers,"Mobile, Wireless, and Cellular",0.0116,,Packet Classification and Processing
 2004,Impact of configuration errors on DNS robustness,"Mobile, Wireless, and Cellular|Miscellaneous|Multicast and Anycast",0.0391,,Measurement & Troubleshooting
@@ -411,7 +411,7 @@ year,title,auto_topics,nmf_score,manual_topic,agent_topics
 2004,Turning the postal system into a generic digital communication mechanism,Software-Defined Networking,0.0064,,Network Architecture
 2004,Mercury: supporting scalable multi-attribute range queries,Video Streaming,0.0128,,P2P & Overlay
 2004,Optimizing cost and performance for multihoming,Video Streaming,0.0334,,"Routing, BGP, and Routing Security"
-2004,The feasibility of supporting large-scale live streaming applications with dynamic application end-points,Video Streaming,0.0886,,Video Streaming|P2P & Overlay
+2004,The feasibility of supporting large-scale live streaming applications with dynamic application end-points,Video Streaming,0.0886,,P2P & Overlay|Video Streaming
 2005,A DoS-limiting network architecture,Cloud & RDMA,0.0077,,Security & Privacy|Network Architecture
 2005,Limitations of equation-based congestion control,Congestion Control,0.2124,,TCP and Congestion Control
 2005,The power of explicit congestion notification,Congestion Control,0.1451,,TCP and Congestion Control
@@ -437,8 +437,8 @@ year,title,auto_topics,nmf_score,manual_topic,agent_topics
 2005,"Rigorous specification and conformance testing techniques for network protocols, as applied to TCP, UDP, and sockets",TCP & Multipath,0.1604,Testing & Verification,Testing & Verification
 2005,Profiling internet backbone traffic: behavior models and applications,Traffic Engineering,0.0988,,Measurement & Troubleshooting
 2005,Walking the tightrope: responsive yet stable traffic engineering,Traffic Engineering,0.2275,,"Routing, BGP, and Routing Security"
-2005,BLINC: multilevel traffic classification in the dark,Traffic Engineering|Packet Classification and Processing,0.1609,,Measurement & Troubleshooting|Packet Classification and Processing
-2005,Mining anomalies using traffic feature distributions,Traffic Engineering|Software-Defined Networking,0.1136,,Measurement & Troubleshooting
+2005,BLINC: multilevel traffic classification in the dark,Traffic Engineering|Packet Classification and Processing,0.1609,,Measurement & Troubleshooting
+2005,Mining anomalies using traffic feature distributions,Traffic Engineering|Software-Defined Networking,0.1136,,Measurement & Troubleshooting|Security & Privacy
 2005,One more bit is enough,Video Streaming,0.0135,,TCP and Congestion Control
 2006,Algorithms to accelerate multiple regular expressions matching for deep packet inspection,AI/ML for Networking|Packet Classification and Processing,0.1206,,Packet Classification and Processing
 2006,Jigsaw: solving the puzzle of enterprise 802.11 analysis,Cloud & RDMA,0.0119,,"Mobile, Wireless, and Cellular|Measurement & Troubleshooting"
@@ -494,7 +494,7 @@ year,title,auto_topics,nmf_score,manual_topic,agent_topics
 2007,Emulating AQM from end hosts,"Mobile, Wireless, and Cellular",0.0161,,TCP and Congestion Control
 2007,Lottery trees: motivational deployment of networked systems,"Mobile, Wireless, and Cellular|Miscellaneous",0.0672,,Miscellaneous
 2007,PPR: partial packet recovery for wireless networks,"Mobile, Wireless, and Cellular|Packet Classification and Processing",0.1851,,"Mobile, Wireless, and Cellular"
-2007,Trading structure for randomness in wireless opportunistic routing,"Mobile, Wireless, and Cellular|Routing, BGP, and Routing Security",0.2229,,"Mobile, Wireless, and Cellular"
+2007,Trading structure for randomness in wireless opportunistic routing,"Mobile, Wireless, and Cellular|Routing, BGP, and Routing Security",0.2229,,"Mobile, Wireless, and Cellular|Routing, BGP, and Routing Security"
 2007,Ethane: taking control of the enterprise,Multicast and Anycast|Congestion Control,0.087,Software-Defined Networking,Network Architecture
 2007,"Bubblestorm: resilient, probabilistic, and exhaustive peer-to-peer search",Network Virtualization,0.4596,,P2P & Overlay
 2007,"Supercharging planetlab: a high performance, multi-application, overlay network platform",Network Virtualization,0.0155,,P2P & Overlay
@@ -505,22 +505,22 @@ year,title,auto_topics,nmf_score,manual_topic,agent_topics
 2007,ProgME: towards programmable network measurement,Programmable Switches,0.1176,,Measurement & Troubleshooting
 2007,Reconciling performance and programmability in networking systems,Programmable Switches,0.0136,,Packet Classification and Processing
 2007,In search for an appropriate granularity to model routing policies,"Routing, BGP, and Routing Security",0.1492,,"Routing, BGP, and Routing Security"
-2007,DTN routing as a resource allocation problem,"Routing, BGP, and Routing Security|Mobile, Wireless, and Cellular",0.1292,,"Routing, BGP, and Routing Security|Mobile, Wireless, and Cellular"
+2007,DTN routing as a resource allocation problem,"Routing, BGP, and Routing Security|Mobile, Wireless, and Cellular",0.1292,,"Routing, BGP, and Routing Security|Network Architecture"
 2007,Achieving convergence-free routing using failure-carrying packets,"Routing, BGP, and Routing Security|Software-Defined Networking",0.1116,,"Routing, BGP, and Routing Security"
 2007,Etherfuse: an ethernet watchdog,Software-Defined Networking,0.0056,,Measurement & Troubleshooting
 2007,Portcullis: protecting connection setup from denial-of-capability attacks,Software-Defined Networking,0.0276,,Security & Privacy
 2007,Reliability as an interdomain service,Software-Defined Networking,0.0303,,"Routing, BGP, and Routing Security"
 2007,Orbis: rescaling degree correlations to generate annotated internet topologies,Traffic Engineering,0.0092,,Measurement & Troubleshooting
 2007,Revealing skype traffic: when randomness plays with you,Traffic Engineering,0.1892,,Measurement & Troubleshooting
-2007,Can internet video-on-demand be profitable?,Video Streaming,0.2418,,Video Streaming
+2007,Can internet video-on-demand be profitable?,Video Streaming,0.2418,,Video Streaming|P2P & Overlay
 2008,Learning to share: narrowband-friendly wideband networks,AI/ML for Networking,0.181,,"Mobile, Wireless, and Cellular"
 2008,What&apos;s going on?: learning communication rules in edge networks,AI/ML for Networking,0.2187,,Measurement & Troubleshooting
 2008,Deflating the big bang: fast and scalable deep packet inspection with extended finite automata,AI/ML for Networking|Packet Classification and Processing,0.1088,,Packet Classification and Processing
 2008,Satellitelab: adding heterogeneity to planetary-scale network testbeds,CDN & Web,0.0038,,Miscellaneous
-2008,Network exception handlers: host-network control in enterprise networks,Congestion Control|Multicast and Anycast,0.0538,Software-Defined Networking,"Routing, BGP, and Routing Security|Software-Defined Networking"
+2008,Network exception handlers: host-network control in enterprise networks,Congestion Control|Multicast and Anycast,0.0538,Software-Defined Networking,Miscellaneous
 2008,Accountable internet protocol (aip),Datacenter Transport,0.0,Network Architecture|Security & Privacy,Network Architecture|Security & Privacy
 2008,Discarte: a disjunctive internet cartographer,Datacenter Transport,0.0,,Measurement & Troubleshooting
-2008,Spamming botnets: signatures and characteristics,Datacenter Transport,0.0235,,Security & Privacy
+2008,Spamming botnets: signatures and characteristics,Datacenter Transport,0.0235,,Security & Privacy|Measurement & Troubleshooting
 2008,Enriching network security analysis with time travel,Miscellaneous,0.1181,,Security & Privacy|Measurement & Troubleshooting
 2008,Interactive wifi connectivity for moving vehicles,Miscellaneous,0.1354,,"Mobile, Wireless, and Cellular"
 2008,Modeling the internet is fun!: but can you make a living?,Miscellaneous,0.0356,,Miscellaneous
@@ -528,14 +528,14 @@ year,title,auto_topics,nmf_score,manual_topic,agent_topics
 2008,P4p: provider portal for applications,Miscellaneous,0.0202,,"P2P & Overlay|Routing, BGP, and Routing Security"
 2008,Rd network services: differentiation through performance incentives,Miscellaneous,0.015,,Miscellaneous
 2008,Unconstrained endpoint profiling (googling the internet),Miscellaneous,0.013,,Measurement & Troubleshooting|Security & Privacy
-2008,Answering what-if deployment and configuration questions with wise,"Miscellaneous|Mobile, Wireless, and Cellular",0.0631,,Testing & Verification
-2008,Rationality and traffic attraction: incentives for honest path announcements in bgp,Miscellaneous|Software-Defined Networking|Traffic Engineering,0.2216,,"Routing, BGP, and Routing Security"
+2008,Answering what-if deployment and configuration questions with wise,"Miscellaneous|Mobile, Wireless, and Cellular",0.0631,,Measurement & Troubleshooting
+2008,Rationality and traffic attraction: incentives for honest path announcements in bgp,Miscellaneous|Software-Defined Networking|Traffic Engineering,0.2216,,"Routing, BGP, and Routing Security|Security & Privacy"
 2008,A case for adapting channel width in wireless networks,"Mobile, Wireless, and Cellular",0.2119,,"Mobile, Wireless, and Cellular"
 2008,A policy-aware switching layer for data centers,"Mobile, Wireless, and Cellular",0.0333,,Datacenter Networking
 2008,"Challenges, design and analysis of a large-scale p2p-vod system","Mobile, Wireless, and Cellular",0.0102,,P2P & Overlay|Video Streaming
 2008,Dcell: a scalable and fault-tolerant network structure for data centers,"Mobile, Wireless, and Cellular",0.0242,,Datacenter Networking
 2008,Predictable performance optimization for wireless networks,"Mobile, Wireless, and Cellular",0.2036,,"Mobile, Wireless, and Cellular"
-2008,Shadow configuration as a network management primitive,"Mobile, Wireless, and Cellular",0.2417,,Measurement & Troubleshooting
+2008,Shadow configuration as a network management primitive,"Mobile, Wireless, and Cellular",0.2417,,Miscellaneous
 2008,Symbol-level network coding for wireless mesh networks,"Mobile, Wireless, and Cellular",0.1525,,"Mobile, Wireless, and Cellular"
 2008,To filter or to authorize: network-layer DoS defense against multimillion-node botnets,"Mobile, Wireless, and Cellular",0.0308,,Security & Privacy
 2008,Virtual routers on the move: live router migration as a network-management primitive,"Mobile, Wireless, and Cellular",0.2419,,Network Virtualization
@@ -555,7 +555,7 @@ year,title,auto_topics,nmf_score,manual_topic,agent_topics
 2009,Cutting the electric bill for internet-scale systems,Datacenter Transport,0.0,,Miscellaneous
 2009,Every microsecond counts: tracking fine-grain latencies with a lossy difference aggregator,Datacenter Transport,0.0775,,Measurement & Troubleshooting
 2009,The internet of ideas,Datacenter Transport,0.0,,Network Architecture
-2009,Safe and effective fine-grained TCP retransmissions for datacenter communication,Datacenter Transport|TCP & Multipath,0.1715,,TCP and Congestion Control|Datacenter Networking
+2009,Safe and effective fine-grained TCP retransmissions for datacenter communication,Datacenter Transport|TCP & Multipath,0.1715,,Datacenter Networking|TCP and Congestion Control
 2009,Matchmaking for online games and other latency-sensitive P2P systems,Low-Latency Transport,0.1184,,P2P & Overlay
 2009,Modeling and understanding end-to-end class of service policies in operational networks,Miscellaneous,0.0764,,Measurement & Troubleshooting
 2009,SmartRE: an architecture for coordinated network-wide redundancy elimination,Miscellaneous,0.1807,,Packet Classification and Processing
@@ -586,11 +586,11 @@ year,title,auto_topics,nmf_score,manual_topic,agent_topics
 2010,Crowdsourcing service-level network event monitoring,Datacenter Transport,0.0354,,Measurement & Troubleshooting
 2010,Efficient error estimating coding: feasibility and applications,Datacenter Transport,0.0228,,Link and Physical Layer
 2010,Encrypting the internet,Datacenter Transport,0.0,,Security & Privacy
-2010,Helios: a hybrid electrical/optical switch architecture for modular data centers,Datacenter Transport,0.03,,Datacenter Networking|Optical Networks
+2010,Helios: a hybrid electrical/optical switch architecture for modular data centers,Datacenter Transport,0.03,,Datacenter Networking
 2010,Protocol design for effective communication among silicon or carbon-based nodes,Datacenter Transport,0.0266,,Miscellaneous
-2010,QuagFlow: partnering Quagga with OpenFlow,Datacenter Transport,0.1416,,Software-Defined Networking
+2010,QuagFlow: partnering Quagga with OpenFlow,Datacenter Transport,0.1416,,"Software-Defined Networking|Routing, BGP, and Routing Security"
 2010,Scalable flow-based networking with DIFANE,Datacenter Transport,0.212,,Software-Defined Networking
-2010,Source flow: handling millions of flows on flow-based nodes,Datacenter Transport,0.2848,,Packet Classification and Processing
+2010,Source flow: handling millions of flows on flow-based nodes,Datacenter Transport,0.2848,,Software-Defined Networking|Packet Classification and Processing
 2010,Unbiased sampling in directed social graph,Datacenter Transport,0.0227,Miscellaneous,Measurement & Troubleshooting
 2010,Not all microseconds are equal: fine-grained per-flow measurements with reference latency interpolation,Datacenter Transport|Low-Latency Transport,0.3546,,Measurement & Troubleshooting
 2010,Fair bandwidth allocation in wireless network using max-flow,"Datacenter Transport|Mobile, Wireless, and Cellular|Software-Defined Networking",0.1548,,"Mobile, Wireless, and Cellular"
@@ -598,7 +598,7 @@ year,title,auto_topics,nmf_score,manual_topic,agent_topics
 2010,"A framework for low-power IPv6 routing simulation, experimentation, and evaluation","Low-Latency Transport|Routing, BGP, and Routing Security",0.1013,,"Routing, BGP, and Routing Security|Mobile, Wireless, and Cellular"
 2010,Contrabass: concurrent transmissions without coordination,Miscellaneous,0.0121,,"Mobile, Wireless, and Cellular"
 2010,Detecting the performance impact of upgrades in large operational networks,Miscellaneous,0.0253,,Measurement & Troubleshooting
-2010,Mobile data offloading: how much can WiFi deliver?,Miscellaneous,0.1674,,"Mobile, Wireless, and Cellular"
+2010,Mobile data offloading: how much can WiFi deliver?,Miscellaneous,0.1674,,"Mobile, Wireless, and Cellular|Measurement & Troubleshooting"
 2010,NetShield: massive semantics-based vulnerability signature matching for high-speed networks,Miscellaneous,0.0086,,Security & Privacy|Packet Classification and Processing
 2010,Residual white space distribution-based opportunistic channel access for cognitive radio enabled devices,Miscellaneous,0.2156,,"Mobile, Wireless, and Cellular"
 2010,Transit portal: BGP connectivity as a service,Miscellaneous,0.2377,,"Routing, BGP, and Routing Security"
@@ -617,7 +617,7 @@ year,title,auto_topics,nmf_score,manual_topic,agent_topics
 2010,PixNet: LCD-camera pairs as communication links,"Mobile, Wireless, and Cellular",0.0268,,"Mobile, Wireless, and Cellular"
 2010,SourceSync: a distributed wireless architecture for exploiting sender diversity,"Mobile, Wireless, and Cellular",0.211,,"Mobile, Wireless, and Cellular"
 2010,Stochastic approximation algorithm for optimal throughput performance of wireless LANs,"Mobile, Wireless, and Cellular",0.158,,"Mobile, Wireless, and Cellular"
-2010,The little engine(s) that could: scaling online social networks,"Mobile, Wireless, and Cellular",0.0373,,P2P & Overlay|Miscellaneous
+2010,The little engine(s) that could: scaling online social networks,"Mobile, Wireless, and Cellular",0.0373,,CDN & Web|Measurement & Troubleshooting
 2010,VMtorrent: virtual appliances on-demand,"Mobile, Wireless, and Cellular",0.1441,,P2P & Overlay|Network Virtualization
 2010,c-Through: part-time optics in data centers,"Mobile, Wireless, and Cellular",0.0209,,Datacenter Networking|Optical Networks
 2010,Generic and automatic address configuration for data center networks,"Mobile, Wireless, and Cellular|Miscellaneous",0.0414,,Datacenter Networking
@@ -657,18 +657,18 @@ year,title,auto_topics,nmf_score,manual_topic,agent_topics
 2011,Automatic inference of movements from contact histories,AI/ML for Networking,0.1183,Miscellaneous,"Mobile, Wireless, and Cellular|Measurement & Troubleshooting"
 2011,OSPF failure reconvergence through SRG inference and prediction of link state advertisements,AI/ML for Networking,0.0377,,"Routing, BGP, and Routing Security"
 2011,A content propagation metric for efficient content distribution,CDN & Web,0.2778,,CDN & Web|P2P & Overlay
-2011,Efficient content dissemination in heterogeneous networks prone to episodic connectivity,CDN & Web,0.1798,,"Mobile, Wireless, and Cellular|P2P & Overlay"
+2011,Efficient content dissemination in heterogeneous networks prone to episodic connectivity,CDN & Web,0.1798,,"Mobile, Wireless, and Cellular|CDN & Web"
 2011,LifeNet: a flexible ad hoc networking solution for transient environments,CDN & Web,0.0194,,"Mobile, Wireless, and Cellular|Network Architecture"
-2011,CloudProphet: towards application performance prediction in cloud,Cloud & RDMA,0.1689,,Datacenter Networking|AI/ML for Networking
+2011,CloudProphet: towards application performance prediction in cloud,Cloud & RDMA,0.1689,,AI/ML for Networking|Datacenter Networking
 2011,NetLord: a scalable multi-tenant network architecture for virtualized datacenters,Cloud & RDMA,0.0119,,Network Virtualization|Datacenter Networking
-2011,The power of prediction: cloud bandwidth and cost reduction,Cloud & RDMA,0.1548,,Datacenter Networking
+2011,The power of prediction: cloud bandwidth and cost reduction,Cloud & RDMA,0.1548,,Datacenter Networking|AI/ML for Networking
 2011,A protocol for disaster data evacuation,Datacenter Transport,0.0,,Miscellaneous
 2011,MPLS-TE and MPLS VPNS with openflow,Datacenter Transport,0.102,,"Software-Defined Networking|Routing, BGP, and Routing Security"
 2011,Using NetMagic to observe fine-grained per-flow latency measurements,Datacenter Transport|Low-Latency Transport,0.337,,Measurement & Troubleshooting
 2011,DevoFlow: scaling flow management for high-performance networks,"Datacenter Transport|Mobile, Wireless, and Cellular",0.1961,,Software-Defined Networking
-2011,On the efficacy of fine-grained traffic splitting protocolsin data center networks,Datacenter Transport|Traffic Engineering,0.161,,Datacenter Networking
+2011,On the efficacy of fine-grained traffic splitting protocolsin data center networks,Datacenter Transport|Traffic Engineering,0.161,,Datacenter Networking|TCP and Congestion Control
 2011,Better never than late: meeting deadlines in datacenter networks,Load Balancing,0.0349,,Datacenter Networking|TCP and Congestion Control
-2011,Towards predictable datacenter networks,Load Balancing,0.0338,,Datacenter Networking
+2011,Towards predictable datacenter networks,Load Balancing,0.0338,,Datacenter Networking|Network Virtualization
 2011,ASAP: a low-latency transport layer,Low-Latency Transport,0.4402,,TCP and Congestion Control
 2011,Implementing ARP-path low latency bridges in NetFPGA,Low-Latency Transport|Software-Defined Networking,0.4174,,"Routing, BGP, and Routing Security|Packet Classification and Processing"
 2011,A novel approach for making energy efficient PON,Miscellaneous,0.0194,,Optical Networks
@@ -687,7 +687,7 @@ year,title,auto_topics,nmf_score,manual_topic,agent_topics
 2011,They can hear your heartbeats: non-invasive security for implantable medical devices,Miscellaneous,0.159,,"Security & Privacy|Mobile, Wireless, and Cellular"
 2011,Towards a fully distributed n-tuple store,Miscellaneous,0.0075,,Miscellaneous
 2011,Towards scalable and realistic node models for network simulators,Miscellaneous,0.0173,,Miscellaneous
-2011,"Understanding network failures in data centers: measurement, analysis, and implications",Miscellaneous,0.0648,,Datacenter Networking|Measurement & Troubleshooting
+2011,"Understanding network failures in data centers: measurement, analysis, and implications",Miscellaneous,0.0648,,Measurement & Troubleshooting|Datacenter Networking
 2011,WiRE: a new rural connectivity paradigm,Miscellaneous,0.0396,,"Mobile, Wireless, and Cellular"
 2011,netmap: memory mapped access to network devices,Miscellaneous,0.2635,,Packet Classification and Processing
 2011,PANDAA: a physical arrangement detection technique for networked devices through ambient-sound awareness,Miscellaneous|AI/ML for Networking,0.0603,,"Mobile, Wireless, and Cellular"
@@ -706,13 +706,13 @@ year,title,auto_topics,nmf_score,manual_topic,agent_topics
 2011,Demonstrating generalized virtual topologies in an openflow network,"Mobile, Wireless, and Cellular|Datacenter Transport",0.0909,,Software-Defined Networking|Network Virtualization
 2011,Supporting novel home network management interfaces with openflow and NOX,"Mobile, Wireless, and Cellular|Datacenter Transport",0.1774,,Software-Defined Networking
 2011,Building virtual networks across multiple domains,"Mobile, Wireless, and Cellular|Miscellaneous",0.1127,,Network Virtualization
-2011,DOF: a local wireless information plane,"Mobile, Wireless, and Cellular|Multicast and Anycast",0.2203,,"Mobile, Wireless, and Cellular"
+2011,DOF: a local wireless information plane,"Mobile, Wireless, and Cellular|Multicast and Anycast",0.2203,,"Mobile, Wireless, and Cellular|Miscellaneous"
 2011,Revisiting next-hop selection in multipath networks,"Mobile, Wireless, and Cellular|TCP & Multipath",0.0358,,"Routing, BGP, and Routing Security|TCP and Congestion Control"
 2011,Debugging the data plane with anteater,Multicast and Anycast,0.2007,,Testing & Verification|Software-Defined Networking
 2011,NetQuery: a knowledge plane for reasoning about network properties,Multicast and Anycast,0.2313,Network Architecture,Network Architecture
 2011,An untold story of middleboxes in cellular networks,Multicast and Anycast|Miscellaneous,0.0691,,"Mobile, Wireless, and Cellular|Measurement & Troubleshooting"
 2011,An online gaming testbed for peer-to-peer architectures,Network Virtualization,0.4413,,P2P & Overlay
-2011,Dasu - ISP characterization from the edge: a BitTorrent implementation,Network Virtualization,0.0337,,Measurement & Troubleshooting|P2P & Overlay
+2011,Dasu - ISP characterization from the edge: a BitTorrent implementation,Network Virtualization,0.0337,,P2P & Overlay|Measurement & Troubleshooting
 2011,Designing a testbed for large-scale distributed systems,Network Virtualization,0.0137,,Miscellaneous
 2011,Inter-datacenter bulk transfers with netstitcher,Packet Classification and Processing,0.137,,Datacenter Networking
 2011,FSR: formal analysis and implementation toolkit for safe inter-domain routing,"Packet Classification and Processing|Routing, BGP, and Routing Security",0.2772,,"Routing, BGP, and Routing Security|Testing & Verification"
@@ -722,12 +722,12 @@ year,title,auto_topics,nmf_score,manual_topic,agent_topics
 2011,Finding protocol manipulation attacks,Software-Defined Networking,0.0346,,Security & Privacy|Testing & Verification
 2011,Managing data transfers in computer clusters with orchestra,Software-Defined Networking,0.0267,,Datacenter Networking
 2011,Pomelo: accurate and decentralized shortest-path distance estimation in social graphs,Software-Defined Networking,0.1708,,Measurement & Troubleshooting
-2011,Predicting and tracking internet path changes,Software-Defined Networking,0.1612,,"Routing, BGP, and Routing Security|Measurement & Troubleshooting"
+2011,Predicting and tracking internet path changes,Software-Defined Networking,0.1612,,"Measurement & Troubleshooting|Routing, BGP, and Routing Security"
 2011,Improving datacenter performance and robustness with multipath TCP,TCP & Multipath,0.2261,,TCP and Congestion Control|Datacenter Networking
 2011,Visualizing anomalies in sensor networks,Traffic Engineering,0.0113,,Measurement & Troubleshooting
-2011,Performance based traffic control with IDIPS,Traffic Engineering|Congestion Control|Multicast and Anycast,0.1873,,"Routing, BGP, and Routing Security|Measurement & Troubleshooting"
+2011,Performance based traffic control with IDIPS,Traffic Engineering|Congestion Control|Multicast and Anycast,0.1873,,"Routing, BGP, and Routing Security|TCP and Congestion Control"
 2011,Eco-Sign: a load-based traffic light control system for environmental protection with vehicular communications,Traffic Engineering|Load Balancing|Multicast and Anycast,0.1195,Miscellaneous,"Mobile, Wireless, and Cellular"
-2011,Limiting large-scale crawls of social networking sites,Video Streaming,0.008,,Security & Privacy|CDN & Web
+2011,Limiting large-scale crawls of social networking sites,Video Streaming,0.008,,Security & Privacy
 2011,LoKI: location-based PKI for social networks,Video Streaming,0.0091,,Security & Privacy
 2011,Multi-relational social networks in a large-scale MMORPG,Video Streaming,0.0078,Miscellaneous,Measurement & Troubleshooting
 2011,Optimizing a virtualized data center,Video Streaming,0.0313,,Datacenter Networking|Network Virtualization
@@ -741,15 +741,15 @@ year,title,auto_topics,nmf_score,manual_topic,agent_topics
 2013,CSPAN: cost-effective geo-replicated storage spanning multiple cloud services,Cloud & RDMA,0.0939,Miscellaneous,Datacenter Networking
 2013,Cloud3DView: an interactive tool for cloud data center operations,Cloud & RDMA,0.1936,,Datacenter Networking
 2013,ElasticSwitch: practical work-conserving bandwidth guarantees for cloud computing,Cloud & RDMA,0.1169,,Datacenter Networking|Network Virtualization
-2013,Verifiable auctions for online ad exchanges,Cloud & RDMA,0.0176,,Security & Privacy|Miscellaneous
+2013,Verifiable auctions for online ad exchanges,Cloud & RDMA,0.0176,,Miscellaneous
 2013,Participatory networking: an API for application control of SDNs,Congestion Control|Multicast and Anycast,0.0906,,Software-Defined Networking
 2013,TCP ex machina: computer-generated congestion control,Congestion Control|TCP & Multipath,0.2578,,TCP and Congestion Control|AI/ML for Networking
 2013,"Less pain, most of the gain: incrementally deployable ICN",Datacenter Transport,0.0,CDN & Web,Network Architecture
 2013,Zen and the art of network architecture,Datacenter Transport,0.0,Network Architecture,Network Architecture
 2013,A (not) NICE way to verify the openflow switch specification: formal modelling of the openflow switch using alloy,Datacenter Transport|Software-Defined Networking,0.1432,,Software-Defined Networking|Testing & Verification
-2013,zUpdate: updating data center networks with zero loss,Load Balancing,0.0191,,Software-Defined Networking|Datacenter Networking
+2013,zUpdate: updating data center networks with zero loss,Load Balancing,0.0191,,Datacenter Networking|Software-Defined Networking
 2013,Ananta: cloud scale load balancing,Load Balancing|Cloud & RDMA,0.2907,,Datacenter Networking
-2013,FCP: a flexible transport framework for accommodating diversity,Low-Latency Transport,0.0608,,TCP and Congestion Control
+2013,FCP: a flexible transport framework for accommodating diversity,Low-Latency Transport,0.0608,,TCP and Congestion Control|Datacenter Networking
 2013,Interest set mechanism to improve the transport of named data networking,Low-Latency Transport,0.04,TCP and Congestion Control,TCP and Congestion Control
 2013,Reducing web latency: the virtue of gentle aggression,Low-Latency Transport|CDN & Web,0.1585,,TCP and Congestion Control|CDN & Web
 2013,pFabric: minimal near-optimal datacenter transport,Low-Latency Transport|Load Balancing,0.0695,,Datacenter Networking|TCP and Congestion Control
@@ -760,7 +760,7 @@ year,title,auto_topics,nmf_score,manual_topic,agent_topics
 2013,Characterizing and detecting malicious crowdsourcing,Miscellaneous,0.0186,Security & Privacy,Security & Privacy
 2013,"Don&apos;t drop, detour!",Miscellaneous,0.004,,"Routing, BGP, and Routing Security"
 2013,Full duplex radios,Miscellaneous,0.0158,,"Mobile, Wireless, and Cellular"
-2013,Greedy forwarding for mobile social networks embedded in hyperbolic spaces,Miscellaneous,0.0557,,"Routing, BGP, and Routing Security|Mobile, Wireless, and Cellular"
+2013,Greedy forwarding for mobile social networks embedded in hyperbolic spaces,Miscellaneous,0.0557,,"Mobile, Wireless, and Cellular|Routing, BGP, and Routing Security"
 2013,HomeLab: a platform for conducting experiments with connected devices in the home,Miscellaneous,0.104,,Miscellaneous
 2013,Integrating microsecond circuit switching into the data center,Miscellaneous,0.0206,,Datacenter Networking
 2013,Mosaic: quantifying privacy leakage in mobile networks,Miscellaneous,0.0849,,"Security & Privacy|Mobile, Wireless, and Cellular"
@@ -775,7 +775,7 @@ year,title,auto_topics,nmf_score,manual_topic,agent_topics
 2013,AutoEmbed: automated multi-provider virtual network embedding,"Mobile, Wireless, and Cellular",0.0849,,Network Virtualization
 2013,Automated configuration and measurement of emulated networks with AutoNetkit,"Mobile, Wireless, and Cellular",0.0391,,Miscellaneous
 2013,Bringing cross-layer MIMO to today&apos;s wireless LANs,"Mobile, Wireless, and Cellular",0.1736,,"Mobile, Wireless, and Cellular"
-2013,Contextualized information-centric home network,"Mobile, Wireless, and Cellular",0.0358,,"Routing, BGP, and Routing Security"
+2013,Contextualized information-centric home network,"Mobile, Wireless, and Cellular",0.0358,,Network Architecture
 2013,Cooperation policies for efficient in-network caching,"Mobile, Wireless, and Cellular",0.0212,,CDN & Web
 2013,Got loss?: get zOVN!,"Mobile, Wireless, and Cellular",0.0211,,TCP and Congestion Control
 2013,In-network caching assisted wireless AP storage management: challenges and algorithms,"Mobile, Wireless, and Cellular",0.1888,,"CDN & Web|Mobile, Wireless, and Cellular"
@@ -789,30 +789,30 @@ year,title,auto_topics,nmf_score,manual_topic,agent_topics
 2013,Named data networking on a router: forwarding at 20gbps and beyond,Multicast and Anycast,0.0149,Packet Classification and Processing,Packet Classification and Processing
 2013,Expressive privacy control with pseudonyms,Multicast and Anycast|Congestion Control,0.097,,Security & Privacy
 2013,Exponential quantization: user-centric rate control for skype calls,Multicast and Anycast|Congestion Control|Video Streaming,0.0569,,Video Streaming|TCP and Congestion Control
-2013,Dhwani: secure peer-to-peer acoustic NFC,Network Virtualization,0.5182,,Security & Privacy|P2P & Overlay
-2013,Compressing IP forwarding tables: towards entropy bounds and beyond,P2P & Overlay,0.1449,,Packet Classification and Processing
+2013,Dhwani: secure peer-to-peer acoustic NFC,Network Virtualization,0.5182,,"Security & Privacy|Mobile, Wireless, and Cellular"
+2013,Compressing IP forwarding tables: towards entropy bounds and beyond,P2P & Overlay,0.1449,,"Routing, BGP, and Routing Security"
 2013,Seamless interworking of SDN and IP,"P2P & Overlay|Routing, BGP, and Routing Security",0.1685,,"Software-Defined Networking|Routing, BGP, and Routing Security"
 2013,Replication free rule grouping for packet classification,Packet Classification and Processing,0.2917,,Packet Classification and Processing
 2013,Supporting application-specific in-network processing in data centres,Packet Classification and Processing,0.0131,,Datacenter Networking|Packet Classification and Processing
 2013,"To 4, 000 compute nodes and beyond: network-aware vertex placement in large-scale graph processing systems",Packet Classification and Processing,0.0103,,Datacenter Networking
-2013,Which flows are hiding behind my wildcard rule?: adding packet sampling to openflow,Packet Classification and Processing|Datacenter Transport,0.1158,,Software-Defined Networking|Packet Classification and Processing
+2013,Which flows are hiding behind my wildcard rule?: adding packet sampling to openflow,Packet Classification and Processing|Datacenter Transport,0.1158,,Software-Defined Networking|Measurement & Troubleshooting
 2013,Leveraging endpoint flexibility in data-intensive clusters,Programmable Switches,0.0074,,Datacenter Networking
 2013,Application-awareness in SDN,"Routing, BGP, and Routing Security",0.1639,,Software-Defined Networking
 2013,Smart in-network deduplication for storage-aware SDN,"Routing, BGP, and Routing Security",0.143,,Software-Defined Networking
 2013,Incremental SDN deployment in enterprise networks,"Routing, BGP, and Routing Security|Miscellaneous",0.1312,,Software-Defined Networking
 2013,Collaborative caching based on hash-routing for information-centric networking,"Routing, BGP, and Routing Security|Mobile, Wireless, and Cellular",0.1056,CDN & Web,CDN & Web
-2013,Automatic configuration of routing control platforms in OpenFlow networks,"Routing, BGP, and Routing Security|Multicast and Anycast|Datacenter Transport",0.1231,,Software-Defined Networking
-2013,Forwarding metamorphosis: fast programmable match-action processing in hardware for SDN,"Routing, BGP, and Routing Security|Programmable Switches",0.1252,,Software-Defined Networking|Packet Classification and Processing
+2013,Automatic configuration of routing control platforms in OpenFlow networks,"Routing, BGP, and Routing Security|Multicast and Anycast|Datacenter Transport",0.1231,,"Software-Defined Networking|Routing, BGP, and Routing Security"
+2013,Forwarding metamorphosis: fast programmable match-action processing in hardware for SDN,"Routing, BGP, and Routing Security|Programmable Switches",0.1252,,Programmable Switches|Software-Defined Networking
 2013,Maple: simplifying SDN programming using algorithmic policies,"Routing, BGP, and Routing Security|Software-Defined Networking",0.1442,,Software-Defined Networking
 2013,SIMPLE-fying middlebox policy enforcement using SDN,"Routing, BGP, and Routing Security|Software-Defined Networking",0.1178,,Software-Defined Networking
-2013,A software defined approach to unified IPv6 transition,Software-Defined Networking,0.4145,,"Software-Defined Networking|Routing, BGP, and Routing Security"
+2013,A software defined approach to unified IPv6 transition,Software-Defined Networking,0.4145,,Software-Defined Networking
 2013,Achieving high utilization with software-driven WAN,Software-Defined Networking,0.2142,,Software-Defined Networking
 2013,B4: experience with a globally-deployed software defined wan,Software-Defined Networking,0.4223,,Software-Defined Networking
 2013,Design and implementation of a framework for software-defined middlebox networking,Software-Defined Networking,0.3501,,Software-Defined Networking
 2013,OpenRAN: a software-defined ran architecture via virtualization,Software-Defined Networking,0.415,"Mobile, Wireless, and Cellular","Software-Defined Networking|Mobile, Wireless, and Cellular"
 2013,PoiRoot: investigating the root cause of interdomain path changes,Software-Defined Networking,0.2357,,"Routing, BGP, and Routing Security|Measurement & Troubleshooting"
 2013,"R2D2: bufferless, switchless data center networks using commodity ethernet hardware",Software-Defined Networking,0.0712,,Datacenter Networking
-2013,M2cloud: software defined multi-site data center network control framework for multi-tenant,Software-Defined Networking|Cloud & RDMA,0.2712,,Software-Defined Networking|Datacenter Networking
+2013,M2cloud: software defined multi-site data center network control framework for multi-tenant,Software-Defined Networking|Cloud & RDMA,0.2712,,Software-Defined Networking|Network Virtualization
 2013,Using DAIM as a reactive interpreter for openflow networks to enable autonomic functionality,Software-Defined Networking|Datacenter Transport,0.1456,,Software-Defined Networking
 2013,A large-scale multipath playground for experimenters and early adopters,TCP & Multipath,0.0395,,TCP and Congestion Control|Miscellaneous
 2013,An empirical reexamination of global DNS behavior,TCP & Multipath,0.0277,,Measurement & Troubleshooting
@@ -823,17 +823,17 @@ year,title,auto_topics,nmf_score,manual_topic,agent_topics
 2013,Making intra-domain traffic engineering resistant to failures,Traffic Engineering|Packet Classification and Processing,0.1746,,"Routing, BGP, and Routing Security"
 2013,Developing a predictive model of quality of experience for internet video,Video Streaming,0.1398,,Video Streaming
 2013,Harnessing receive diversity in distributed multi-user MIMO networks,Video Streaming,0.0267,,"Mobile, Wireless, and Cellular"
-2013,On HTTP live streaming in large enterprises,Video Streaming,0.1363,,Video Streaming|CDN & Web
-2014,A user behavior based cheat detection mechanism for crowdtesting,AI/ML for Networking,0.0517,,Security & Privacy
+2013,On HTTP live streaming in large enterprises,Video Streaming,0.1363,,Video Streaming
+2014,A user behavior based cheat detection mechanism for crowdtesting,AI/ML for Networking,0.0517,,Miscellaneous
 2014,Droid-Sec: deep learning in android malware detection,AI/ML for Networking,0.4693,,AI/ML for Networking|Security & Privacy
 2014,Network neutrality inference,AI/ML for Networking,0.0798,,Measurement & Troubleshooting
 2014,A cliq of content curators,CDN & Web,0.3478,,CDN & Web
 2014,AI3: application-independent information infrastructure,CDN & Web,0.0298,,Network Architecture
-2014,Mahimahi: a lightweight toolkit for reproducible web measurement,CDN & Web,0.0808,,Measurement & Troubleshooting|CDN & Web
+2014,Mahimahi: a lightweight toolkit for reproducible web measurement,CDN & Web,0.0808,,CDN & Web|Measurement & Troubleshooting
 2014,Native actors: how to scale network forensics,CDN & Web,0.0069,,Security & Privacy|Measurement & Troubleshooting
 2014,Towards a quantitative comparison of location-independent network architectures,CDN & Web,0.0209,,Network Architecture
-2014,Towards the super fluid cloud,Cloud & RDMA,0.1921,,Datacenter Networking|Network Virtualization
-2014,NIMBUS: cloud-scale attack detection and mitigation,Cloud & RDMA|AI/ML for Networking,0.1231,,Security & Privacy|Datacenter Networking
+2014,Towards the super fluid cloud,Cloud & RDMA,0.1921,,Network Virtualization
+2014,NIMBUS: cloud-scale attack detection and mitigation,Cloud & RDMA|AI/ML for Networking,0.1231,,Security & Privacy|Measurement & Troubleshooting
 2014,An experimental study of the learnability of congestion control,Congestion Control,0.2523,,TCP and Congestion Control|AI/ML for Networking
 2014,Rethinking congestion control architecture: performance-oriented congestion control,Congestion Control,0.3175,,TCP and Congestion Control
 2014,DOT: distributed OpenFlow testbed,Datacenter Transport,0.0912,,Software-Defined Networking
@@ -845,17 +845,17 @@ year,title,auto_topics,nmf_score,manual_topic,agent_topics
 2014,Balancing accountability and privacy in the network,Load Balancing,0.173,,Security & Privacy
 2014,CONGA: distributed congestion-aware load balancing for datacenters,Load Balancing,0.2921,,Datacenter Networking|TCP and Congestion Control
 2014,Fastpass: a centralized &quot;zero-queue&quot; datacenter network,Load Balancing,0.0284,,Datacenter Networking
-2014,Duet: cloud scale load balancing with hardware and software,Load Balancing|Software-Defined Networking|Cloud & RDMA,0.262,,Datacenter Networking
+2014,Duet: cloud scale load balancing with hardware and software,Load Balancing|Software-Defined Networking|Cloud & RDMA,0.262,,Datacenter Networking|Software-Defined Networking
 2014,"Friends, not foes: synthesizing existing transport strategies for data center networks",Low-Latency Transport,0.0577,,Datacenter Networking|TCP and Congestion Control
 2014,Millions of little minions: using packets for low latency network programming and visibility,Low-Latency Transport,0.2548,,Programmable Switches
 2014,Quartz: a new design element for low-latency DCNs,Low-Latency Transport,0.3739,,Datacenter Networking
-2014,A global name service for a highly mobile internetwork,Miscellaneous,0.0665,,"Mobile, Wireless, and Cellular|Routing, BGP, and Routing Security"
-2014,Calendaring for wide area networks,Miscellaneous,0.4117,,"Routing, BGP, and Routing Security"
+2014,A global name service for a highly mobile internetwork,Miscellaneous,0.0665,,"Mobile, Wireless, and Cellular|Network Architecture"
+2014,Calendaring for wide area networks,Miscellaneous,0.4117,,Datacenter Networking
 2014,Characterizing botnets-as-a-service,Miscellaneous,0.0123,,Security & Privacy
 2014,Diagnosing missing events in distributed systems with negative provenance,Miscellaneous,0.0057,,Measurement & Troubleshooting
 2014,FastForward: fast and constructive full duplex relays,Miscellaneous,0.0077,,"Mobile, Wireless, and Cellular"
 2014,From the consent of the routed: improving the transparency of the RPKI,Miscellaneous,0.0371,,"Routing, BGP, and Routing Security|Security & Privacy"
-2014,LTE radio analytics made easy and accessible,Miscellaneous,0.0498,,"Mobile, Wireless, and Cellular|Measurement & Troubleshooting"
+2014,LTE radio analytics made easy and accessible,Miscellaneous,0.0498,,"Mobile, Wireless, and Cellular"
 2014,RPKI vs ROVER: comparing the risks of BGP security solutions,Miscellaneous,0.3365,,"Routing, BGP, and Routing Security|Security & Privacy"
 2014,Robust full duplex radio link,Miscellaneous,0.0597,,"Mobile, Wireless, and Cellular"
 2014,Turbocharging ambient backscatter communication,Miscellaneous,0.0812,,"Mobile, Wireless, and Cellular"
@@ -870,12 +870,12 @@ year,title,auto_topics,nmf_score,manual_topic,agent_topics
 2014,An educational networking framework for full layer implementation and testing,"Mobile, Wireless, and Cellular",0.0397,,Miscellaneous
 2014,Demo: a virtualized lab testbed with physical network outlets for hands-on computer networking education,"Mobile, Wireless, and Cellular",0.0147,,Miscellaneous
 2014,Multi-resource packing for cluster schedulers,"Mobile, Wireless, and Cellular",0.0524,,Datacenter Networking
-2014,Rethinking buffer management in data center networks,"Mobile, Wireless, and Cellular",0.2204,,Datacenter Networking|TCP and Congestion Control
+2014,Rethinking buffer management in data center networks,"Mobile, Wireless, and Cellular",0.2204,,Datacenter Networking|Packet Classification and Processing
 2014,Vidyut: exploiting power line infrastructure for enterprise wireless networks,"Mobile, Wireless, and Cellular",0.1722,,"Mobile, Wireless, and Cellular"
 2014,Ziria: language for rapid prototyping of wireless PHY,"Mobile, Wireless, and Cellular",0.22,,"Mobile, Wireless, and Cellular"
 2014,Social SDN: online social networks integration in wireless network provisioning,"Mobile, Wireless, and Cellular|Routing, BGP, and Routing Security",0.1184,,"Mobile, Wireless, and Cellular|Software-Defined Networking"
 2014,Aerial wireless localization using target-guided flight route,"Mobile, Wireless, and Cellular|Software-Defined Networking",0.2364,,"Mobile, Wireless, and Cellular"
-2014,FireFly: a reconfigurable wireless data center fabric using free-space optics,"Mobile, Wireless, and Cellular|Software-Defined Networking",0.1485,,Datacenter Networking|Optical Networks
+2014,FireFly: a reconfigurable wireless data center fabric using free-space optics,"Mobile, Wireless, and Cellular|Software-Defined Networking",0.1485,,Datacenter Networking
 2014,Accelerating incast and multicast traffic delivery for data-intensive applications using physical layer optics,"Mobile, Wireless, and Cellular|Traffic Engineering|Software-Defined Networking",0.1904,,Datacenter Networking|Optical Networks
 2014,Behind the curtain: the importance of replica selection in next generation cellular networks,Multicast and Anycast,0.043,,"Mobile, Wireless, and Cellular"
 2014,Control-plane protocol interactions in cellular networks,Multicast and Anycast,0.3621,,"Mobile, Wireless, and Cellular"
@@ -910,7 +910,7 @@ year,title,auto_topics,nmf_score,manual_topic,agent_topics
 2014,Locating throughput bottlenecks in home networks,TCP & Multipath|Miscellaneous,0.0365,,Measurement & Troubleshooting
 2014,Traffic engineering with forward fault correction,Traffic Engineering,0.2053,,"Routing, BGP, and Routing Security"
 2014,Traffic statistics collection with FleXam,Traffic Engineering,0.3694,,Measurement & Troubleshooting
-2014,SENSS: observe and control your own traffic in the internet,Traffic Engineering|Congestion Control|Multicast and Anycast,0.2193,,"Routing, BGP, and Routing Security|Measurement & Troubleshooting"
+2014,SENSS: observe and control your own traffic in the internet,Traffic Engineering|Congestion Control|Multicast and Anycast,0.2193,,"Measurement & Troubleshooting|Routing, BGP, and Routing Security"
 2014,Identifying traffic differentiation on cellular data networks,Traffic Engineering|Multicast and Anycast,0.1169,,"Measurement & Troubleshooting|Mobile, Wireless, and Cellular"
 2014,CTE: cost-effective intra-domain traffic engineering,Traffic Engineering|Packet Classification and Processing,0.162,,"Routing, BGP, and Routing Security"
 2014,A buffer-based approach to rate adaptation: evidence from a large video streaming service,Video Streaming,0.2376,,Video Streaming
@@ -934,7 +934,7 @@ year,title,auto_topics,nmf_score,manual_topic,agent_topics
 2015,Congestion Control for Large-Scale RDMA Deployments,Congestion Control,0.2356,,TCP and Congestion Control|RDMA
 2015,TIMELY: RTT-based Congestion Control for the Datacenter,Congestion Control,0.2196,,TCP and Congestion Control|Datacenter Networking
 2015,ASwatch: An AS Reputation System to Expose Bulletproof Hosting ASes,Datacenter Transport,0.0,,"Security & Privacy|Routing, BGP, and Routing Security"
-2015,Analysis of Game Bot&apos;s Behavioral Characteristics in Social Interaction Networks of MMORPG,Datacenter Transport,0.0182,Miscellaneous,Measurement & Troubleshooting|Security & Privacy
+2015,Analysis of Game Bot&apos;s Behavioral Characteristics in Social Interaction Networks of MMORPG,Datacenter Transport,0.0182,Miscellaneous,Measurement & Troubleshooting
 2015,FALE: Fine-grained Device Free Localization that can Adaptively work in Different Areas with Little Effort,Datacenter Transport,0.165,,"Mobile, Wireless, and Cellular"
 2015,Sampling and Large Flow Detection in SDN,"Datacenter Transport|Routing, BGP, and Routing Security",0.2236,,Software-Defined Networking|Measurement & Troubleshooting
 2015,Towards Scalable SDN Switches: Enabling Faster Flow Table Entries Installation,"Datacenter Transport|Routing, BGP, and Routing Security|Programmable Switches",0.1878,,Software-Defined Networking
@@ -948,7 +948,7 @@ year,title,auto_topics,nmf_score,manual_topic,agent_topics
 2015,Caraoke: An E-Toll Transponder Network for Smart Cities,Miscellaneous,0.0252,,"Mobile, Wireless, and Cellular"
 2015,Coracle: Evaluating Consensus at the Internet Edge,Miscellaneous,0.027,,Miscellaneous
 2015,Enabling End-Host Network Functions,Miscellaneous,0.0153,,Network Virtualization
-2015,Extractocol: Autoatic Extraction of Application-level Protocol Behaviors for Android Applications,Miscellaneous,0.0079,,"Security & Privacy|Mobile, Wireless, and Cellular"
+2015,Extractocol: Autoatic Extraction of Application-level Protocol Behaviors for Android Applications,Miscellaneous,0.0079,,Security & Privacy
 2015,InterTubes: A Study of the US Long-haul Fiber-optic Infrastructure,Miscellaneous,0.013,,Measurement & Troubleshooting
 2015,Laissez-Faire: Fully Asymmetric Backscatter Communication,Miscellaneous,0.0736,,"Mobile, Wireless, and Cellular"
 2015,Multi-Context TLS (mcTLS): Enabling Secure In-Network Functionality in TLS,Miscellaneous,0.0298,,Security & Privacy
@@ -964,21 +964,21 @@ year,title,auto_topics,nmf_score,manual_topic,agent_topics
 2015,Toward Automated Testing of Geo-Distributed Replica Selection Algorithms,"Mobile, Wireless, and Cellular",0.0139,,Testing & Verification
 2015,Virtual Network Function Orchestration with Scylla,"Mobile, Wireless, and Cellular",0.0831,,Network Virtualization
 2015,Yo-Yo Attack: Vulnerability In Auto-scaling Mechanism,"Mobile, Wireless, and Cellular",0.0445,,Security & Privacy
-2015,i-tee: A fully automated Cyber Defense Competition for Students,"Mobile, Wireless, and Cellular",0.0141,,Security & Privacy
+2015,i-tee: A fully automated Cyber Defense Competition for Students,"Mobile, Wireless, and Cellular",0.0141,,Miscellaneous
 2015,nf.io: A File System Abstraction for NFV Orchestration,"Mobile, Wireless, and Cellular",0.0135,,Network Virtualization
 2015,FreeSurf: Application-Centric Wireless Access with SDN,"Mobile, Wireless, and Cellular|Miscellaneous|Routing, BGP, and Routing Security",0.2019,,"Mobile, Wireless, and Cellular|Software-Defined Networking"
-2015,Scaling Up Clustered Network Appliances with ScaleBricks,"Mobile, Wireless, and Cellular|Multicast and Anycast",0.088,,Packet Classification and Processing
+2015,Scaling Up Clustered Network Appliances with ScaleBricks,"Mobile, Wireless, and Cellular|Multicast and Anycast",0.088,,Network Virtualization|Packet Classification and Processing
 2015,Alternative Trust Sources: Reducing DNSSEC Signature Verification Operations with TLS,Multicast and Anycast,0.0548,,Security & Privacy
 2015,Condor: Better Topologies Through Declarative Design,Multicast and Anycast,0.0095,,Datacenter Networking
 2015,Rule-level Data Plane Monitoring With Monocle,Multicast and Anycast,0.1718,,Software-Defined Networking|Measurement & Troubleshooting
 2015,The Internet of Names: A DNS Big Dataset,Multicast and Anycast,0.0327,,Measurement & Troubleshooting
 2015,Challenging Entropy-based Anomaly Detection and Diagnosis in Cellular Networks,Multicast and Anycast|AI/ML for Networking,0.054,,"Mobile, Wireless, and Cellular|Measurement & Troubleshooting"
 2015,A Declarative and Expressive Approach to Control Forwarding Paths in Carrier-Grade Networks,Multicast and Anycast|Congestion Control,0.0702,,Software-Defined Networking
-2015,Jupiter Rising: A Decade of Clos Topologies and Centralized Control in Google&apos;s Datacenter Network,Multicast and Anycast|Congestion Control,0.0419,,Datacenter Networking
+2015,Jupiter Rising: A Decade of Clos Topologies and Centralized Control in Google&apos;s Datacenter Network,Multicast and Anycast|Congestion Control,0.0419,,Datacenter Networking|Software-Defined Networking
 2015,BitCuts: Towards Fast Packet Classification for Order-Independent Rules,Packet Classification and Processing,0.2629,,Packet Classification and Processing
 2015,Multi-Domain Service Orchestration Over Networks and Clouds: A Unified Approach,Packet Classification and Processing,0.1089,,Network Virtualization
 2015,Packet-Level Telemetry in Large Datacenter Networks,Packet Classification and Processing,0.0944,,Datacenter Networking|Measurement & Troubleshooting
-2015,Santa: Faster Packet Delivery for Commonly Wished Replies,Packet Classification and Processing|CDN & Web,0.1474,,CDN & Web
+2015,Santa: Faster Packet Delivery for Commonly Wished Replies,Packet Classification and Processing|CDN & Web,0.1474,,CDN & Web|Packet Classification and Processing
 2015,A Case for a Stateful Middlebox Networking Stack,Programmable Switches,0.0217,,Network Virtualization
 2015,Alibi Routing,"Routing, BGP, and Routing Security",0.4307,,"Routing, BGP, and Routing Security|Security & Privacy"
 2015,Chaos Monkey: Increasing SDN Reliability through Systematic Network Destruction,"Routing, BGP, and Routing Security",0.1595,,Software-Defined Networking|Testing & Verification
@@ -1001,15 +1001,15 @@ year,title,auto_topics,nmf_score,manual_topic,agent_topics
 2015,WiMAC: Rapid Implementation Platform for User Definable MAC Protocols Through Separation,Software-Defined Networking,0.0307,,"Mobile, Wireless, and Cellular|Link and Physical Layer"
 2015,SpotFi: Decimeter Level Localization Using WiFi,Software-Defined Networking|Miscellaneous,0.1092,,"Mobile, Wireless, and Cellular"
 2015,Sub-Nanosecond Time of Flight on Commercial Wi-Fi Cards,Software-Defined Networking|Miscellaneous,0.042,,"Mobile, Wireless, and Cellular"
-2015,Poptrie: A Compressed Trie with Population Count for Fast and Scalable Software IP Routing Table Lookup,"Software-Defined Networking|P2P & Overlay|Routing, BGP, and Routing Security",0.1331,,Packet Classification and Processing
+2015,Poptrie: A Compressed Trie with Population Count for Fast and Scalable Software IP Routing Table Lookup,"Software-Defined Networking|P2P & Overlay|Routing, BGP, and Routing Security",0.1331,,"Packet Classification and Processing|Routing, BGP, and Routing Security"
 2015,"Herd: A Scalable, Traffic Analysis Resistant Anonymity Network for VoIP Systems",Traffic Engineering,0.1398,,Security & Privacy|P2P & Overlay
 2015,Spatiotemporal Traffic Matrix Synthesis,Traffic Engineering,0.1304,,Measurement & Troubleshooting
-2015,BitMiner: Bits Mining in Internet Traffic Classification,Traffic Engineering|Packet Classification and Processing,0.1306,,Measurement & Troubleshooting|AI/ML for Networking
+2015,BitMiner: Bits Mining in Internet Traffic Classification,Traffic Engineering|Packet Classification and Processing,0.1306,,Measurement & Troubleshooting|Packet Classification and Processing
 2015,A Control-Theoretic Approach for Dynamic Adaptive Video Streaming over HTTP,Video Streaming,0.2066,Video Streaming,Video Streaming
 2015,R2C2: A Network Stack for Rack-scale Computers,Video Streaming,0.007,,Datacenter Networking
 2015,"Practical, Real-time Centralized Control for CDN-based Live Video Delivery",Video Streaming|Multicast and Anycast|Congestion Control,0.1214,,Video Streaming|CDN & Web
-2016,ClickNP: Highly flexible and High-performance Network Processing with Reconfigurable Hardware,CDN & Web,0.012,,Packet Classification and Processing
-2016,2DFQ: Two-Dimensional Fair Queuing for Multi-Tenant Cloud Services,Cloud & RDMA,0.0938,,Datacenter Networking|TCP and Congestion Control
+2016,ClickNP: Highly flexible and High-performance Network Processing with Reconfigurable Hardware,CDN & Web,0.012,,Packet Classification and Processing|Programmable Switches
+2016,2DFQ: Two-Dimensional Fair Queuing for Multi-Tenant Cloud Services,Cloud & RDMA,0.0938,,Packet Classification and Processing|Datacenter Networking
 2016,WebPerf: Evaluating What-If Scenarios for Cloud-hosted Web Applications,Cloud & RDMA|CDN & Web,0.143,,CDN & Web|Measurement & Troubleshooting
 2016,Virtualized Congestion Control,Congestion Control,0.3084,,TCP and Congestion Control|Network Virtualization
 2016,AC/DC TCP: Virtual Congestion Control Enforcement for Datacenter Networks,"Congestion Control|TCP & Multipath|Mobile, Wireless, and Cellular",0.1948,,TCP and Congestion Control|Datacenter Networking
@@ -1036,28 +1036,28 @@ year,title,auto_topics,nmf_score,manual_topic,agent_topics
 2016,"The Good, the Bad, and the Differences: Better Network Diagnostics with Differential Provenance",Miscellaneous,0.0007,,Measurement & Troubleshooting
 2016,ARTEMIS: Real-Time Detection and Automatic Mitigation for BGP Prefix Hijacking,Miscellaneous|AI/ML for Networking,0.155,,"Routing, BGP, and Routing Security|Security & Privacy"
 2016,Braidio: An Integrated Active-Passive Radio for Mobile Devices with Asymmetric Energy Budgets,"Miscellaneous|Mobile, Wireless, and Cellular",0.1518,,"Mobile, Wireless, and Cellular"
-2016,Towards Transiently Secure Updates in Asynchronous SDNs,Miscellaneous|Network Virtualization,0.0487,,Software-Defined Networking
+2016,Towards Transiently Secure Updates in Asynchronous SDNs,Miscellaneous|Network Virtualization,0.0487,,Software-Defined Networking|Security & Privacy
 2016,Inter-Technology Backscatter: Towards Internet Connectivity for Implanted Devices,Miscellaneous|Packet Classification and Processing,0.1528,,"Mobile, Wireless, and Cellular"
 2016,SNAP: Stateful Network-Wide Abstractions for Packet Processing,Miscellaneous|Packet Classification and Processing,0.1339,,Software-Defined Networking|Packet Classification and Processing
 2016,Jumpstarting BGP Security with Path-End Validation,Miscellaneous|Software-Defined Networking,0.3007,,"Routing, BGP, and Routing Security|Security & Privacy"
 2016,An Internet-Wide Analysis of Traffic Policing,Miscellaneous|Traffic Engineering,0.1661,,Measurement & Troubleshooting|TCP and Congestion Control
 2016,A Longitudinal Analysis of .i2p Leakage in the Public DNS Infrastructure,"Mobile, Wireless, and Cellular",0.0343,,Security & Privacy|Measurement & Troubleshooting
-2016,Evolve or Die: High-Availability Design Principles Drawn from Googles Network Infrastructure,"Mobile, Wireless, and Cellular",0.0085,,Datacenter Networking
+2016,Evolve or Die: High-Availability Design Principles Drawn from Googles Network Infrastructure,"Mobile, Wireless, and Cellular",0.0085,,Network Architecture|Datacenter Networking
 2016,NUMFabric: Fast and Flexible Bandwidth Allocation in Datacenters,"Mobile, Wireless, and Cellular",0.0205,,Datacenter Networking|TCP and Congestion Control
-2016,Robotron: Top-down Network Management at Facebook Scale,"Mobile, Wireless, and Cellular",0.2449,,Datacenter Networking
+2016,Robotron: Top-down Network Management at Facebook Scale,"Mobile, Wireless, and Cellular",0.2449,,Network Architecture|Miscellaneous
 2016,SLA-NFV: an SLA-aware High Performance Framework for Network Function Virtualization,"Mobile, Wireless, and Cellular",0.0103,,Network Virtualization
-2016,Fast Control Plane Analysis Using an Abstract Representation,Multicast and Anycast,0.2976,,"Testing & Verification|Routing, BGP, and Routing Security"
+2016,Fast Control Plane Analysis Using an Abstract Representation,Multicast and Anycast,0.2976,,Testing & Verification|Software-Defined Networking
 2016,MACSAD: Multi-Architecture Compiler System for Abstract Dataplanes (aka Partnering P4 with ODP),Multicast and Anycast,0.0263,,Programmable Switches
 2016,Eliminating Channel Feedback in Next-Generation Cellular Networks,Multicast and Anycast|Miscellaneous,0.0518,,"Mobile, Wireless, and Cellular"
 2016,High speed packet forwarding compiled from protocol independent data plane specifications,Multicast and Anycast|Packet Classification and Processing,0.12,,Programmable Switches|Packet Classification and Processing
-2016,Multi-Domain Orchestration across RAN and Transport for 5G,Packet Classification and Processing|Low-Latency Transport,0.123,,"Mobile, Wireless, and Cellular|Network Virtualization"
+2016,Multi-Domain Orchestration across RAN and Transport for 5G,Packet Classification and Processing|Low-Latency Transport,0.123,,"Mobile, Wireless, and Cellular|Software-Defined Networking"
 2016,A Transparent Highway for inter-Virtual Network Function Communication with Open vSwitch,"Packet Classification and Processing|Mobile, Wireless, and Cellular",0.0827,,Network Virtualization
-2016,Packet Transactions: High-Level Programming for Line-Rate Switches,Packet Classification and Processing|Programmable Switches,0.0762,,Programmable Switches|Packet Classification and Processing
+2016,Packet Transactions: High-Level Programming for Line-Rate Switches,Packet Classification and Processing|Programmable Switches,0.0762,,Programmable Switches
 2016,A First Look into Transnational Routing Detours,"Routing, BGP, and Routing Security",0.2193,,"Routing, BGP, and Routing Security|Measurement & Troubleshooting"
 2016,Best Effort Task Scheduling for Data Parallel Jobs,"Routing, BGP, and Routing Security",0.1114,,Datacenter Networking
 2016,CODA: Toward Automatically Identifying and Scheduling Coflows in the Dark,"Routing, BGP, and Routing Security",0.1807,,Datacenter Networking
 2016,Cases for Including a Reference Monitor to SDN,"Routing, BGP, and Routing Security",0.3013,,Software-Defined Networking|Security & Privacy
-2016,Efficient Remapping of Internet Routing Events,"Routing, BGP, and Routing Security",0.1459,,"Routing, BGP, and Routing Security|Measurement & Troubleshooting"
+2016,Efficient Remapping of Internet Routing Events,"Routing, BGP, and Routing Security",0.1459,,"Routing, BGP, and Routing Security"
 2016,FAST: A Simple Programming Abstraction for Complex State-Dependent SDN Programming,"Routing, BGP, and Routing Security",0.1211,,Software-Defined Networking
 2016,Magellan: Generating Multi-Table Datapath from Datapath Oblivious Algorithmic SDN Policies,"Routing, BGP, and Routing Security",0.1273,,Software-Defined Networking
 2016,Modular SDN Compiler Design with Intermediate Representation,"Routing, BGP, and Routing Security",0.132,,Software-Defined Networking
@@ -1071,25 +1071,25 @@ year,title,auto_topics,nmf_score,manual_topic,agent_topics
 2016,Off-the-Shelf Software-defined Wi-Fi Networks,Software-Defined Networking,0.4003,,"Software-Defined Networking|Mobile, Wireless, and Cellular"
 2016,"OpenBox: A Software-Defined Framework for Developing, Deploying, and Managing Network Functions",Software-Defined Networking,0.3858,,Software-Defined Networking|Network Virtualization
 2016,Optimizing Bulk Transfers with Software-Defined Optical WAN,Software-Defined Networking,0.3807,,Software-Defined Networking|Optical Networks
-2016,PathCache: A Path Prediction Toolkit,Software-Defined Networking,0.2186,,"Routing, BGP, and Routing Security|Measurement & Troubleshooting"
+2016,PathCache: A Path Prediction Toolkit,Software-Defined Networking,0.2186,,"Measurement & Troubleshooting|Routing, BGP, and Routing Security"
 2016,Privacy-Aware Infrastructure for Managing Personal Data,Software-Defined Networking,0.0208,,Security & Privacy
 2016,Roaming Edge vNFs using Glasgow Network Functions,Software-Defined Networking,0.0985,,Network Virtualization
 2016,Source Address Validation in Software Defined Networks,Software-Defined Networking,0.3956,,Software-Defined Networking|Security & Privacy
-2016,SymNet: Scalable symbolic execution for modern networks,Software-Defined Networking,0.0063,,Testing & Verification
-2016,Via: Improving Internet Telephony Call Quality Using Predictive Relay Selection,Software-Defined Networking,0.081,,P2P & Overlay|Measurement & Troubleshooting
+2016,SymNet: Scalable symbolic execution for modern networks,Software-Defined Networking,0.0063,,Testing & Verification|Software-Defined Networking
+2016,Via: Improving Internet Telephony Call Quality Using Predictive Relay Selection,Software-Defined Networking,0.081,,Miscellaneous
 2016,Dataplane Specialization for High-performance OpenFlow Software Switching,Software-Defined Networking|Datacenter Transport,0.1522,,Software-Defined Networking|Packet Classification and Processing
 2016,Mininet-WiFi: A Platform for Hybrid Physical-Virtual Software-Defined Wireless Networking Research,"Software-Defined Networking|Mobile, Wireless, and Cellular",0.3166,,"Software-Defined Networking|Mobile, Wireless, and Cellular"
 2016,Modeling Native Software Components as Virtual Network Functions,"Software-Defined Networking|Mobile, Wireless, and Cellular",0.1421,,Network Virtualization
 2016,"PISCES: A Programmable, Protocol-Independent Software Switch",Software-Defined Networking|Programmable Switches,0.1503,,Programmable Switches|Software-Defined Networking
 2016,ProjecToR: Agile Reconfigurable Data Center Interconnect,TCP & Multipath,0.0258,,Datacenter Networking
 2016,Dynamic Pricing and Traffic Engineering for Timely Inter-Datacenter Transfers,Traffic Engineering|Packet Classification and Processing,0.1693,,"Datacenter Networking|Routing, BGP, and Routing Security"
-2016,Application Driven Network: providing On-Demand Services for Applications,Video Streaming,0.0344,,Software-Defined Networking
+2016,Application Driven Network: providing On-Demand Services for Applications,Video Streaming,0.0344,,Software-Defined Networking|Network Architecture
 2016,CS2P: Improving Video Bitrate Selection and Adaptation with Data-Driven Throughput Prediction,Video Streaming,0.1638,,Video Streaming|AI/ML for Networking
 2016,Neutral Net Neutrality,Video Streaming,0.0167,,Miscellaneous
 2017,Pretzel: Email encryption and provider-supplied functions are compatible,CDN & Web,0.0157,,Security & Privacy
 2017,Vroom: Accelerating the Mobile Web with Server-Aided Dependency Resolution,CDN & Web|Miscellaneous,0.0759,,"CDN & Web|Mobile, Wireless, and Cellular"
 2017,Engineering Egress with Edge Fabric: Steering Oceans of Content to the World,CDN & Web|Traffic Engineering,0.172,,"CDN & Web|Routing, BGP, and Routing Security"
-2017,Credit-Scheduled Delay-Bounded Congestion Control for Datacenters,Congestion Control,0.2074,,Datacenter Networking|TCP and Congestion Control
+2017,Credit-Scheduled Delay-Bounded Congestion Control for Datacenters,Congestion Control,0.2074,,TCP and Congestion Control|Datacenter Networking
 2017,Quantitative Network Monitoring with NetQRE,Datacenter Transport,0.041,,Measurement & Troubleshooting
 2017,Detecting Peering Infrastructure Outages in the Wild,Load Balancing,0.016,,"Measurement & Troubleshooting|Routing, BGP, and Routing Security"
 2017,Drone Relays for Battery-Free Networks,Load Balancing,0.0298,,"Mobile, Wireless, and Cellular"
@@ -1097,16 +1097,16 @@ year,title,auto_topics,nmf_score,manual_topic,agent_topics
 2017,SilkRoad: Making Stateful Layer-4 Load Balancing Fast and Cheap Using Switching ASICs,Load Balancing|Software-Defined Networking,0.2387,,Datacenter Networking|Programmable Switches
 2017,Re-architecting datacenter networks and stacks for low latency and high performance,Low-Latency Transport,0.2906,,Datacenter Networking|TCP and Congestion Control
 2017,"RotorNet: A Scalable, Low-complexity, Optical Datacenter Network",Low-Latency Transport,0.1238,,Datacenter Networking|Optical Networks
-2017,DRILL: Micro Load Balancing for Low-latency Data Center Networks,Low-Latency Transport|Load Balancing,0.2588,,Datacenter Networking
+2017,DRILL: Micro Load Balancing for Low-latency Data Center Networks,Low-Latency Transport|Load Balancing,0.2588,,Datacenter Networking|TCP and Congestion Control
 2017,The QUIC Transport Protocol: Design and Internet-Scale Deployment,Low-Latency Transport|Miscellaneous,0.0406,TCP and Congestion Control,TCP and Congestion Control
-2017,"Taking the Edge off with Espresso: Scale, Reliability and Programmability for Global Internet Peering",Miscellaneous,0.0173,,"Routing, BGP, and Routing Security|Software-Defined Networking"
+2017,"Taking the Edge off with Espresso: Scale, Reliability and Programmability for Global Internet Peering",Miscellaneous,0.0173,,"Routing, BGP, and Routing Security|CDN & Web"
 2017,The Impact of Router Outages on the AS-level Internet,Miscellaneous,0.0293,,"Measurement & Troubleshooting|Routing, BGP, and Routing Security"
 2017,Empowering Low-Power Wide Area Networks in Urban Settings,Miscellaneous|Low-Latency Transport,0.3154,,"Mobile, Wireless, and Cellular"
 2017,"Beyond fat-trees without antennae, mirrors, and disco-balls","Mobile, Wireless, and Cellular",0.0982,,Datacenter Networking
 2017,Wi-Fi Goes to Town: Rapid Picocell Switching for Wireless Transit Networks,"Mobile, Wireless, and Cellular",0.1626,,"Mobile, Wireless, and Cellular"
 2017,A Formally Verified NAT,Multicast and Anycast,0.0355,,Testing & Verification
 2017,A General Approach to Network Configuration Verification,Multicast and Anycast,0.0666,,Testing & Verification
-2017,Language-Directed Hardware Design for Network Performance Monitoring,Multicast and Anycast,0.0344,,Measurement & Troubleshooting|Programmable Switches
+2017,Language-Directed Hardware Design for Network Performance Monitoring,Multicast and Anycast,0.0344,,Programmable Switches|Measurement & Troubleshooting
 2017,Dynamic Service Chaining with Dysco,"P2P & Overlay|Routing, BGP, and Routing Security",0.0694,Network Virtualization,Network Virtualization
 2017,Understanding and Mitigating Packet Corruption in Data Center Networks,Packet Classification and Processing|Miscellaneous,0.0994,,Datacenter Networking|Measurement & Troubleshooting
 2017,Bootstrapping evolvability for inter-domain routing with D-BGP,"Packet Classification and Processing|Miscellaneous|Routing, BGP, and Routing Security",0.3479,,"Routing, BGP, and Routing Security|Network Architecture"
@@ -1132,9 +1132,9 @@ year,title,auto_topics,nmf_score,manual_topic,agent_topics
 2018,Synchronized network snapshots,Load Balancing,0.0026,,Measurement & Troubleshooting
 2018,Homa: a receiver-driven low-latency transport protocol using network priorities,Low-Latency Transport,0.3067,,TCP and Congestion Control|Datacenter Networking
 2018,Polymorphic radios: a new design paradigm for ultra-low power communication,Low-Latency Transport,0.1061,,"Mobile, Wireless, and Cellular"
-2018,Sincronia: near-optimal network design for coflows,Low-Latency Transport,0.0121,,Datacenter Networking|TCP and Congestion Control
+2018,Sincronia: near-optimal network design for coflows,Low-Latency Transport,0.0121,,Datacenter Networking|Networking for AI/ML
 2018,"On low-latency-capable topologies, and their impact on the design of intra-domain routing","Low-Latency Transport|Packet Classification and Processing|Routing, BGP, and Routing Security",0.2425,,"Routing, BGP, and Routing Security|Datacenter Networking"
-2018,AWStream: adaptive wide-area streaming analytics,Miscellaneous,0.3794,,Video Streaming|Measurement & Troubleshooting
+2018,AWStream: adaptive wide-area streaming analytics,Miscellaneous,0.3794,,Video Streaming|AI/ML for Networking
 2018,Chorus: truly distributed distributed-MIMO,Miscellaneous,0.0203,,"Mobile, Wireless, and Cellular"
 2018,Elastic sketch: adaptive and fast network-wide measurements,Miscellaneous,0.1206,,Sketches|Measurement & Troubleshooting
 2018,Enabling deep-tissue networking for miniature medical devices,Miscellaneous,0.1487,,"Mobile, Wireless, and Cellular"
@@ -1170,14 +1170,14 @@ year,title,auto_topics,nmf_score,manual_topic,agent_topics
 2019,Gentle flow control: avoiding deadlock in lossless networks,Datacenter Transport,0.2994,,Datacenter Networking|TCP and Congestion Control
 2019,Socksdirect: datacenter sockets can be fast and compatible,Load Balancing,0.0338,,Datacenter Networking|RDMA
 2019,A millimeter wave network for billions of things,Miscellaneous,0.0227,,"Mobile, Wireless, and Cellular"
-2019,Leveraging quantum annealing for large MIMO processing in centralized radio access networks,Miscellaneous,0.1958,,"Mobile, Wireless, and Cellular|AI/ML for Networking"
+2019,Leveraging quantum annealing for large MIMO processing in centralized radio access networks,Miscellaneous,0.1958,,"Mobile, Wireless, and Cellular"
 2019,RF-based inertial measurement,Miscellaneous,0.0139,,"Mobile, Wireless, and Cellular"
 2019,Underwater backscatter networking,Miscellaneous,0.1506,,"Mobile, Wireless, and Cellular"
 2019,Zooming in on wide-area latencies to a global cloud provider,Miscellaneous|Cloud & RDMA,0.3415,,Measurement & Troubleshooting
-2019,A link layer protocol for quantum networks,"Mobile, Wireless, and Cellular",0.038,,Quantum Networks|Link and Physical Layer
+2019,A link layer protocol for quantum networks,"Mobile, Wireless, and Cellular",0.038,,Quantum Networks
 2019,Elmo: source routed multicast for public clouds,"Mobile, Wireless, and Cellular",0.2796,,Multicast and Anycast|Datacenter Networking
 2019,On optimal neighbor discovery,"Mobile, Wireless, and Cellular",0.0106,,"Mobile, Wireless, and Cellular"
-2019,PicNIC: predictable virtualized NIC,"Mobile, Wireless, and Cellular",0.0177,,Network Virtualization|Datacenter Networking
+2019,PicNIC: predictable virtualized NIC,"Mobile, Wireless, and Cellular",0.0177,,Network Virtualization
 2019,Residential links under the weather,"Mobile, Wireless, and Cellular",0.0232,,Measurement & Troubleshooting
 2019,Validating datacenters at scale,"Mobile, Wireless, and Cellular",0.0263,,Datacenter Networking|Testing & Verification
 2019,Safely and automatically updating in-network ACL configurations with intent language,Multicast and Anycast,0.042,,Software-Defined Networking|Testing & Verification
@@ -1185,17 +1185,17 @@ year,title,auto_topics,nmf_score,manual_topic,agent_topics
 2019,Formal specification and testing of QUIC,Packet Classification and Processing,0.01,Testing & Verification,Testing & Verification
 2019,Neural packet classification,Packet Classification and Processing,0.3297,,Packet Classification and Processing|AI/ML for Networking
 2019,"Fast, scalable, and programmable packet scheduler in hardware",Programmable Switches|Packet Classification and Processing,0.0902,,Programmable Switches|Packet Classification and Processing
-2019,Offloading distributed applications onto smartNICs using iPipe,Software-Defined Networking,0.0867,,Packet Classification and Processing|Datacenter Networking
+2019,Offloading distributed applications onto smartNICs using iPipe,Software-Defined Networking,0.0867,,Packet Classification and Processing
 2019,Pluginizing QUIC,Software-Defined Networking,0.0082,,TCP and Congestion Control
-2019,Towards highly available clos-based WAN routers,Software-Defined Networking|Multicast and Anycast,0.0374,,"Routing, BGP, and Routing Security|Datacenter Networking"
-2019,Nitrosketch: robust and general sketch-based monitoring in software switches,Software-Defined Networking|Programmable Switches|Datacenter Transport,0.15,,Sketches|Measurement & Troubleshooting
+2019,Towards highly available clos-based WAN routers,Software-Defined Networking|Multicast and Anycast,0.0374,,"Datacenter Networking|Routing, BGP, and Routing Security"
+2019,Nitrosketch: robust and general sketch-based monitoring in software switches,Software-Defined Networking|Programmable Switches|Datacenter Transport,0.15,,Sketches
 2019,A large-scale analysis of deployed traffic differentiation practices,Traffic Engineering,0.125,,Measurement & Troubleshooting|Security & Privacy
 2019,TEAVAR: striking the right utilization-availability balance in WAN traffic engineering,Traffic Engineering,0.2324,,"Routing, BGP, and Routing Security"
 2019,Pano: optimizing 360° video streaming with a better understanding of quality perception,Video Streaming,0.2837,,Video Streaming
 2019,Vantage: optimizing video upload for time-shifted viewing of social live streams,Video Streaming,0.2229,,Video Streaming
 2019,End-to-end transport for video QoE fairness,Video Streaming|Low-Latency Transport,0.1406,,Video Streaming|TCP and Congestion Control
 2020,Interpreting Deep Learning-Based Networking Systems,AI/ML for Networking,0.3218,,AI/ML for Networking
-2020,Server-Driven Video Streaming for Deep Learning Inference,AI/ML for Networking|Video Streaming,0.329,AI/ML for Networking,Video Streaming|AI/ML for Networking
+2020,Server-Driven Video Streaming for Deep Learning Inference,AI/ML for Networking|Video Streaming,0.329,AI/ML for Networking,AI/ML for Networking|Video Streaming
 2020,Akamai DNS: Providing Authoritative Answers to the World&apos;s Queries,CDN & Web,0.017,,CDN & Web
 2020,Come as You Are: Helping Unmodified Clients Bypass Censorship with Server-side Evasion,CDN & Web,0.0224,,Security & Privacy
 2020,Contention-Aware Performance Prediction For Virtualized Network Functions,Cloud & RDMA,0.0205,,Network Virtualization
@@ -1252,8 +1252,8 @@ year,title,auto_topics,nmf_score,manual_topic,agent_topics
 2021,MimicNet: fast performance estimates for data center networks with machine learning,AI/ML for Networking,0.1813,,AI/ML for Networking|Datacenter Networking
 2021,Network planning with deep reinforcement learning,AI/ML for Networking,0.3702,,AI/ML for Networking
 2021,SiP-ML: high-bandwidth optical network interconnects for machine learning training,AI/ML for Networking,0.2175,,Networking for AI/ML|Optical Networks
-2021,Gimbal: enabling multi-tenant storage disaggregation on SmartNIC JBOFs,Cloud & RDMA,0.0214,,RDMA|Datacenter Networking
-2021,Toward formally verifying congestion control behavior,Congestion Control,0.2214,,Testing & Verification|TCP and Congestion Control
+2021,Gimbal: enabling multi-tenant storage disaggregation on SmartNIC JBOFs,Cloud & RDMA,0.0214,,Datacenter Networking|RDMA
+2021,Toward formally verifying congestion control behavior,Congestion Control,0.2214,,TCP and Congestion Control|Testing & Verification
 2021,Congestion detection in lossless networks,Congestion Control|AI/ML for Networking,0.1035,,TCP and Congestion Control|Datacenter Networking
 2021,RedPlane: enabling fault-tolerant stateful in-switch applications,Datacenter Transport,0.0301,,Programmable Switches
 2021,L2D2: low latency distributed downlink for LEO satellites,Low-Latency Transport,0.3683,,Satellite Networks
@@ -1265,7 +1265,7 @@ year,title,auto_topics,nmf_score,manual_topic,agent_topics
 2021,Cost-effective capacity provisioning in wide area networks with Shoofly,Miscellaneous,0.2984,,"Routing, BGP, and Routing Security"
 2021,Democratizing cellular access with CellBricks,Miscellaneous,0.356,,"Mobile, Wireless, and Cellular"
 2021,RoS: passive smart surface for roadside-to-vehicle communication,Miscellaneous,0.027,,"Mobile, Wireless, and Cellular"
-2021,Snowcap: synthesizing network-wide configuration updates,Miscellaneous,0.1408,,"Testing & Verification|Routing, BGP, and Routing Security"
+2021,Snowcap: synthesizing network-wide configuration updates,Miscellaneous,0.1408,,Testing & Verification
 2021,Solar superstorms: planning for an internet apocalypse,Miscellaneous,0.0462,,Network Architecture
 2021,Test coverage metrics for the network,Miscellaneous,0.0283,,Testing & Verification
 2021,Understanding host network stack overheads,Miscellaneous,0.1029,,Packet Classification and Processing
@@ -1273,10 +1273,10 @@ year,title,auto_topics,nmf_score,manual_topic,agent_topics
 2021,mmTag: a millimeter wave backscatter network,Miscellaneous,0.0712,,"Mobile, Wireless, and Cellular"
 2021,A composition framework for change management,"Mobile, Wireless, and Cellular",0.3362,,Software-Defined Networking
 2021,Bento: safely bringing network function virtualization to Tor,"Mobile, Wireless, and Cellular",0.0162,,Network Virtualization|Security & Privacy
-2021,CliqueMap: productionizing an RMA-based distributed caching system,"Mobile, Wireless, and Cellular",0.0374,,Datacenter Networking|RDMA
+2021,CliqueMap: productionizing an RMA-based distributed caching system,"Mobile, Wireless, and Cellular",0.0374,,RDMA
 2021,Hoplite: efficient and fault-tolerant collective communication for task-based distributed systems,"Mobile, Wireless, and Cellular",0.0197,,Networking for AI/ML
 2021,Seven years in the life of Hypergiants&apos; off-nets,"Mobile, Wireless, and Cellular",0.0014,,CDN & Web|Measurement & Troubleshooting
-2021,revisiting the open vSwitch dataplane ten years later,"Mobile, Wireless, and Cellular",0.0196,,Network Virtualization|Software-Defined Networking
+2021,revisiting the open vSwitch dataplane ten years later,"Mobile, Wireless, and Cellular",0.0196,,Network Virtualization|Packet Classification and Processing
 2021,LAVA: fine-grained 3D indoor wireless coverage for small IoT devices,"Mobile, Wireless, and Cellular|Datacenter Transport|Miscellaneous",0.1427,,"Mobile, Wireless, and Cellular"
 2021,Nationwide deployment and operation of a virtual arrival detection system in the wild,"Mobile, Wireless, and Cellular|Miscellaneous|AI/ML for Networking",0.0993,Miscellaneous,"Mobile, Wireless, and Cellular"
 2021,"A nationwide study on cellular reliability: measurement, analysis, and enhancements",Multicast and Anycast,0.047,,"Mobile, Wireless, and Cellular|Measurement & Troubleshooting"
@@ -1285,7 +1285,7 @@ year,title,auto_topics,nmf_score,manual_topic,agent_topics
 2021,AnyOpt: predicting and optimizing IP Anycast performance,P2P & Overlay,0.1509,,Multicast and Anycast
 2021,Anycast In context: a tale of two systems,P2P & Overlay,0.0266,,Multicast and Anycast
 2021,Insights from operating an IP exchange provider,P2P & Overlay,0.1424,,"Routing, BGP, and Routing Security"
-2021,The ties that un-bind: decoupling IP from web services and sockets for robust addressing agility at CDN-scale,P2P & Overlay|CDN & Web,0.1041,,"CDN & Web|Routing, BGP, and Routing Security"
+2021,The ties that un-bind: decoupling IP from web services and sockets for robust addressing agility at CDN-scale,P2P & Overlay|CDN & Web,0.1041,,CDN & Web
 2021,From IP to transport and beyond: cross-layer attacks against applications,"P2P & Overlay|Low-Latency Transport|Mobile, Wireless, and Cellular",0.1254,,Security & Privacy
 2021,Synthesizing safe and efficient kernel extensions for packet processing,Packet Classification and Processing,0.1331,,Packet Classification and Processing
 2021,Concurrent interference cancellation: decoding multi-packet collisions in LoRa,"Packet Classification and Processing|Mobile, Wireless, and Cellular",0.0991,,"Mobile, Wireless, and Cellular"
@@ -1294,7 +1294,7 @@ year,title,auto_topics,nmf_score,manual_topic,agent_topics
 2021,Aquila: a practically usable verification system for production-scale programmable data planes,Programmable Switches|Multicast and Anycast,0.0838,,Programmable Switches|Testing & Verification
 2021,Programmable packet scheduling with a single queue,"Routing, BGP, and Routing Security|Programmable Switches|Packet Classification and Processing",0.1103,,Programmable Switches|Packet Classification and Processing
 2021,Designing data center networks using bottleneck structures,Software-Defined Networking,0.0752,,Datacenter Networking
-2021,Personalizing head related transfer functions for earables,Software-Defined Networking,0.0158,,"Mobile, Wireless, and Cellular"
+2021,Personalizing head related transfer functions for earables,Software-Defined Networking,0.0158,,Miscellaneous
 2021,Auric: using data-driven recommendation to automatically generate cellular configuration,"Software-Defined Networking|Multicast and Anycast|Mobile, Wireless, and Cellular",0.0776,,"Mobile, Wireless, and Cellular|AI/ML for Networking"
 2021,1Pipe: scalable total order communication in data center networks,TCP & Multipath,0.0167,,Datacenter Networking
 2021,A throughput-centric view of the performance of datacenter topologies,TCP & Multipath,0.0417,,Datacenter Networking
@@ -1308,12 +1308,12 @@ year,title,auto_topics,nmf_score,manual_topic,agent_topics
 2022,Multi-resource interleaving for deep learning training,AI/ML for Networking,0.3732,,Networking for AI/ML
 2022,IXP scrubber: learning from blackholing traffic for ML-driven DDoS detection at scale,AI/ML for Networking|Traffic Engineering,0.2304,,AI/ML for Networking|Security & Privacy
 2022,Understanding 5G performance for real-world services: a content provider&apos;s perspective,CDN & Web|Miscellaneous,0.1347,,"Mobile, Wireless, and Cellular|Measurement & Troubleshooting"
-2022,Design and evaluation of IPFS: a storage layer for the decentralized web,"CDN & Web|Mobile, Wireless, and Cellular",0.0636,,P2P & Overlay|CDN & Web
+2022,Design and evaluation of IPFS: a storage layer for the decentralized web,"CDN & Web|Mobile, Wireless, and Cellular",0.0636,,CDN & Web|P2P & Overlay
 2022,From luna to solar: the evolutions of the compute-to-storage networks in Alibaba cloud,Cloud & RDMA,0.1435,,Datacenter Networking|RDMA
 2022,Aggregate-based congestion control for pulse-wave DDoS defense,Congestion Control,0.1908,,TCP and Congestion Control|Security & Privacy
 2022,Elasticity detection: a building block for internet congestion control,Congestion Control,0.1969,,TCP and Congestion Control
 2022,Starvation in end-to-end congestion control,Congestion Control,0.2146,,TCP and Congestion Control
-2022,Continuous in-network round-trip time monitoring,Datacenter Transport,0.0312,,Measurement & Troubleshooting|Programmable Switches
+2022,Continuous in-network round-trip time monitoring,Datacenter Transport,0.0312,,Measurement & Troubleshooting|Datacenter Networking
 2022,Empowering smart buildings with self-sensing concrete for structural health monitoring,Datacenter Transport,0.0264,EXCLUDE,Miscellaneous
 2022,RF-protect: privacy against device-free human tracking,Datacenter Transport,0.0339,,"Security & Privacy|Mobile, Wireless, and Cellular"
 2022,"SIGCOMM &apos;22: ACM SIGCOMM 2022 Conference, Amsterdam, The Netherlands, August 22 - 26, 2022",Datacenter Transport,0.0,EXCLUDE,EXCLUDE
@@ -1326,7 +1326,7 @@ year,title,auto_topics,nmf_score,manual_topic,agent_topics
 2022,A case for stateless mobile core network functions in space,Miscellaneous,0.0501,,"Satellite Networks|Mobile, Wireless, and Cellular"
 2022,Higher-order modulation for acoustic backscatter communication in metals,Miscellaneous,0.0701,,"Mobile, Wireless, and Cellular"
 2022,"Mobile access bandwidth in practice: measurement, analysis, and implications",Miscellaneous,0.201,,"Mobile, Wireless, and Cellular|Measurement & Troubleshooting"
-2022,"SPRIGHT: extracting the server from serverless computing! high-performance eBPF-based event-driven, shared-memory processing",Miscellaneous,0.0229,,Packet Classification and Processing|Network Virtualization
+2022,"SPRIGHT: extracting the server from serverless computing! high-performance eBPF-based event-driven, shared-memory processing",Miscellaneous,0.0229,,Network Virtualization|Packet Classification and Processing
 2022,Underwater messaging using mobile devices,Miscellaneous|Software-Defined Networking,0.177,,"Mobile, Wireless, and Cellular"
 2022,ABM: active buffer management in datacenters,"Mobile, Wireless, and Cellular",0.2943,,Datacenter Networking|TCP and Congestion Control
 2022,Cebinae: scalable in-network fairness augmentation,"Mobile, Wireless, and Cellular",0.0378,,Programmable Switches|TCP and Congestion Control
@@ -1342,7 +1342,7 @@ year,title,auto_topics,nmf_score,manual_topic,agent_topics
 2022,Programmable multi-dimensional table filters for line rate network functions,Programmable Switches,0.0889,,Programmable Switches|Packet Classification and Processing
 2022,Stateful multi-pipelined programmable switches,Programmable Switches,0.2645,,Programmable Switches
 2022,Using trio: juniper networks&apos; programmable chipset - for emerging in-network applications,Programmable Switches|Software-Defined Networking,0.1117,,Programmable Switches
-2022,FlyMon: enabling on-the-fly task reconfiguration for network measurement,"Routing, BGP, and Routing Security",0.01,,Programmable Switches|Measurement & Troubleshooting
+2022,FlyMon: enabling on-the-fly task reconfiguration for network measurement,"Routing, BGP, and Routing Security",0.01,,Measurement & Troubleshooting|Programmable Switches
 2022,Network entitlement: contract-based network sharing with agility and SLO guarantees,"Routing, BGP, and Routing Security",0.0093,,Network Virtualization|Datacenter Networking
 2022,SDN in the stratosphere: loon&apos;s aerospace mesh network,"Routing, BGP, and Routing Security",0.162,Satellite Networks|Software-Defined Networking,Software-Defined Networking|Satellite Networks
 2022,SimBricks: end-to-end network system evaluation with modular simulation,"Routing, BGP, and Routing Security",0.0093,,Miscellaneous
@@ -1354,7 +1354,7 @@ year,title,auto_topics,nmf_score,manual_topic,agent_topics
 2022,Software-defined network assimilation: bridging the last mile towards centralized network configuration management with NAssim,"Software-Defined Networking|Mobile, Wireless, and Cellular",0.2937,,Software-Defined Networking
 2022,Time-division TCP for reconfigurable data center networks,TCP & Multipath,0.176,,Datacenter Networking|TCP and Congestion Control
 2022,Retina: analyzing 100GbE traffic on commodity hardware,Traffic Engineering,0.1323,,Measurement & Troubleshooting|Packet Classification and Processing
-2022,SEED: a SIM-based solution to 5G failures,Traffic Engineering,0.011,,"Mobile, Wireless, and Cellular"
+2022,SEED: a SIM-based solution to 5G failures,Traffic Engineering,0.011,,"Mobile, Wireless, and Cellular|Measurement & Troubleshooting"
 2022,TIPSY: predicting where traffic will ingress a WAN,Traffic Engineering,0.1528,,"Routing, BGP, and Routing Security|AI/ML for Networking"
 2022,GSO-simulcast: global stream orchestration in simulcast video conferencing systems,Video Streaming,0.1776,,Video Streaming
 2022,LiteFlow: towards high-performance adaptive neural networks for kernel datapath,Video Streaming,0.0371,,AI/ML for Networking|Packet Classification and Processing
@@ -1365,8 +1365,8 @@ year,title,auto_topics,nmf_score,manual_topic,agent_topics
 2023,Poster: Continual Network Learning,AI/ML for Networking,0.2705,,EXCLUDE
 2023,Poster: Learning distributions to detect anomalies using all the network traffic,AI/ML for Networking|Traffic Engineering|Software-Defined Networking,0.1335,,EXCLUDE
 2023,A Framework for Improving Web Affordability and Inclusiveness,CDN & Web,0.0906,,CDN & Web
-2023,"Achelous: Enabling Programmability, Elasticity, and Reliability in Hyperscale Cloud Networks",Cloud & RDMA,0.1435,,Network Virtualization|Datacenter Networking
-2023,DBO: Fairness for Cloud-Hosted Financial Exchanges,Cloud & RDMA,0.1613,,Datacenter Networking
+2023,"Achelous: Enabling Programmability, Elasticity, and Reliability in Hyperscale Cloud Networks",Cloud & RDMA,0.1435,,Datacenter Networking|Network Virtualization
+2023,DBO: Fairness for Cloud-Hosted Financial Exchanges,Cloud & RDMA,0.1613,,Datacenter Networking|Miscellaneous
 2023,Murphy: Performance Diagnosis of Distributed Cloud Applications,Cloud & RDMA,0.1181,,Measurement & Troubleshooting
 2023,Poster: Designing a Memory Disaggregation System for Cloud,Cloud & RDMA,0.1243,,EXCLUDE
 2023,ZGaming: Zero-Latency 3D Cloud Gaming by Image Prediction,Cloud & RDMA|Low-Latency Transport,0.1311,,Video Streaming|AI/ML for Networking
@@ -1374,13 +1374,13 @@ year,title,auto_topics,nmf_score,manual_topic,agent_topics
 2023,Computers Can Learn from the Heuristic Designs and Master Internet Congestion Control,Congestion Control,0.227,,TCP and Congestion Control|AI/ML for Networking
 2023,Host Congestion Control,Congestion Control,0.311,,TCP and Congestion Control
 2023,Poster: Scalability and Congestion Control in Oblivious Reconfigurable Networks,Congestion Control,0.1968,,EXCLUDE
-2023,Demo: Enabling Autonomic Network Infrastructures with KIRA,Datacenter Transport,0.0,,Miscellaneous
-2023,OmniWindow: A General and Efficient Window Mechanism Framework for Network Telemetry,Datacenter Transport,0.019,,Measurement & Troubleshooting
+2023,Demo: Enabling Autonomic Network Infrastructures with KIRA,Datacenter Transport,0.0,,Network Architecture|Software-Defined Networking
+2023,OmniWindow: A General and Efficient Window Mechanism Framework for Network Telemetry,Datacenter Transport,0.019,,Measurement & Troubleshooting|Sketches
 2023,Poster: LeMon: Global Route Leak Monitoring Service,Datacenter Transport,0.0301,,EXCLUDE
 2023,Towards Practical and Scalable Molecular Networks,Datacenter Transport,0.0,,Miscellaneous
 2023,Network Load Balancing with In-network Reordering Support for RDMA,Load Balancing,0.2856,,RDMA|Datacenter Networking
 2023,Poster: Meili: Towards SmartNIC as a Service,Load Balancing,0.007,,EXCLUDE
-2023,"LEED: A Low-Power, Fast Persistent Key-Value Store on SmartNIC JBOFs",Low-Latency Transport,0.0946,Miscellaneous,Datacenter Networking|Packet Classification and Processing
+2023,"LEED: A Low-Power, Fast Persistent Key-Value Store on SmartNIC JBOFs",Low-Latency Transport,0.0946,Miscellaneous,Datacenter Networking|RDMA
 2023,Poster: Taking the Low Road: How RPKI Invalids Propagate,Low-Latency Transport,0.1271,,EXCLUDE
 2023,Poster: Understanding Interactions between Overload Control Core Allocation in Low-Latency Network Stacks,Low-Latency Transport|Miscellaneous,0.2531,,EXCLUDE
 2023,A Millimeter Wave Backscatter Network for Two-Way Communication and Localization,Miscellaneous,0.0653,,"Mobile, Wireless, and Cellular"
@@ -1402,7 +1402,7 @@ year,title,auto_topics,nmf_score,manual_topic,agent_topics
 2023,Poster: Connectivity topology generation with degree limitation for UOWN,Miscellaneous,0.0321,,EXCLUDE
 2023,Poster: Near Non-blocking Performance with All-optical Circuit-switched Core,Miscellaneous,0.0222,,EXCLUDE
 2023,Taming the transient while reconfiguring BGP,Miscellaneous,0.3105,,"Routing, BGP, and Routing Security"
-2023,Understanding the Micro-Behaviors of Hardware Offloaded Network Stacks with Lumina,Miscellaneous,0.1109,,Measurement & Troubleshooting|Packet Classification and Processing
+2023,Understanding the Micro-Behaviors of Hardware Offloaded Network Stacks with Lumina,Miscellaneous,0.1109,,Measurement & Troubleshooting
 2023,Underwater 3D positioning on smart devices,Miscellaneous,0.1383,,"Mobile, Wireless, and Cellular"
 2023,Poster: PipeLLM: Pipeline LLM Inference on Heterogeneous Devices with Sequence Slicing,Miscellaneous|AI/ML for Networking,0.0723,,EXCLUDE
 2023,Beyond Limits: How to Disable Validators in Secure Networks,Miscellaneous|Network Virtualization,0.0716,,Security & Privacy
@@ -1414,7 +1414,7 @@ year,title,auto_topics,nmf_score,manual_topic,agent_topics
 2023,Hose-based cross-layer backbone network design with Benders decomposition,"Mobile, Wireless, and Cellular",0.0347,,"Routing, BGP, and Routing Security"
 2023,Lessons from the evolution of the Batfish configuration analysis tool,"Mobile, Wireless, and Cellular",0.0262,,Testing & Verification
 2023,Switchboard: Efficient Resource Management for Conferencing Services,"Mobile, Wireless, and Cellular",0.2514,,Miscellaneous
-2023,A Formal Framework for End-to-End DNS Resolution,Multicast and Anycast,0.0138,,Testing & Verification
+2023,A Formal Framework for End-to-End DNS Resolution,Multicast and Anycast,0.0138,,Testing & Verification|Security & Privacy
 2023,"Beyond a Centralized Verifier: Scaling Data Plane Checking via Distributed, On-Device Verification",Multicast and Anycast,0.1892,,Testing & Verification
 2023,Demo: PDNS: A Fully Privacy-Preserving DNS,Multicast and Anycast,0.0287,,Security & Privacy
 2023,Poster: A Peek Backstage: Organizations in DNS Resolver Hierarchies,Multicast and Anycast,0.0292,,EXCLUDE
@@ -1426,17 +1426,17 @@ year,title,auto_topics,nmf_score,manual_topic,agent_topics
 2023,"NetClone: Fast, Scalable, and Dynamic Request Cloning for Microsecond-Scale RPCs",P2P & Overlay,0.0346,,Datacenter Networking
 2023,Demo: NetVision: Efficient Visualization Front-End for Packet-level Discrete-Event Network Simulation,Packet Classification and Processing,0.0802,,Miscellaneous
 2023,Exoshuffle: An Extensible Shuffle Architecture,Packet Classification and Processing,0.0278,,Networking for AI/ML
-2023,Masking Corruption Packet Losses in Datacenter Networks with Link-local Retransmission,Packet Classification and Processing,0.0987,,Datacenter Networking
+2023,Masking Corruption Packet Losses in Datacenter Networks with Link-local Retransmission,Packet Classification and Processing,0.0987,,Datacenter Networking|Link and Physical Layer
 2023,P4Testgen: An Extensible Test Oracle For P4-16,Packet Classification and Processing,0.0235,,Programmable Switches|Testing & Verification
-2023,Resilient Baseband Processing in Virtualized RANs with Slingshot,Packet Classification and Processing,0.0207,,"Mobile, Wireless, and Cellular"
-2023,Unleashing SmartNIC Packet Processing Performance in P4,Packet Classification and Processing,0.157,,Programmable Switches
+2023,Resilient Baseband Processing in Virtualized RANs with Slingshot,Packet Classification and Processing,0.0207,,"Mobile, Wireless, and Cellular|Network Virtualization"
+2023,Unleashing SmartNIC Packet Processing Performance in P4,Packet Classification and Processing,0.157,,Programmable Switches|Packet Classification and Processing
 2023,ClickINC: In-network Computing as a Service in Heterogeneous Programmable Data-center Networks,Programmable Switches,0.0745,,Programmable Switches|Datacenter Networking
 2023,Poster: Programmable Cycle-Specified Queue for Deterministic Networking,Programmable Switches,0.1204,,EXCLUDE
 2023,Poster: Towards Accelerating the 5G Centralized Unit with Programmable Switches,Programmable Switches,0.2564,,EXCLUDE
 2023,Memory Management in ActiveRMT: Towards Runtime-programmable Switches,"Programmable Switches|Mobile, Wireless, and Cellular",0.2536,,Programmable Switches
 2023,Network-Centric Distributed Tracing with DeepFlow: Troubleshooting Your Microservices in Zero Code,"Routing, BGP, and Routing Security",0.0164,,Measurement & Troubleshooting
-2023,AdaInf: Data Drift Adaptive Scheduling for Accurate and SLO-guaranteed Multiple-Model Inference Serving at Edge Servers,"Routing, BGP, and Routing Security|AI/ML for Networking|Miscellaneous",0.0743,,AI/ML for Networking
-2023,"BMW Tree: Large-scale, High-throughput and Modular PIFO Implementation using Balanced Multi-Way Sorting Tree",Software-Defined Networking,0.0574,,Packet Classification and Processing
+2023,AdaInf: Data Drift Adaptive Scheduling for Accurate and SLO-guaranteed Multiple-Model Inference Serving at Edge Servers,"Routing, BGP, and Routing Security|AI/ML for Networking|Miscellaneous",0.0743,,AI/ML for Networking|Networking for AI/ML
+2023,"BMW Tree: Large-scale, High-throughput and Modular PIFO Implementation using Balanced Multi-Way Sorting Tree",Software-Defined Networking,0.0574,,Packet Classification and Processing|Programmable Switches
 2023,ChameleMon: Shifting Measurement Attention as Network State Changes,Software-Defined Networking,0.027,,Measurement & Troubleshooting
 2023,Demo: EdgeRIC: Delivering Realtime RAN Intelligence,Software-Defined Networking,0.0193,,"Mobile, Wireless, and Cellular"
 2023,FlexWAN: Software Hardware Co-design for Cost-Effective and Resilient Optical Backbones,Software-Defined Networking,0.1456,,"Optical Networks|Routing, BGP, and Routing Security"
@@ -1447,17 +1447,17 @@ year,title,auto_topics,nmf_score,manual_topic,agent_topics
 2023,Poster: P4-DPLL: Accelerating SAT Solving Using Switching ASICs,Software-Defined Networking,0.0868,,EXCLUDE
 2023,Poster: Triton: Accelerating vSwitch with Flexibility through Hardware Assisting not Bypassing Software,Software-Defined Networking,0.1514,,EXCLUDE
 2023,NeoBFT: Accelerating Byzantine Fault Tolerance Using Authenticated In-Network Ordering,"Software-Defined Networking|Mobile, Wireless, and Cellular",0.1015,,Programmable Switches|Security & Privacy
-2023,GGFAST: Automating Generation of Flexible Network Traffic Classifiers,Traffic Engineering,0.1112,,AI/ML for Networking|Packet Classification and Processing
+2023,GGFAST: Automating Generation of Flexible Network Traffic Classifiers,Traffic Engineering,0.1112,,AI/ML for Networking|Measurement & Troubleshooting
 2023,Poster: Traffic Shaping and YouTube Performance Interaction in GEO Satellite Networks,Traffic Engineering,0.1245,,EXCLUDE
 2023,Poster: In-Network ML Feature Computation for Malicious Traffic Detection,Traffic Engineering|AI/ML for Networking,0.1137,,EXCLUDE
 2023,Teal: Learning-Accelerated Optimization of WAN Traffic Engineering,Traffic Engineering|Miscellaneous,0.2026,,"AI/ML for Networking|Routing, BGP, and Routing Security"
 2023,Poster: TOO: Accelerating Loss Recovery by Taming On-Off Traffic Patterns,"Traffic Engineering|Mobile, Wireless, and Cellular",0.0935,,EXCLUDE
 2023,PAINTER: Ingress Traffic Engineering and Routing for Enterprise Cloud Networks,"Traffic Engineering|Routing, BGP, and Routing Security|Cloud & RDMA",0.2072,,"Routing, BGP, and Routing Security|Datacenter Networking"
-2023,Converge: QoE-driven Multipath Video Conferencing over WebRTC,Video Streaming,0.2155,,"Video Streaming|Mobile, Wireless, and Cellular"
+2023,Converge: QoE-driven Multipath Video Conferencing over WebRTC,Video Streaming,0.2155,,Video Streaming
 2023,Dragonfly: Higher Perceptual Quality For Continuous 360° Video Playback,Video Streaming,0.1743,,Video Streaming
 2023,Veritas: Answering Causal Queries from Video Streaming Traces,Video Streaming,0.272,,Video Streaming|Measurement & Troubleshooting
 2023,CellFusion: Multipath Vehicle-to-Cloud Video Streaming with Network Coding in the Wild,Video Streaming|Cloud & RDMA,0.2244,,"Video Streaming|Mobile, Wireless, and Cellular"
-2023,XRON: A Hybrid Elastic Cloud Overlay Network for Video Conferencing at Planetary Scale,Video Streaming|Cloud & RDMA,0.1419,,Video Streaming|P2P & Overlay
+2023,XRON: A Hybrid Elastic Cloud Overlay Network for Video Conferencing at Planetary Scale,Video Streaming|Cloud & RDMA,0.1419,,Video Streaming|CDN & Web
 2023,Sammy: smoothing video traffic to be a friendly internet neighbor,Video Streaming|Traffic Engineering,0.1643,,Video Streaming|TCP and Congestion Control
 2024,Accelerating Model Training in Multi-cluster Environments with Consumer-grade GPUs,AI/ML for Networking,0.0279,,Networking for AI/ML
 2024,Alibaba HPN: A Data Center Network for Large Language Model Training,AI/ML for Networking,0.0225,,Networking for AI/ML|Datacenter Networking
@@ -1467,7 +1467,7 @@ year,title,auto_topics,nmf_score,manual_topic,agent_topics
 2024,Practical Rateless Set Reconciliation,CDN & Web,0.0016,,Miscellaneous
 2024,TraceWeaver: Distributed Request Tracing for Microservices Without Application Modification,CDN & Web,0.0173,,Measurement & Troubleshooting
 2024,Canal Mesh: A Cloud-Scale Sidecar-Free Multi-Tenant Service Mesh Architecture,Cloud & RDMA,0.0839,,Datacenter Networking|Network Virtualization
-2024,"Fast, Scalable, and Accurate Rate Limiter for RDMA NICs",Cloud & RDMA,0.0166,,RDMA|Datacenter Networking
+2024,"Fast, Scalable, and Accurate Rate Limiter for RDMA NICs",Cloud & RDMA,0.0166,,RDMA
 2024,MCCS: A Service-based Approach to Collective Communication for Multi-Tenant Cloud,Cloud & RDMA,0.0835,,Networking for AI/ML|Datacenter Networking
 2024,Triton: A Flexible Hardware Offloading Architecture for Accelerating Apsara vSwitch in Alibaba Cloud,Cloud & RDMA,0.1163,,Network Virtualization|Datacenter Networking
 2024,YuanRong: A Production General-purpose Serverless System for Distributed Applications in the Cloud,Cloud & RDMA,0.102,,Miscellaneous
@@ -1486,11 +1486,11 @@ year,title,auto_topics,nmf_score,manual_topic,agent_topics
 2024,Realizing RotorNet: Toward Practical Microsecond Scale Optical Networking,Miscellaneous,0.0169,,Optical Networks|Datacenter Networking
 2024,The Efficacy of the Connect America Fund in Addressing US Internet Access Inequities,Miscellaneous,0.2638,,Miscellaneous
 2024,The Next Generation of BGP Data Collection Platforms,Miscellaneous,0.2275,,"Routing, BGP, and Routing Security|Measurement & Troubleshooting"
-2024,Understanding the Host Network,Miscellaneous,0.131,,Measurement & Troubleshooting|Datacenter Networking
+2024,Understanding the Host Network,Miscellaneous,0.131,,Datacenter Networking|Measurement & Troubleshooting
 2024,Unveiling the 5G Mid-Band Landscape: From Network Deployment to Performance and Application QoE,Miscellaneous,0.0513,,"Mobile, Wireless, and Cellular|Measurement & Troubleshooting"
 2024,Zoom2Net: Constrained Network Telemetry Imputation,Miscellaneous,0.0131,,Measurement & Troubleshooting|AI/ML for Networking
 2024,ConfMask: Enabling Privacy-Preserving Configuration Sharing via Anonymization,"Mobile, Wireless, and Cellular",0.0272,,Security & Privacy
-2024,In-Network Address Caching for Virtual Networks,"Mobile, Wireless, and Cellular",0.1341,,Network Virtualization
+2024,In-Network Address Caching for Virtual Networks,"Mobile, Wireless, and Cellular",0.1341,,Network Virtualization|Datacenter Networking
 2024,Prudentia: Findings of an Internet Fairness Watchdog,"Mobile, Wireless, and Cellular",0.0438,,Measurement & Troubleshooting
 2024,Principles for Internet Congestion Management,"Mobile, Wireless, and Cellular|Congestion Control",0.2074,,TCP and Congestion Control
 2024,"Algorithms for In-Place, Consistent Network Update",Multicast and Anycast,0.0331,,Software-Defined Networking
@@ -1500,35 +1500,35 @@ year,title,auto_topics,nmf_score,manual_topic,agent_topics
 2024,TopFull: An Adaptive Top-Down Overload Control for SLO-Oriented Microservices,Multicast and Anycast|Congestion Control,0.0524,,Miscellaneous
 2024,dAuth: A Resilient Authentication Architecture for Federated Private Cellular Networks,"Multicast and Anycast|Mobile, Wireless, and Cellular",0.0405,,"Mobile, Wireless, and Cellular|Security & Privacy"
 2024,Efficient Policy-Rich Rate Enforcement with Phantom Queues,Packet Classification and Processing,0.0194,,Packet Classification and Processing|TCP and Congestion Control
-2024,Turbo: Efficient Communication Framework for Large-scale Data Processing Cluster,Packet Classification and Processing,0.0098,,Networking for AI/ML|Datacenter Networking
+2024,Turbo: Efficient Communication Framework for Large-scale Data Processing Cluster,Packet Classification and Processing,0.0098,,Networking for AI/ML
 2024,P4runpro: Enabling Runtime Programmability for RMT Programmable Switches,Programmable Switches,0.2449,,Programmable Switches
 2024,A Decentralized SDN Architecture for the WAN,"Routing, BGP, and Routing Security",0.1594,,"Software-Defined Networking|Routing, BGP, and Routing Security"
 2024,vPIFO: Virtualized Packet Scheduler for Programmable Hierarchical Scheduling in High-Speed Networks,"Routing, BGP, and Routing Security|Packet Classification and Processing|Programmable Switches",0.0779,,Programmable Switches|Packet Classification and Processing
 2024,Expresso: Comprehensively Reasoning About External Routes Using Symbolic Simulation,Software-Defined Networking,0.115,,"Routing, BGP, and Routing Security|Testing & Verification"
-2024,NetEdit: An Orchestration Platform for eBPF Network Functions at Scale,Software-Defined Networking,0.025,,Software-Defined Networking|Network Virtualization
+2024,NetEdit: An Orchestration Platform for eBPF Network Functions at Scale,Software-Defined Networking,0.025,,Network Virtualization|Software-Defined Networking
 2024,Uniform-Cost Multi-Path Routing for Reconfigurable Data Center Networks,"Software-Defined Networking|Routing, BGP, and Routing Security",0.109,,"Datacenter Networking|Routing, BGP, and Routing Security"
 2024,"An exabyte a day: throughput-oriented, large scale, managed data transfers with Effingo",TCP & Multipath,0.029,,Datacenter Networking|TCP and Congestion Control
 2024,"Bad Packets Come Back, Worse Ones Don&apos;t",TCP & Multipath,0.0156,,Security & Privacy|Measurement & Troubleshooting
 2024,SUSS: Improving TCP Performance by Speeding Up Slow-Start,TCP & Multipath,0.1806,,TCP and Congestion Control
-2024,"Shale: A Practical, Scalable Oblivious Reconfigurable Network",TCP & Multipath,0.0057,,Datacenter Networking|Security & Privacy
+2024,"Shale: A Practical, Scalable Oblivious Reconfigurable Network",TCP & Multipath,0.0057,,Security & Privacy|Datacenter Networking
 2024,IPD: Detecting Traffic Ingress Points at ISPs,Traffic Engineering,0.1398,,"Measurement & Troubleshooting|Routing, BGP, and Routing Security"
 2024,RedTE: Mitigating Subsecond Traffic Bursts with Real-time and Distributed Traffic Engineering,Traffic Engineering,0.2656,,"Routing, BGP, and Routing Security|Datacenter Networking"
 2024,MegaTE: Extending WAN Traffic Engineering to Millions of Endpoints in Virtualized Cloud,Traffic Engineering|Cloud & RDMA,0.1736,,"Routing, BGP, and Routing Security|Network Virtualization"
-2024,FIGRET: Fine-Grained Robustness-Enhanced Traffic Engineering,Traffic Engineering|Datacenter Transport,0.1756,,"Routing, BGP, and Routing Security"
-2024,A General and Efficient Approach to Verifying Traffic Load Properties under Arbitrary k Failures,Traffic Engineering|Load Balancing,0.0963,,"Routing, BGP, and Routing Security|Testing & Verification"
+2024,FIGRET: Fine-Grained Robustness-Enhanced Traffic Engineering,Traffic Engineering|Datacenter Transport,0.1756,,"Routing, BGP, and Routing Security|Datacenter Networking"
+2024,A General and Efficient Approach to Verifying Traffic Load Properties under Arbitrary k Failures,Traffic Engineering|Load Balancing,0.0963,,"Testing & Verification|Routing, BGP, and Routing Security"
 2024,"Dissecting Carrier Aggregation in 5G Networks: Measurement, QoE Implications and Prediction",Video Streaming,0.0253,,"Mobile, Wireless, and Cellular|Measurement & Troubleshooting"
 2024,SODA: An Adaptive Bitrate Controller for Consistent High-Quality Video Streaming,Video Streaming,0.2602,,Video Streaming
 2024,Ten years of the Venezuelan crisis - An Internet perspective,Video Streaming,0.0089,,Measurement & Troubleshooting
 2024,Transferable Neural WAN TE for Changing Topologies,Video Streaming,0.0365,,"AI/ML for Networking|Routing, BGP, and Routing Security"
 2024,CacheGen: KV Cache Compression and Streaming for Fast Large Language Model Serving,Video Streaming|Multicast and Anycast,0.053,,Networking for AI/ML
 2025,Astral: A Datacenter Infrastructure for Large Language Model Training at Scale,AI/ML for Networking,0.0347,,Networking for AI/ML|Datacenter Networking
-2025,DistTrain: Addressing Model and Data Heterogeneity with Disaggregated Training for Multimodal Large Language Models,AI/ML for Networking,0.0243,,Networking for AI/ML|Datacenter Networking
+2025,DistTrain: Addressing Model and Data Heterogeneity with Disaggregated Training for Multimodal Large Language Models,AI/ML for Networking,0.0243,,Networking for AI/ML
 2025,From ATOP to ZCube: Automated Topology Optimization Pipeline and A Highly Cost-Effective Network Topology for Large Model Training,AI/ML for Networking,0.029,,Networking for AI/ML|Datacenter Networking
 2025,HACK: Homomorphic Acceleration via Compression of the Key-Value Cache for Disaggregated LLM Inference,AI/ML for Networking,0.0368,,Networking for AI/ML
-2025,MixNet: A Runtime Reconfigurable Optical-Electrical Fabric for Distributed Mixture-of-Experts Training,AI/ML for Networking,0.0389,,Networking for AI/ML|Optical Networks
+2025,MixNet: A Runtime Reconfigurable Optical-Electrical Fabric for Distributed Mixture-of-Experts Training,AI/ML for Networking,0.0389,,Networking for AI/ML|Datacenter Networking
 2025,Pegasus: A Universal Framework for Scalable Deep Learning Inference on the Dataplane,AI/ML for Networking,0.3125,,Networking for AI/ML|Programmable Switches
-2025,SkeletonHunter: Diagnosing and Localizing Network Failures in Containerized Large Model Training,AI/ML for Networking,0.0256,,Networking for AI/ML|Measurement & Troubleshooting
-2025,AoRA: AI-on-RAN for Backhaul-free Edge Inference,AI/ML for Networking|Load Balancing,0.0604,,"Mobile, Wireless, and Cellular|Networking for AI/ML"
+2025,SkeletonHunter: Diagnosing and Localizing Network Failures in Containerized Large Model Training,AI/ML for Networking,0.0256,,Measurement & Troubleshooting|Networking for AI/ML
+2025,AoRA: AI-on-RAN for Backhaul-free Edge Inference,AI/ML for Networking|Load Balancing,0.0604,,"Mobile, Wireless, and Cellular|AI/ML for Networking"
 2025,ByteScale: Communication-Efficient Scaling of LLM Training with a 2048K Context Length on 16384 GPUs,"AI/ML for Networking|Mobile, Wireless, and Cellular",0.0466,,Networking for AI/ML
 2025,The Sweet Danger of Sugar: Debunking Representation Learning for Encrypted Traffic Classification,AI/ML for Networking|Traffic Engineering|Packet Classification and Processing,0.1486,,AI/ML for Networking|Security & Privacy
 2025,Formalizing Dependence of Web Infrastructure,CDN & Web,0.096,,CDN & Web|Testing & Verification
@@ -1536,15 +1536,15 @@ year,title,auto_topics,nmf_score,manual_topic,agent_topics
 2025,Alibaba Stellar: A New Generation RDMA Network for Cloud AI,Cloud & RDMA,0.1311,,RDMA|Networking for AI/ML
 2025,Hawkeye: Diagnosing RDMA Network Performance Anomalies with PFC Provenance,Cloud & RDMA,0.0136,,RDMA|Measurement & Troubleshooting
 2025,Network Support For Scalable And High Performance Cloud Exchanges,Cloud & RDMA,0.0944,,Datacenter Networking
-2025,Palladium: A DPU-enabled Multi-Tenant Serverless Cloud over Zero-copy Multi-node RDMA Fabrics,Cloud & RDMA,0.0979,,RDMA|Network Virtualization
+2025,Palladium: A DPU-enabled Multi-Tenant Serverless Cloud over Zero-copy Multi-node RDMA Fabrics,Cloud & RDMA,0.0979,,RDMA|Datacenter Networking
 2025,SCX: Stateless KV-Cache Encoding for Cloud-Scale Confidential Transformer Serving,Cloud & RDMA,0.1092,,Networking for AI/ML
 2025,SkyNet: Analyzing Alert Flooding from Severe Network Failures in Large Cloud Infrastructures,Cloud & RDMA,0.118,,Measurement & Troubleshooting|Datacenter Networking
-2025,ZooRoute: Enhancing Cloud-Scale Network Reliability via Overlay Proactive Rerouting,Cloud & RDMA,0.1046,,"Datacenter Networking|Routing, BGP, and Routing Security"
+2025,ZooRoute: Enhancing Cloud-Scale Network Reliability via Overlay Proactive Rerouting,Cloud & RDMA,0.1046,,"Routing, BGP, and Routing Security|Datacenter Networking"
 2025,Hermes: Enhancing Layer-7 Cloud Load Balancers with Userspace-Directed I/O Event Notification,Cloud & RDMA|Load Balancing,0.1099,,Datacenter Networking
 2025,CClinguist: An Expert-Free Framework for Future-Compatible Congestion Control Algorithm Identification,Congestion Control,0.1788,,TCP and Congestion Control|AI/ML for Networking
 2025,LeoCC: Making Internet Congestion Control Robust to LEO Satellite Dynamics,Congestion Control,0.1676,,TCP and Congestion Control|Satellite Networks
 2025,ACE: Sending Burstiness Control for High-Quality Real-time Communication,Congestion Control|Multicast and Anycast,0.0438,,TCP and Congestion Control
-2025,SGLB: Scalable and Robust Global Load Balancing in Commodity AI Clusters,Load Balancing,0.247,,Networking for AI/ML
+2025,SGLB: Scalable and Robust Global Load Balancing in Commodity AI Clusters,Load Balancing,0.247,,Networking for AI/ML|Datacenter Networking
 2025,Albatross: A Containerized Cloud Gateway Platform with FPGA-accelerated Packet-level Load Balancing,Load Balancing|Cloud & RDMA|Packet Classification and Processing,0.2256,,Datacenter Networking|Packet Classification and Processing
 2025,Nezha: SmartNIC-based Virtual Switch Load Sharing,"Load Balancing|Mobile, Wireless, and Cellular|Datacenter Transport",0.1087,,Network Virtualization|Datacenter Networking
 2025,Designing Transport-Level Encryption for Datacenter Networks,Low-Latency Transport,0.0549,,Datacenter Networking|Security & Privacy
@@ -1562,7 +1562,7 @@ year,title,auto_topics,nmf_score,manual_topic,agent_topics
 2025,MegaScale-Infer: Efficient Mixture-of-Experts Model Serving with Disaggregated Expert Parallelism,Miscellaneous,0.0087,,Networking for AI/ML
 2025,Mobile Underwater Backscatter Networking,Miscellaneous,0.1918,,"Mobile, Wireless, and Cellular"
 2025,Mosaic: Breaking the Optics versus Copper Trade-off with a Wide-and-Slow Architecture and MicroLEDs,Miscellaneous,0.1428,,Datacenter Networking|Link and Physical Layer
-2025,Orderlock: A New Type of Deadlock and its Implications on High Performance Network Protocol Design,Miscellaneous,0.0048,,Miscellaneous
+2025,Orderlock: A New Type of Deadlock and its Implications on High Performance Network Protocol Design,Miscellaneous,0.0048,,RDMA|TCP and Congestion Control
 2025,Towards LLM-Based Failure Localization in Production-Scale Networks,Miscellaneous,0.013,,AI/ML for Networking|Measurement & Troubleshooting
 2025,Towards Next-Generation Global IoT: Empowering Massive Connectivity with Harmonious Multi-Network Coexistence,Miscellaneous,0.0263,,"Mobile, Wireless, and Cellular"
 2025,RANBooster: Democratizing advanced cellular connectivity through fronthaul middleboxes,Miscellaneous|Multicast and Anycast,0.0739,,"Mobile, Wireless, and Cellular"
@@ -1574,7 +1574,7 @@ year,title,auto_topics,nmf_score,manual_topic,agent_topics
 2025,S2: A Distributed Configuration Verifier for Hyper-Scale Networks,"Mobile, Wireless, and Cellular",0.028,,Testing & Verification
 2025,SpliDT: Partitioned Decision Trees for Scalable Stateful Inference at Line Rate,"Mobile, Wireless, and Cellular|AI/ML for Networking",0.0589,,Programmable Switches|AI/ML for Networking
 2025,Fornax: A Hardware-Centric Session Management in Large Public Cloud Network,"Mobile, Wireless, and Cellular|Cloud & RDMA",0.1646,,Datacenter Networking
-2025,Revisiting RDMA Reliability for Lossy Fabrics,"Mobile, Wireless, and Cellular|Cloud & RDMA",0.0406,,RDMA
+2025,Revisiting RDMA Reliability for Lossy Fabrics,"Mobile, Wireless, and Cellular|Cloud & RDMA",0.0406,,RDMA|TCP and Congestion Control
 2025,Scaling SCIERA: A Journey Through the Deployment of a Next-generation Network,"Mobile, Wireless, and Cellular|Miscellaneous",0.0607,,Miscellaneous
 2025,DNSLogzip: A Novel Approach to Fast and High-Ratio Compression for DNS Logs,Multicast and Anycast,0.0472,,Measurement & Troubleshooting
 2025,"New Evolution of Hoyan: Enhancing Scalability, Usability, and Accuracy for Alibaba&apos;s Global WAN Verification",Multicast and Anycast,0.0411,,Testing & Verification
@@ -1584,9 +1584,9 @@ year,title,auto_topics,nmf_score,manual_topic,agent_topics
 2025,HardMesh: Enabling High-performance Service Mesh Ingress Processing with SmartNICs,Packet Classification and Processing,0.0152,,Network Virtualization|Packet Classification and Processing
 2025,"Hummingbird: Fast, Flexible, and Fair Inter-Domain Bandwidth Reservations",Packet Classification and Processing,0.2578,,"Routing, BGP, and Routing Security"
 2025,NPC: Rethinking Dataplane through Network-aware Packet Classification,Packet Classification and Processing,0.231,,Packet Classification and Processing
-2025,InfiniteHBD: Building Datacenter-Scale High-Bandwidth Domain for LLM with Optical Circuit Switching Transceivers,Packet Classification and Processing|AI/ML for Networking,0.0792,,Datacenter Networking|Networking for AI/ML
+2025,InfiniteHBD: Building Datacenter-Scale High-Bandwidth Domain for LLM with Optical Circuit Switching Transceivers,Packet Classification and Processing|AI/ML for Networking,0.0792,,Networking for AI/ML|Datacenter Networking
 2025,Inter-domain Routing with Extensible Criteria,"Packet Classification and Processing|Routing, BGP, and Routing Security",0.3516,,"Routing, BGP, and Routing Security"
-2025,Achieving High-Speed and Robust Encrypted Traffic Anomaly Detection with Programmable Switches,Programmable Switches|Traffic Engineering|AI/ML for Networking,0.1693,,Programmable Switches|Security & Privacy
+2025,Achieving High-Speed and Robust Encrypted Traffic Anomaly Detection with Programmable Switches,Programmable Switches|Traffic Engineering|AI/ML for Networking,0.1693,,Programmable Switches|Security & Privacy|Measurement & Troubleshooting
 2025,Carbon- and Precedence-Aware Scheduling for Data Processing Clusters,"Routing, BGP, and Routing Security",0.0857,,Miscellaneous
 2025,Coflow Scheduling for LLM Training,"Routing, BGP, and Routing Security",0.1426,,Networking for AI/ML
 2025,ResCCL: Resource-Efficient Scheduling for Collective Communication,"Routing, BGP, and Routing Security",0.1084,,Networking for AI/ML
