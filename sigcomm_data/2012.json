@@ -1,470 +1,1845 @@
-{
-"result":{
-"query":":facetid:toc:\"db/conf/sigcomm/sigcomm2012.bht\"",
-"status":{
-"@code":"200",
-"text":"OK"
-},
-"time":{
-"@unit":"msecs",
-"text":"1.67"
-},
-"completions":{
-"@total":"1",
-"@computed":"1",
-"@sent":"1",
-"c":{
-"@sc":"73",
-"@dc":"73",
-"@oc":"73",
-"@id":"56714857",
-"text":":facetid:toc:db/conf/sigcomm/sigcomm2012.bht"
-}
-},
-"hits":{
-"@total":"73",
-"@computed":"73",
-"@sent":"73",
-"@first":"0",
-"hit":[{
-"@score":"1",
-"@id":"5915502",
-"info":{"authors":{"author":[{"@pid":"13/9081","text":"Bernhard Ager"},{"@pid":"93/1956","text":"Nikolaos Chatzis"},{"@pid":"f/AnjaFeldmann","text":"Anja Feldmann"},{"@pid":"13/10586","text":"Nadi Sarrar"},{"@pid":"87/6218","text":"Steve Uhlig"},{"@pid":"w/WalterWillinger","text":"Walter Willinger"}]},"title":"Anatomy of a large european IXP.","venue":"SIGCOMM","pages":"163-174","year":"2012","type":"Conference and Workshop Papers","access":"closed","key":"conf/sigcomm/AgerCFSUW12","doi":"10.1145/2342356.2342393","ee":"https://doi.org/10.1145/2342356.2342393","url":"https://dblp.org/rec/conf/sigcomm/AgerCFSUW12"},
-"url":"URL#5915502"
-},
-{
-"@score":"1",
-"@id":"5915503",
-"info":{"authors":{"author":[{"@pid":"49/4653-1","text":"Mohamed Ahmed 0001"},{"@pid":"80/5046","text":"Felipe Huici"},{"@pid":"35/6458","text":"Armin Jahanpanah"}]},"title":"Enabling dynamic network processing with clickOS.","venue":"SIGCOMM","pages":"293-294","year":"2012","type":"Conference and Workshop Papers","access":"closed","key":"conf/sigcomm/AhmedHJ12","doi":"10.1145/2342356.2342416","ee":"https://doi.org/10.1145/2342356.2342416","url":"https://dblp.org/rec/conf/sigcomm/AhmedHJ12"},
-"url":"URL#5915503"
-},
-{
-"@score":"1",
-"@id":"5915508",
-"info":{"authors":{"author":[{"@pid":"b/PeterBodik","text":"Peter Bodík"},{"@pid":"65/5280","text":"Ishai Menache"},{"@pid":"42/1518","text":"Mosharaf Chowdhury"},{"@pid":"01/9985","text":"Pradeepkumar Mani"},{"@pid":"65/1459","text":"David A. Maltz"},{"@pid":"s/IonStoica","text":"Ion Stoica"}]},"title":"Surviving failures in bandwidth-constrained datacenters.","venue":"SIGCOMM","pages":"431-442","year":"2012","type":"Conference and Workshop Papers","access":"closed","key":"conf/sigcomm/BodikMCMMS12","doi":"10.1145/2342356.2342439","ee":"https://doi.org/10.1145/2342356.2342439","url":"https://dblp.org/rec/conf/sigcomm/BodikMCMMS12"},
-"url":"URL#5915508"
-},
-{
-"@score":"1",
-"@id":"5915510",
-"info":{"authors":{"author":[{"@pid":"192/6744","text":"Anthony Brown 0001"},{"@pid":"28/5155","text":"Richard Mortier"},{"@pid":"r/TomRodden","text":"Tom Rodden"}]},"title":"MultiNet: usable and secure WiFi device association.","venue":"SIGCOMM","pages":"275-276","year":"2012","type":"Conference and Workshop Papers","access":"closed","key":"conf/sigcomm/BrownMR12","doi":"10.1145/2342356.2342407","ee":"https://doi.org/10.1145/2342356.2342407","url":"https://dblp.org/rec/conf/sigcomm/BrownMR12"},
-"url":"URL#5915510"
-},
-{
-"@score":"1",
-"@id":"5915512",
-"info":{"authors":{"author":[{"@pid":"117/4294","text":"Amir Chaudhry"},{"@pid":"32/1528","text":"Anil Madhavapeddy"},{"@pid":"17/8276","text":"Charalampos Rotsos"},{"@pid":"28/5155","text":"Richard Mortier"},{"@pid":"22/8574","text":"Andrius Aucinas"},{"@pid":"c/JonCrowcroft","text":"Jon Crowcroft"},{"@pid":"117/4326","text":"Sebastian Probst Eide"},{"@pid":"69/6457","text":"Steven Hand 0001"},{"@pid":"95/2279-2","text":"Andrew W. Moore 0002"},{"@pid":"50/7563","text":"Narseo Vallina-Rodriguez"}]},"title":"Signposts: end-to-end networking in a world of middleboxes.","venue":"SIGCOMM","pages":"83-84","year":"2012","type":"Conference and Workshop Papers","access":"closed","key":"conf/sigcomm/ChaudhryMRMACEHMV12","doi":"10.1145/2342356.2342371","ee":"https://doi.org/10.1145/2342356.2342371","url":"https://dblp.org/rec/conf/sigcomm/ChaudhryMRMACEHMV12"},
-"url":"URL#5915512"
-},
-{
-"@score":"1",
-"@id":"5915514",
-"info":{"authors":{"author":[{"@pid":"35/10805","text":"Asaf Cidon"},{"@pid":"75/3719","text":"Kanthi Nagaraj"},{"@pid":"50/1133","text":"Sachin Katti"},{"@pid":"56/2613","text":"Pramod Viswanath"}]},"title":"Flashback: decoupled lightweight wireless control.","venue":"SIGCOMM","pages":"223-234","year":"2012","type":"Conference and Workshop Papers","access":"closed","key":"conf/sigcomm/CidonNKV12","doi":"10.1145/2342356.2342400","ee":"https://doi.org/10.1145/2342356.2342400","url":"https://dblp.org/rec/conf/sigcomm/CidonNKV12"},
-"url":"URL#5915514"
-},
-{
-"@score":"1",
-"@id":"5915515",
-"info":{"authors":{"author":[{"@pid":"63/4153","text":"Florin Ciucu"},{"@pid":"s/JensBSchmitt","text":"Jens B. Schmitt"}]},"title":"Perspectives on network calculus: no free lunch, but still good value.","venue":"SIGCOMM","pages":"311-322","year":"2012","type":"Conference and Workshop Papers","access":"closed","key":"conf/sigcomm/CiucuS12","doi":"10.1145/2342356.2342426","ee":"https://doi.org/10.1145/2342356.2342426","url":"https://dblp.org/rec/conf/sigcomm/CiucuS12"},
-"url":"URL#5915515"
-},
-{
-"@score":"1",
-"@id":"5915516",
-"info":{"authors":{"author":[{"@pid":"97/8395","text":"Sourav Kumar Dandapat"},{"@pid":"117/4358","text":"Sanyam Jain"},{"@pid":"19/6964","text":"Romit Roy Choudhury"},{"@pid":"52/6987","text":"Niloy Ganguly"}]},"title":"Distributed content storage for just-in-time streaming.","venue":"SIGCOMM","pages":"77-78","year":"2012","type":"Conference and Workshop Papers","access":"closed","key":"conf/sigcomm/DandapatJCG12","doi":"10.1145/2342356.2342368","ee":"https://doi.org/10.1145/2342356.2342368","url":"https://dblp.org/rec/conf/sigcomm/DandapatJCG12"},
-"url":"URL#5915516"
-},
-{
-"@score":"1",
-"@id":"5915517",
-"info":{"authors":{"author":[{"@pid":"21/7538","text":"Vacha Dave"},{"@pid":"42/5459-2","text":"Saikat Guha 0002"},{"@pid":"91/3045-1","text":"Yin Zhang 0001"}]},"title":"Measuring and fingerprinting click-spam in ad networks.","venue":"SIGCOMM","pages":"175-186","year":"2012","type":"Conference and Workshop Papers","access":"closed","key":"conf/sigcomm/DaveGZ12","doi":"10.1145/2342356.2342394","ee":"https://doi.org/10.1145/2342356.2342394","url":"https://dblp.org/rec/conf/sigcomm/DaveGZ12"},
-"url":"URL#5915517"
-},
-{
-"@score":"1",
-"@id":"5915518",
-"info":{"authors":{"author":{"@pid":"83/8081","text":"Philipp M. Eittenberger"}},"title":"RaptorStream: boosting mobile peer-to-peer streaming with raptor codes.","venue":"SIGCOMM","pages":"291-292","year":"2012","type":"Conference and Workshop Papers","access":"closed","key":"conf/sigcomm/Eittenberger12","doi":"10.1145/2342356.2342415","ee":"https://doi.org/10.1145/2342356.2342415","url":"https://dblp.org/rec/conf/sigcomm/Eittenberger12"},
-"url":"URL#5915518"
-},
-{
-"@score":"1",
-"@id":"5915520",
-"info":{"authors":{"author":[{"@pid":"41/8609","text":"Robert Escriva"},{"@pid":"34/2603-1","text":"Bernard Wong 0001"},{"@pid":"s/EminGunSirer","text":"Emin Gün Sirer"}]},"title":"HyperDex: a distributed, searchable key-value store.","venue":"SIGCOMM","pages":"25-36","year":"2012","type":"Conference and Workshop Papers","access":"closed","key":"conf/sigcomm/EscrivaWS12","doi":"10.1145/2342356.2342360","ee":"https://doi.org/10.1145/2342356.2342360","url":"https://dblp.org/rec/conf/sigcomm/EscrivaWS12"},
-"url":"URL#5915520"
-},
-{
-"@score":"1",
-"@id":"5915522",
-"info":{"authors":{"author":[{"@pid":"69/7545","text":"Nathan Farrington"},{"@pid":"09/313","text":"George Porter"},{"@pid":"44/4862","text":"Pang-Chen Sun"},{"@pid":"117/4329","text":"Alex Forencich"},{"@pid":"24/296","text":"Joseph E. Ford"},{"@pid":"30/3427","text":"Yeshaiahu Fainman"},{"@pid":"20/8397","text":"George Papen"},{"@pid":"v/AminVahdat","text":"Amin Vahdat"}]},"title":"A demonstration of ultra-low-latency data center optical circuit switching.","venue":"SIGCOMM","pages":"95-96","year":"2012","type":"Conference and Workshop Papers","access":"closed","key":"conf/sigcomm/FarringtonPSFFFPV12","doi":"10.1145/2342356.2342377","ee":"https://doi.org/10.1145/2342356.2342377","url":"https://dblp.org/rec/conf/sigcomm/FarringtonPSFFFPV12"},
-"url":"URL#5915522"
-},
-{
-"@score":"1",
-"@id":"5915525",
-"info":{"authors":{"author":[{"@pid":"117/4299","text":"Wenliang Fu"},{"@pid":"46/550","text":"Tian Song"}]},"title":"A frequency adjustment architecture for energy efficient router.","venue":"SIGCOMM","pages":"107-108","year":"2012","type":"Conference and Workshop Papers","access":"closed","key":"conf/sigcomm/FuS12","doi":"10.1145/2342356.2342383","ee":"https://doi.org/10.1145/2342356.2342383","url":"https://dblp.org/rec/conf/sigcomm/FuS12"},
-"url":"URL#5915525"
-},
-{
-"@score":"1",
-"@id":"5915526",
-"info":{"authors":{"author":[{"@pid":"117/4352","text":"Peter Xiang Gao"},{"@pid":"74/6860","text":"Andrew R. Curtis"},{"@pid":"34/2603-1","text":"Bernard Wong 0001"},{"@pid":"59/739","text":"Srinivasan Keshav"}]},"title":"It&apos;s not easy being green.","venue":"SIGCOMM","pages":"211-222","year":"2012","type":"Conference and Workshop Papers","access":"closed","key":"conf/sigcomm/GaoCWK12","doi":"10.1145/2342356.2342398","ee":"https://doi.org/10.1145/2342356.2342398","url":"https://dblp.org/rec/conf/sigcomm/GaoCWK12"},
-"url":"URL#5915526"
-},
-{
-"@score":"1",
-"@id":"5915527",
-"info":{"authors":{"author":[{"@pid":"71/4226-2","text":"Ali Ghodsi 0002"},{"@pid":"45/4044","text":"Vyas Sekar"},{"@pid":"36/2133","text":"Matei Zaharia"},{"@pid":"s/IonStoica","text":"Ion Stoica"}]},"title":"Multi-resource fair queueing for packet processing.","venue":"SIGCOMM","pages":"1-12","year":"2012","type":"Conference and Workshop Papers","access":"closed","key":"conf/sigcomm/GhodsiSZS12","doi":"10.1145/2342356.2342358","ee":"https://doi.org/10.1145/2342356.2342358","url":"https://dblp.org/rec/conf/sigcomm/GhodsiSZS12"},
-"url":"URL#5915527"
-},
-{
-"@score":"1",
-"@id":"5915530",
-"info":{"authors":{"author":[{"@pid":"50/10842","text":"Harjot Gill"},{"@pid":"54/208","text":"Dong Lin"},{"@pid":"117/4273","text":"Lohit Sarna"},{"@pid":"18/2255","text":"Robert Mead"},{"@pid":"117/4330","text":"Kenton C. T. Lee"},{"@pid":"75/3108","text":"Boon Thau Loo"}]},"title":"SP4: scalable programmable packet processing platform.","venue":"SIGCOMM","pages":"75-76","year":"2012","type":"Conference and Workshop Papers","access":"closed","key":"conf/sigcomm/GillLSMLL12","doi":"10.1145/2342356.2342367","ee":"https://doi.org/10.1145/2342356.2342367","url":"https://dblp.org/rec/conf/sigcomm/GillLSMLL12"},
-"url":"URL#5915530"
-},
-{
-"@score":"1",
-"@id":"5915531",
-"info":{"authors":{"author":[{"@pid":"117/4351","text":"Robert Grandl"},{"@pid":"12/5388","text":"Dongsu Han"},{"@pid":"09/260","text":"Suk-Bok Lee"},{"@pid":"57/2227","text":"Hyeontaek Lim"},{"@pid":"44/11406","text":"Michel Machado"},{"@pid":"77/8397","text":"Matthew K. Mukerjee"},{"@pid":"39/457","text":"David Naylor"}]},"title":"Supporting network evolution and incremental deployment with XIA.","venue":"SIGCOMM","pages":"281-282","year":"2012","type":"Conference and Workshop Papers","access":"closed","key":"conf/sigcomm/GrandlHLLMMN12","doi":"10.1145/2342356.2342410","ee":"https://doi.org/10.1145/2342356.2342410","url":"https://dblp.org/rec/conf/sigcomm/GrandlHLLMMN12"},
-"url":"URL#5915531"
-},
-{
-"@score":"1",
-"@id":"5915532",
-"info":{"authors":{"author":{"@pid":"117/4261","text":"Matthew P. Grosvenor"}},"title":"uvNIC: rapid prototyping network interface controller device drivers.","venue":"SIGCOMM","pages":"307-308","year":"2012","type":"Conference and Workshop Papers","access":"closed","key":"conf/sigcomm/Grosvenor12","doi":"10.1145/2342356.2342423","ee":"https://doi.org/10.1145/2342356.2342423","url":"https://dblp.org/rec/conf/sigcomm/Grosvenor12"},
-"url":"URL#5915532"
-},
-{
-"@score":"1",
-"@id":"5915533",
-"info":{"authors":{"author":[{"@pid":"14/3250","text":"Alexander J. T. Gurney"},{"@pid":"117/4257","text":"Xianglong Han"},{"@pid":"37/4190-25","text":"Yang Li 0025"},{"@pid":"75/3108","text":"Boon Thau Loo"}]},"title":"Route shepherd: stability hints for the control plane.","venue":"SIGCOMM","pages":"91-92","year":"2012","type":"Conference and Workshop Papers","access":"closed","key":"conf/sigcomm/GurneyHLL12","doi":"10.1145/2342356.2342375","ee":"https://doi.org/10.1145/2342356.2342375","url":"https://dblp.org/rec/conf/sigcomm/GurneyHLL12"},
-"url":"URL#5915533"
-},
-{
-"@score":"1",
-"@id":"5915534",
-"info":{"authors":{"author":[{"@pid":"81/8912","text":"Gonca Gürsun"},{"@pid":"12/9876","text":"Natali Ruchansky"},{"@pid":"t/EvimariaTerzi","text":"Evimaria Terzi"},{"@pid":"c/MarkCrovella","text":"Mark Crovella"}]},"title":"Inferring visibility: who&apos;s (not) talking to whom?","venue":"SIGCOMM","pages":"151-162","year":"2012","type":"Conference and Workshop Papers","access":"closed","key":"conf/sigcomm/GursunRTC12","doi":"10.1145/2342356.2342392","ee":"https://doi.org/10.1145/2342356.2342392","url":"https://dblp.org/rec/conf/sigcomm/GursunRTC12"},
-"url":"URL#5915534"
-},
-{
-"@score":"1",
-"@id":"5915536",
-"info":{"authors":{"author":[{"@pid":"30/4930","text":"Sangtae Ha"},{"@pid":"57/3852-4","text":"Soumya Sen 0004"},{"@pid":"40/9937","text":"Carlee Joe-Wong"},{"@pid":"117/4355","text":"Youngbin Im"},{"@pid":"61/5309","text":"Mung Chiang"}]},"title":"TUBE: time-dependent pricing for mobile data.","venue":"SIGCOMM","pages":"247-258","year":"2012","type":"Conference and Workshop Papers","access":"closed","key":"conf/sigcomm/HaSJIC12","doi":"10.1145/2342356.2342402","ee":"https://doi.org/10.1145/2342356.2342402","url":"https://dblp.org/rec/conf/sigcomm/HaSJIC12"},
-"url":"URL#5915536"
-},
-{
-"@score":"1",
-"@id":"5915540",
-"info":{"authors":{"author":[{"@pid":"39/4858","text":"Chi-Yao Hong"},{"@pid":"09/384","text":"Matthew Caesar 0001"},{"@pid":"g/BrightenGodfrey","text":"Brighten Godfrey"}]},"title":"Finishing flows quickly with preemptive scheduling.","venue":"SIGCOMM","pages":"127-138","year":"2012","type":"Conference and Workshop Papers","access":"closed","key":"conf/sigcomm/HongCG12","doi":"10.1145/2342356.2342389","ee":"https://doi.org/10.1145/2342356.2342389","url":"https://dblp.org/rec/conf/sigcomm/HongCG12"},
-"url":"URL#5915540"
-},
-{
-"@score":"1",
-"@id":"5915541",
-"info":{"authors":{"author":[{"@pid":"91/9976","text":"Steven Siying Hong"},{"@pid":"11/11410","text":"Jeffrey Mehlman"},{"@pid":"50/1133","text":"Sachin Rajsekhar Katti"}]},"title":"Picasso: flexible RF and spectrum slicing.","venue":"SIGCOMM","pages":"37-48","year":"2012","type":"Conference and Workshop Papers","access":"closed","key":"conf/sigcomm/HongMK12","doi":"10.1145/2342356.2342362","ee":"https://doi.org/10.1145/2342356.2342362","url":"https://dblp.org/rec/conf/sigcomm/HongMK12"},
-"url":"URL#5915541"
-},
-{
-"@score":"1",
-"@id":"5915542",
-"info":{"authors":{"author":[{"@pid":"91/9976","text":"Steven Siying Hong"},{"@pid":"11/11410","text":"Jeffrey Mehlman"},{"@pid":"50/1133","text":"Sachin Rajsekhar Katti"}]},"title":"Picasso: flexible RF and spectrum slicing.","venue":"SIGCOMM","pages":"283-284","year":"2012","type":"Conference and Workshop Papers","access":"closed","key":"conf/sigcomm/HongMK12a","doi":"10.1145/2342356.2342411","ee":"https://doi.org/10.1145/2342356.2342411","url":"https://dblp.org/rec/conf/sigcomm/HongMK12a"},
-"url":"URL#5915542"
-},
-{
-"@score":"1",
-"@id":"5915543",
-"info":{"authors":{"author":[{"@pid":"80/5046","text":"Felipe Huici"},{"@pid":"73/4724","text":"Andrea Di Pietro"},{"@pid":"56/5974","text":"Brian Trammell"},{"@pid":"h/JoseMariaGomezHidalgo","text":"José María Gómez Hidalgo"},{"@pid":"117/4235","text":"Daniel Martinez Ruiz"},{"@pid":"58/1481","text":"Nico d&apos;Heureuse"}]},"title":"Blockmon: a high-performance composable network traffic measurement system.","venue":"SIGCOMM","pages":"79-80","year":"2012","type":"Conference and Workshop Papers","access":"closed","key":"conf/sigcomm/HuiciPTHRd12","doi":"10.1145/2342356.2342369","ee":"https://doi.org/10.1145/2342356.2342369","url":"https://dblp.org/rec/conf/sigcomm/HuiciPTHRd12"},
-"url":"URL#5915543"
-},
-{
-"@score":"1",
-"@id":"5915545",
-"info":{"authors":{"author":[{"@pid":"22/8852","text":"Michael Jarschel"},{"@pid":"76/1731","text":"Rastin Pries"}]},"title":"An OpenFlow-based energy-efficient data center approach.","venue":"SIGCOMM","pages":"87-88","year":"2012","type":"Conference and Workshop Papers","access":"closed","key":"conf/sigcomm/JarschelP12","doi":"10.1145/2342356.2342373","ee":"https://doi.org/10.1145/2342356.2342373","url":"https://dblp.org/rec/conf/sigcomm/JarschelP12"},
-"url":"URL#5915545"
-},
-{
-"@score":"1",
-"@id":"5915547",
-"info":{"authors":{"author":[{"@pid":"98/11186","text":"Nanxi Kang"},{"@pid":"44/1523","text":"Joshua Reich"},{"@pid":"r/JenniferRexford","text":"Jennifer Rexford"},{"@pid":"53/5714-1","text":"David Walker 0001"}]},"title":"Policy transformation in software defined networks.","venue":"SIGCOMM","pages":"309-310","year":"2012","type":"Conference and Workshop Papers","access":"closed","key":"conf/sigcomm/KangRRW12","doi":"10.1145/2342356.2342424","ee":"https://doi.org/10.1145/2342356.2342424","url":"https://dblp.org/rec/conf/sigcomm/KangRRW12"},
-"url":"URL#5915547"
-},
-{
-"@score":"1",
-"@id":"5915548",
-"info":{"authors":{"author":[{"@pid":"66/2080","text":"Ethan Katz-Bassett"},{"@pid":"13/4360","text":"Colin Scott"},{"@pid":"48/6854","text":"David R. Choffnes"},{"@pid":"80/186","text":"Ítalo Cunha"},{"@pid":"05/5235","text":"Vytautas Valancius"},{"@pid":"87/840","text":"Nick Feamster"},{"@pid":"45/2026","text":"Harsha V. Madhyastha"},{"@pid":"a/ThomasEAnderson","text":"Thomas E. Anderson"},{"@pid":"k/AKrishnamurthy","text":"Arvind Krishnamurthy"}]},"title":"LIFEGUARD: practical repair of persistent route failures.","venue":"SIGCOMM","pages":"395-406","year":"2012","type":"Conference and Workshop Papers","access":"closed","key":"conf/sigcomm/Katz-BassettSCCVFMAK12","doi":"10.1145/2342356.2342435","ee":"https://doi.org/10.1145/2342356.2342435","url":"https://dblp.org/rec/conf/sigcomm/Katz-BassettSCCVFMAK12"},
-"url":"URL#5915548"
-},
-{
-"@score":"1",
-"@id":"5915551",
-"info":{"authors":{"author":[{"@pid":"41/733-2","text":"Simon Knight 0002"},{"@pid":"117/4256","text":"Askar Jaboldinov"},{"@pid":"62/3841","text":"Olaf Maennel"},{"@pid":"72/1476","text":"Iain Phillips 0002"},{"@pid":"72/6960","text":"Matthew Roughan"}]},"title":"AutoNetkit: simplifying large scale, open-source network experimentation.","venue":"SIGCOMM","pages":"97-98","year":"2012","type":"Conference and Workshop Papers","access":"closed","key":"conf/sigcomm/KnightJMPR12","doi":"10.1145/2342356.2342378","ee":"https://doi.org/10.1145/2342356.2342378","url":"https://dblp.org/rec/conf/sigcomm/KnightJMPR12"},
-"url":"URL#5915551"
-},
-{
-"@score":"1",
-"@id":"5915553",
-"info":{"authors":{"author":[{"@pid":"44/8737","text":"Swarun Kumar"},{"@pid":"12/2866","text":"Lixin Shi"},{"@pid":"91/3564","text":"Nabeel Ahmed"},{"@pid":"80/8134","text":"Stephanie Gil"},{"@pid":"k/DinaKatabi","text":"Dina Katabi"},{"@pid":"r/DanielaRus","text":"Daniela Rus"}]},"title":"CarSpeak: a content-centric network for autonomous driving.","venue":"SIGCOMM","pages":"259-270","year":"2012","type":"Conference and Workshop Papers","access":"closed","key":"conf/sigcomm/KumarSAGKR12","doi":"10.1145/2342356.2342403","ee":"https://doi.org/10.1145/2342356.2342403","url":"https://dblp.org/rec/conf/sigcomm/KumarSAGKR12"},
-"url":"URL#5915553"
-},
-{
-"@score":"1",
-"@id":"5915555",
-"info":{"authors":{"author":[{"@pid":"87/212","text":"Changhyun Lee"},{"@pid":"40/503","text":"Keon Jang"},{"@pid":"m/SueBMoon","text":"Sue B. Moon"}]},"title":"Reviving delay-based TCP for data centers.","venue":"SIGCOMM","pages":"111-112","year":"2012","type":"Conference and Workshop Papers","access":"closed","key":"conf/sigcomm/LeeJM12","doi":"10.1145/2342356.2342385","ee":"https://doi.org/10.1145/2342356.2342385","url":"https://dblp.org/rec/conf/sigcomm/LeeJM12"},
-"url":"URL#5915555"
-},
-{
-"@score":"1",
-"@id":"5915557",
-"info":{"authors":{"author":[{"@pid":"93/2334-8","text":"Yong Li 0008"},{"@pid":"46/5770","text":"Depeng Jin"},{"@pid":"62/1272-1","text":"Pan Hui 0001"},{"@pid":"05/365-1","text":"Li Su 0001"},{"@pid":"44/681","text":"Lieguang Zeng"}]},"title":"Revealing contact interval patterns in large scale urban vehicular ad hoc networks.","venue":"SIGCOMM","pages":"299-300","year":"2012","type":"Conference and Workshop Papers","access":"closed","key":"conf/sigcomm/LiJHSZ12","doi":"10.1145/2342356.2342419","ee":"https://doi.org/10.1145/2342356.2342419","url":"https://dblp.org/rec/conf/sigcomm/LiJHSZ12"},
-"url":"URL#5915557"
-},
-{
-"@score":"1",
-"@id":"5915558",
-"info":{"authors":{"author":[{"@pid":"04/10609","text":"Bingyang Liu"},{"@pid":"79/3662","text":"Jun Bi"},{"@pid":"y/XiaoweiYang","text":"Xiaowei Yang 0001"}]},"title":"FaaS: filtering IP spoofing traffic as a service.","venue":"SIGCOMM","pages":"113-114","year":"2012","type":"Conference and Workshop Papers","access":"closed","key":"conf/sigcomm/LiuBY12","doi":"10.1145/2342356.2342386","ee":"https://doi.org/10.1145/2342356.2342386","url":"https://dblp.org/rec/conf/sigcomm/LiuBY12"},
-"url":"URL#5915558"
-},
-{
-"@score":"1",
-"@id":"5915559",
-"info":{"authors":{"author":[{"@pid":"81/7010","text":"Xi Liu"},{"@pid":"49/1024","text":"Florin Dobrian"},{"@pid":"117/4350","text":"Henry Milner"},{"@pid":"49/8398","text":"Junchen Jiang"},{"@pid":"45/4044","text":"Vyas Sekar"},{"@pid":"s/IonStoica","text":"Ion Stoica"},{"@pid":"z/HuiZhang1","text":"Hui Zhang 0001"}]},"title":"A case for a coordinated internet video control plane.","venue":"SIGCOMM","pages":"359-370","year":"2012","type":"Conference and Workshop Papers","access":"closed","key":"conf/sigcomm/LiuDMJSSZ12","doi":"10.1145/2342356.2342431","ee":"https://doi.org/10.1145/2342356.2342431","url":"https://dblp.org/rec/conf/sigcomm/LiuDMJSSZ12"},
-"url":"URL#5915559"
-},
-{
-"@score":"1",
-"@id":"5915560",
-"info":{"authors":{"author":[{"@pid":"117/4311","text":"Hongqiang Harry Liu"},{"@pid":"44/6292","text":"Ye Wang"},{"@pid":"y/YangRichardYang","text":"Yang Richard Yang"},{"@pid":"w/HaoWang-10","text":"Hao Wang 0010"},{"@pid":"94/1247-1","text":"Chen Tian 0001"}]},"title":"Optimizing cost and performance for content multihoming.","venue":"SIGCOMM","pages":"371-382","year":"2012","type":"Conference and Workshop Papers","access":"closed","key":"conf/sigcomm/LiuWYWT12","doi":"10.1145/2342356.2342432","ee":"https://doi.org/10.1145/2342356.2342432","url":"https://dblp.org/rec/conf/sigcomm/LiuWYWT12"},
-"url":"URL#5915560"
-},
-{
-"@score":"1",
-"@id":"5915562",
-"info":{"authors":{"author":[{"@pid":"37/1941","text":"Yadi Ma"},{"@pid":"345/5455-1","text":"Suman Banerjee 0001"}]},"title":"A smart pre-classifier to reduce power consumption of TCAMs for multi-dimensional packet classification.","venue":"SIGCOMM","pages":"335-346","year":"2012","type":"Conference and Workshop Papers","access":"closed","key":"conf/sigcomm/MaB12","doi":"10.1145/2342356.2342428","ee":"https://doi.org/10.1145/2342356.2342428","url":"https://dblp.org/rec/conf/sigcomm/MaB12"},
-"url":"URL#5915562"
-},
-{
-"@score":"1",
-"@id":"5915563",
-"info":{"authors":{"author":[{"@pid":"72/10364","text":"Pietro Marchetta"},{"@pid":"39/781","text":"Walter de Donato"},{"@pid":"58/1789","text":"Antonio Pescapè"}]},"title":"Detecting third-party addresses in traceroute IP paths.","venue":"SIGCOMM","pages":"109-110","year":"2012","type":"Conference and Workshop Papers","access":"closed","key":"conf/sigcomm/MarchettaDP12","doi":"10.1145/2342356.2342384","ee":"https://doi.org/10.1145/2342356.2342384","url":"https://dblp.org/rec/conf/sigcomm/MarchettaDP12"},
-"url":"URL#5915563"
-},
-{
-"@score":"1",
-"@id":"5915566",
-"info":{"authors":{"author":[{"@pid":"55/7584","text":"Julien Mineraud"},{"@pid":"56/2351","text":"Sasitharan Balasubramaniam"},{"@pid":"11/1704","text":"Jussi Kangasharju"},{"@pid":"01/262","text":"William Donnelly"}]},"title":"Fs-PGBR: a scalable and delay sensitive cloud routing protocol.","venue":"SIGCOMM","pages":"301-302","year":"2012","type":"Conference and Workshop Papers","access":"closed","key":"conf/sigcomm/MineraudBKD12","doi":"10.1145/2342356.2342420","ee":"https://doi.org/10.1145/2342356.2342420","url":"https://dblp.org/rec/conf/sigcomm/MineraudBKD12"},
-"url":"URL#5915566"
-},
-{
-"@score":"1",
-"@id":"5915569",
-"info":{"authors":{"author":[{"@pid":"22/2016","text":"Felician Németh"},{"@pid":"117/4267","text":"Ádám Stipkovits"},{"@pid":"23/1820","text":"Balázs Sonkoly"},{"@pid":"18/4170","text":"András Gulyás"}]},"title":"Towards SmartFlow: case studies on enhanced programmable forwarding in OpenFlow switches.","venue":"SIGCOMM","pages":"85-86","year":"2012","type":"Conference and Workshop Papers","access":"closed","key":"conf/sigcomm/NemethSSG12","doi":"10.1145/2342356.2342372","ee":"https://doi.org/10.1145/2342356.2342372","url":"https://dblp.org/rec/conf/sigcomm/NemethSSG12"},
-"url":"URL#5915569"
-},
-{
-"@score":"1",
-"@id":"5915570",
-"info":{"authors":{"author":[{"@pid":"117/4252","text":"Olli-Pekka Niemi"},{"@pid":"117/4268","text":"Antti Levomäki"},{"@pid":"09/6049","text":"Jukka Manner"}]},"title":"Dismantling intrusion prevention systems.","venue":"SIGCOMM","pages":"285-286","year":"2012","type":"Conference and Workshop Papers","access":"closed","key":"conf/sigcomm/NiemiLM12","doi":"10.1145/2342356.2342412","ee":"https://doi.org/10.1145/2342356.2342412","url":"https://dblp.org/rec/conf/sigcomm/NiemiLM12"},
-"url":"URL#5915570"
-},
-{
-"@score":"1",
-"@id":"5915571",
-"info":{"authors":{"author":[{"@pid":"13/2281","text":"George Nychis"},{"@pid":"56/9226","text":"Chris Fallin"},{"@pid":"m/ThomasMoscibroda","text":"Thomas Moscibroda"},{"@pid":"m/OnurMutlu","text":"Onur Mutlu"},{"@pid":"s/SrinivasanSeshan","text":"Srinivasan Seshan"}]},"title":"On-chip networks from a networking perspective: congestion and scalability in many-core interconnects.","venue":"SIGCOMM","pages":"407-418","year":"2012","type":"Conference and Workshop Papers","access":"closed","key":"conf/sigcomm/NychisFMMS12","doi":"10.1145/2342356.2342436","ee":"https://doi.org/10.1145/2342356.2342436","url":"https://dblp.org/rec/conf/sigcomm/NychisFMMS12"},
-"url":"URL#5915571"
-},
-{
-"@score":"1",
-"@id":"5915573",
-"info":{"authors":{"author":[{"@pid":"117/4305","text":"Vladimir Andrei Olteanu"},{"@pid":"62/2645","text":"Costin Raiciu"}]},"title":"Efficiently migrating stateful middleboxes.","venue":"SIGCOMM","pages":"93-94","year":"2012","type":"Conference and Workshop Papers","access":"closed","key":"conf/sigcomm/OlteanuR12","doi":"10.1145/2342356.2342376","ee":"https://doi.org/10.1145/2342356.2342376","url":"https://dblp.org/rec/conf/sigcomm/OlteanuR12"},
-"url":"URL#5915573"
-},
-{
-"@score":"1",
-"@id":"5915574",
-"info":{"authors":{"author":[{"@pid":"11/7447","text":"John S. Otto"},{"@pid":"49/9975","text":"Mario A. Sánchez"},{"@pid":"29/11081","text":"John P. Rula"},{"@pid":"117/4240","text":"Ted Stein"},{"@pid":"b/FabianEBustamante","text":"Fabián E. Bustamante"}]},"title":"namehelp: intelligent client-side DNS resolution.","venue":"SIGCOMM","pages":"287-288","year":"2012","type":"Conference and Workshop Papers","access":"closed","key":"conf/sigcomm/OttoSRSB12","doi":"10.1145/2342356.2342413","ee":"https://doi.org/10.1145/2342356.2342413","url":"https://dblp.org/rec/conf/sigcomm/OttoSRSB12"},
-"url":"URL#5915574"
-},
-{
-"@score":"1",
-"@id":"5915577",
-"info":{"authors":{"author":[{"@pid":"26/8504","text":"Jonathan Perry 0001"},{"@pid":"116/3037","text":"Peter Iannucci"},{"@pid":"24/4815","text":"Kermin Fleming"},{"@pid":"b/HariBalakrishnan","text":"Hari Balakrishnan"},{"@pid":"73/3881","text":"Devavrat Shah"}]},"title":"Spinal codes.","venue":"SIGCOMM","pages":"49-60","year":"2012","type":"Conference and Workshop Papers","access":"closed","key":"conf/sigcomm/PerryIFBS12","doi":"10.1145/2342356.2342363","ee":"https://doi.org/10.1145/2342356.2342363","url":"https://dblp.org/rec/conf/sigcomm/PerryIFBS12"},
-"url":"URL#5915577"
-},
-{
-"@score":"1",
-"@id":"5915579",
-"info":{"authors":{"author":[{"@pid":"17/9081","text":"Ingmar Poese"},{"@pid":"35/9081","text":"Benjamin Frank"},{"@pid":"41/733-2","text":"Simon Knight 0002"},{"@pid":"117/4263","text":"Niklas Semmler"},{"@pid":"88/6355","text":"Georgios Smaragdakis"}]},"title":"PaDIS emulator: an emulator to evaluate CDN-ISP collaboration.","venue":"SIGCOMM","pages":"81-82","year":"2012","type":"Conference and Workshop Papers","access":"closed","key":"conf/sigcomm/PoeseFKSS12","doi":"10.1145/2342356.2342370","ee":"https://doi.org/10.1145/2342356.2342370","url":"https://dblp.org/rec/conf/sigcomm/PoeseFKSS12"},
-"url":"URL#5915579"
-},
-{
-"@score":"1",
-"@id":"5915580",
-"info":{"authors":{"author":[{"@pid":"p/LucianPopa2","text":"Lucian Popa 0002"},{"@pid":"78/6715-1","text":"Gautam Kumar 0001"},{"@pid":"42/1518","text":"Mosharaf Chowdhury"},{"@pid":"k/AKrishnamurthy","text":"Arvind Krishnamurthy"},{"@pid":"68/5579","text":"Sylvia Ratnasamy"},{"@pid":"s/IonStoica","text":"Ion Stoica"}]},"title":"FairCloud: sharing the network in cloud computing.","venue":"SIGCOMM","pages":"187-198","year":"2012","type":"Conference and Workshop Papers","access":"closed","key":"conf/sigcomm/PopaKCKRS12","doi":"10.1145/2342356.2342396","ee":"https://doi.org/10.1145/2342356.2342396","url":"https://dblp.org/rec/conf/sigcomm/PopaKCKRS12"},
-"url":"URL#5915580"
-},
-{
-"@score":"1",
-"@id":"5915583",
-"info":{"authors":{"author":[{"@pid":"54/75","text":"Hariharan Shankar Rahul"},{"@pid":"44/8737","text":"Swarun Kumar"},{"@pid":"k/DinaKatabi","text":"Dina Katabi"}]},"title":"JMB: scaling wireless capacity with user demands.","venue":"SIGCOMM","pages":"235-246","year":"2012","type":"Conference and Workshop Papers","access":"closed","key":"conf/sigcomm/RahulKK12","doi":"10.1145/2342356.2342401","ee":"https://doi.org/10.1145/2342356.2342401","url":"https://dblp.org/rec/conf/sigcomm/RahulKK12"},
-"url":"URL#5915583"
-},
-{
-"@score":"1",
-"@id":"5915585",
-"info":{"authors":{"author":[{"@pid":"89/11406","text":"Mark Reitblatt"},{"@pid":"15/3253","text":"Nate Foster"},{"@pid":"r/JenniferRexford","text":"Jennifer Rexford"},{"@pid":"31/10028","text":"Cole Schlesinger"},{"@pid":"53/5714-1","text":"David Walker 0001"}]},"title":"Abstractions for network update.","venue":"SIGCOMM","pages":"323-334","year":"2012","type":"Conference and Workshop Papers","access":"closed","key":"conf/sigcomm/ReitblattFRSW12","doi":"10.1145/2342356.2342427","ee":"https://doi.org/10.1145/2342356.2342427","url":"https://dblp.org/rec/conf/sigcomm/ReitblattFRSW12"},
-"url":"URL#5915585"
-},
-{
-"@score":"1",
-"@id":"5915586",
-"info":{"authors":{"author":[{"@pid":"04/2612","text":"Roberto Riggio"},{"@pid":"23/5738","text":"Cigdem Sengul"},{"@pid":"11/9676","text":"Karina Mabell Gomez"},{"@pid":"37/5947","text":"Tinku Rasheed"}]},"title":"Energino: energy saving tips for your wireless network.","venue":"SIGCOMM","pages":"273-274","year":"2012","type":"Conference and Workshop Papers","access":"closed","key":"conf/sigcomm/RiggioSGR12","doi":"10.1145/2342356.2342406","ee":"https://doi.org/10.1145/2342356.2342406","url":"https://dblp.org/rec/conf/sigcomm/RiggioSGR12"},
-"url":"URL#5915586"
-},
-{
-"@score":"1",
-"@id":"5915588",
-"info":{"authors":{"author":[{"@pid":"41/10547","text":"Aki Saarinen"},{"@pid":"78/3796","text":"Matti Siekkinen"},{"@pid":"54/5385-1","text":"Yu Xiao 0001"},{"@pid":"38/1107","text":"Jukka K. Nurminen"},{"@pid":"65/10543","text":"Matti Kemppainen"},{"@pid":"62/1272-1","text":"Pan Hui 0001"}]},"title":"SmartDiet: offloading popular apps to save energy.","venue":"SIGCOMM","pages":"297-298","year":"2012","type":"Conference and Workshop Papers","access":"closed","key":"conf/sigcomm/SaarinenSXNKH12","doi":"10.1145/2342356.2342418","ee":"https://doi.org/10.1145/2342356.2342418","url":"https://dblp.org/rec/conf/sigcomm/SaarinenSXNKH12"},
-"url":"URL#5915588"
-},
-{
-"@score":"1",
-"@id":"5915591",
-"info":{"authors":{"author":[{"@pid":"37/8465","text":"Justine Sherry"},{"@pid":"47/11303","text":"Shaddi Hasan"},{"@pid":"13/4360","text":"Colin Scott"},{"@pid":"k/AKrishnamurthy","text":"Arvind Krishnamurthy"},{"@pid":"68/5579","text":"Sylvia Ratnasamy"},{"@pid":"45/4044","text":"Vyas Sekar"}]},"title":"Making middleboxes someone else&apos;s problem: network processing as a cloud service.","venue":"SIGCOMM","pages":"13-24","year":"2012","type":"Conference and Workshop Papers","access":"closed","key":"conf/sigcomm/SherryHSKRS12","doi":"10.1145/2342356.2342359","ee":"https://doi.org/10.1145/2342356.2342359","url":"https://dblp.org/rec/conf/sigcomm/SherryHSKRS12"},
-"url":"URL#5915591"
-},
-{
-"@score":"1",
-"@id":"5915593",
-"info":{"authors":{"author":[{"@pid":"31/2767","text":"Moritz Steiner"},{"@pid":"117/4238","text":"Bob Gaglianello"},{"@pid":"89/1365","text":"Vijay K. Gurbani"},{"@pid":"29/1947","text":"Volker Hilt"},{"@pid":"73/6714","text":"William D. Roome"},{"@pid":"74/925","text":"Michael Scharf"},{"@pid":"38/6613","text":"Thomas Voith"}]},"title":"Network-aware service placement in a distributed cloud environment.","venue":"SIGCOMM","pages":"73-74","year":"2012","type":"Conference and Workshop Papers","access":"closed","key":"conf/sigcomm/SteinerGGHRSV12","doi":"10.1145/2342356.2342366","ee":"https://doi.org/10.1145/2342356.2342366","url":"https://dblp.org/rec/conf/sigcomm/SteinerGGHRSV12"},
-"url":"URL#5915593"
-},
-{
-"@score":"1",
-"@id":"5915594",
-"info":{"authors":{"author":[{"@pid":"47/8093","text":"Srikanth Sundaresan"},{"@pid":"39/231","text":"Nazanin Magharei"},{"@pid":"87/840","text":"Nick Feamster"},{"@pid":"64/4885","text":"Renata Teixeira"}]},"title":"Accelerating last-mile web performance with popularity-based prefetching.","venue":"SIGCOMM","pages":"303-304","year":"2012","type":"Conference and Workshop Papers","access":"closed","key":"conf/sigcomm/SundaresanMFT12","doi":"10.1145/2342356.2342421","ee":"https://doi.org/10.1145/2342356.2342421","url":"https://dblp.org/rec/conf/sigcomm/SundaresanMFT12"},
-"url":"URL#5915594"
-},
-{
-"@score":"1",
-"@id":"5915595",
-"info":{"authors":{"author":[{"@pid":"206/4530","text":"P. Lalith Suresh"},{"@pid":"117/4342","text":"Julius Schulz-Zander"},{"@pid":"29/3280","text":"Ruben Merz"},{"@pid":"f/AnjaFeldmann","text":"Anja Feldmann"}]},"title":"Demo: programming enterprise WLANs with odin.","venue":"SIGCOMM","pages":"279-280","year":"2012","type":"Conference and Workshop Papers","access":"closed","key":"conf/sigcomm/SureshSMF12","doi":"10.1145/2342356.2342409","ee":"https://doi.org/10.1145/2342356.2342409","url":"https://dblp.org/rec/conf/sigcomm/SureshSMF12"},
-"url":"URL#5915595"
-},
-{
-"@score":"1",
-"@id":"5915597",
-"info":{"authors":{"author":[{"@pid":"94/1247-1","text":"Chen Tian 0001"},{"@pid":"33/2282","text":"Richard Alimi"},{"@pid":"y/YangRichardYang","text":"Yang Richard Yang"},{"@pid":"205/8812-2","text":"David Zhang 0002"}]},"title":"ShadowStream: performance evaluation as a capability in production internet live streaming networks.","venue":"SIGCOMM","pages":"347-358","year":"2012","type":"Conference and Workshop Papers","access":"closed","key":"conf/sigcomm/TianAYZ12","doi":"10.1145/2342356.2342430","ee":"https://doi.org/10.1145/2342356.2342430","url":"https://dblp.org/rec/conf/sigcomm/TianAYZ12"},
-"url":"URL#5915597"
-},
-{
-"@score":"1",
-"@id":"5915598",
-"info":{"authors":{"author":[{"@pid":"117/4327","text":"Neil Alexander Twigg"},{"@pid":"92/883","text":"Marwan Fayed"},{"@pid":"87/3859","text":"Colin Perkins"},{"@pid":"49/1051","text":"Dimitrios P. Pezaros"},{"@pid":"75/803","text":"Posco Tso"}]},"title":"User-level data center tomography.","venue":"SIGCOMM","pages":"101-102","year":"2012","type":"Conference and Workshop Papers","access":"closed","key":"conf/sigcomm/TwiggFPPT12","doi":"10.1145/2342356.2342380","ee":"https://doi.org/10.1145/2342356.2342380","url":"https://dblp.org/rec/conf/sigcomm/TwiggFPPT12"},
-"url":"URL#5915598"
-},
-{
-"@score":"1",
-"@id":"5915599",
-"info":{"authors":{"author":[{"@pid":"18/8397","text":"Balajee Vamanan"},{"@pid":"28/1110","text":"Jahangir Hasan"},{"@pid":"25/4266","text":"T. N. Vijaykumar"}]},"title":"Deadline-aware datacenter tcp (D2TCP).","venue":"SIGCOMM","pages":"115-126","year":"2012","type":"Conference and Workshop Papers","access":"closed","key":"conf/sigcomm/VamananHV12","doi":"10.1145/2342356.2342388","ee":"https://doi.org/10.1145/2342356.2342388","url":"https://dblp.org/rec/conf/sigcomm/VamananHV12"},
-"url":"URL#5915599"
-},
-{
-"@score":"1",
-"@id":"5915601",
-"info":{"authors":{"author":[{"@pid":"21/1818","text":"Andreas Voellmy"},{"@pid":"56/7062","text":"Junchang Wang"}]},"title":"Scalable software defined network controllers.","venue":"SIGCOMM","pages":"289-290","year":"2012","type":"Conference and Workshop Papers","access":"closed","key":"conf/sigcomm/VoellmyW12","doi":"10.1145/2342356.2342414","ee":"https://doi.org/10.1145/2342356.2342414","url":"https://dblp.org/rec/conf/sigcomm/VoellmyW12"},
-"url":"URL#5915601"
-},
-{
-"@score":"1",
-"@id":"5915602",
-"info":{"authors":{"author":[{"@pid":"91/5978","text":"Matthias Wählisch"},{"@pid":"62/3841","text":"Olaf Maennel"},{"@pid":"s/TCSchmidt","text":"Thomas C. Schmidt"}]},"title":"Towards detecting BGP route hijacking using the RPKI.","venue":"SIGCOMM","pages":"103-104","year":"2012","type":"Conference and Workshop Papers","access":"closed","key":"conf/sigcomm/WahlischMS12","doi":"10.1145/2342356.2342381","ee":"https://doi.org/10.1145/2342356.2342381","url":"https://dblp.org/rec/conf/sigcomm/WahlischMS12"},
-"url":"URL#5915602"
-},
-{
-"@score":"1",
-"@id":"5915603",
-"info":{"authors":{"author":[{"@pid":"91/5978","text":"Matthias Wählisch"},{"@pid":"s/TCSchmidt","text":"Thomas C. Schmidt"},{"@pid":"69/11469","text":"Markus Vahlenkamp"}]},"title":"Bulk of interest: performance measurement of content-centric routing.","venue":"SIGCOMM","pages":"99-100","year":"2012","type":"Conference and Workshop Papers","access":"closed","key":"conf/sigcomm/WahlischSV12","doi":"10.1145/2342356.2342379","ee":"https://doi.org/10.1145/2342356.2342379","url":"https://dblp.org/rec/conf/sigcomm/WahlischSV12"},
-"url":"URL#5915603"
-},
-{
-"@score":"1",
-"@id":"5915604",
-"info":{"authors":{"author":[{"@pid":"91/5978","text":"Matthias Wählisch"},{"@pid":"89/11467","text":"Sebastian Trapp"},{"@pid":"08/2957","text":"Christian Keil"},{"@pid":"117/4313","text":"Jochen Schönfelder"},{"@pid":"s/TCSchmidt","text":"Thomas C. Schmidt"},{"@pid":"s/JochenHSchiller","text":"Jochen H. Schiller"}]},"title":"First insights from a mobile honeypot.","venue":"SIGCOMM","pages":"305-306","year":"2012","type":"Conference and Workshop Papers","access":"closed","key":"conf/sigcomm/WahlischTKSsS12","doi":"10.1145/2342356.2342422","ee":"https://doi.org/10.1145/2342356.2342422","url":"https://dblp.org/rec/conf/sigcomm/WahlischTKSsS12"},
-"url":"URL#5915604"
-},
-{
-"@score":"1",
-"@id":"5915605",
-"info":{"authors":{"author":[{"@pid":"91/5978","text":"Matthias Wählisch"},{"@pid":"89/11467","text":"Sebastian Trapp"},{"@pid":"s/JochenHSchiller","text":"Jochen H. Schiller"},{"@pid":"77/10606","text":"Benjamin Jochheim"},{"@pid":"117/4280","text":"Theodor Nolte"},{"@pid":"s/TCSchmidt","text":"Thomas C. Schmidt"},{"@pid":"03/5308","text":"Osman Ugus"},{"@pid":"85/1000","text":"Dirk Westhoff"},{"@pid":"117/4295","text":"Martin Kutscher"},{"@pid":"117/4290","text":"Matthias Küster"},{"@pid":"08/2957","text":"Christian Keil"},{"@pid":"117/4313","text":"Jochen Schönfelder"}]},"title":"Vitamin C for your smartphone: the SKIMS approach for cooperativeand lightweight security at mobiles.","venue":"SIGCOMM","pages":"271-272","year":"2012","type":"Conference and Workshop Papers","access":"closed","key":"conf/sigcomm/WahlischTSJNSUWKKKS12","doi":"10.1145/2342356.2342405","ee":"https://doi.org/10.1145/2342356.2342405","url":"https://dblp.org/rec/conf/sigcomm/WahlischTSJNSUWKKKS12"},
-"url":"URL#5915605"
-},
-{
-"@score":"1",
-"@id":"5915606",
-"info":{"authors":{"author":[{"@pid":"29/4271","text":"Anduo Wang"},{"@pid":"14/3250","text":"Alexander J. T. Gurney"},{"@pid":"117/4257","text":"Xianglong Han"},{"@pid":"117/4337","text":"Jinyan Cao"},{"@pid":"t/CarolynLTalcott","text":"Carolyn L. Talcott"},{"@pid":"75/3108","text":"Boon Thau Loo"},{"@pid":"39/3354","text":"Andre Scedrov"}]},"title":"Reduction-based analysis of BGP systems with BGPVerif.","venue":"SIGCOMM","pages":"89-90","year":"2012","type":"Conference and Workshop Papers","access":"closed","key":"conf/sigcomm/WangGHCTLS12","doi":"10.1145/2342356.2342374","ee":"https://doi.org/10.1145/2342356.2342374","url":"https://dblp.org/rec/conf/sigcomm/WangGHCTLS12"},
-"url":"URL#5915606"
-},
-{
-"@score":"1",
-"@id":"5915607",
-"info":{"authors":{"author":[{"@pid":"69/393-12","text":"Jue Wang 0012"},{"@pid":"13/8398","text":"Haitham Hassanieh"},{"@pid":"k/DinaKatabi","text":"Dina Katabi"},{"@pid":"i/PiotrIndyk","text":"Piotr Indyk"}]},"title":"Efficient and reliable low-power backscatter networks.","venue":"SIGCOMM","pages":"61-72","year":"2012","type":"Conference and Workshop Papers","access":"closed","key":"conf/sigcomm/WangHKI12","doi":"10.1145/2342356.2342364","ee":"https://doi.org/10.1145/2342356.2342364","url":"https://dblp.org/rec/conf/sigcomm/WangHKI12"},
-"url":"URL#5915607"
-},
-{
-"@score":"1",
-"@id":"5915610",
-"info":{"authors":{"author":[{"@pid":"10/5241","text":"Tilman Wolf"},{"@pid":"g/JimGriffioen","text":"James Griffioen"},{"@pid":"99/4063","text":"Kenneth L. Calvert"},{"@pid":"47/955","text":"Rudra Dutta"},{"@pid":"49/1085","text":"George N. Rouskas"},{"@pid":"69/5132","text":"Ilia Baldine"},{"@pid":"19/1070","text":"Anna Nagurney"}]},"title":"Choice as a principle in network architecture.","venue":"SIGCOMM","pages":"105-106","year":"2012","type":"Conference and Workshop Papers","access":"closed","key":"conf/sigcomm/WolfGCDRBN12","doi":"10.1145/2342356.2342382","ee":"https://doi.org/10.1145/2342356.2342382","url":"https://dblp.org/rec/conf/sigcomm/WolfGCDRBN12"},
-"url":"URL#5915610"
-},
-{
-"@score":"1",
-"@id":"5915611",
-"info":{"authors":{"author":[{"@pid":"13/5235","text":"Xin Wu"},{"@pid":"33/5490","text":"Daniel Turner"},{"@pid":"44/7268","text":"Chao-Chih Chen"},{"@pid":"65/1459","text":"David A. Maltz"},{"@pid":"y/XiaoweiYang","text":"Xiaowei Yang 0001"},{"@pid":"61/2443","text":"Lihua Yuan"},{"@pid":"73/1844-5","text":"Ming Zhang 0005"}]},"title":"NetPilot: automating datacenter network failure mitigation.","venue":"SIGCOMM","pages":"419-430","year":"2012","type":"Conference and Workshop Papers","access":"closed","key":"conf/sigcomm/WuTCMYYZ12","doi":"10.1145/2342356.2342438","ee":"https://doi.org/10.1145/2342356.2342438","url":"https://dblp.org/rec/conf/sigcomm/WuTCMYYZ12"},
-"url":"URL#5915611"
-},
-{
-"@score":"1",
-"@id":"5915612",
-"info":{"authors":{"author":[{"@pid":"38/7733","text":"Di Xie"},{"@pid":"04/4910-4","text":"Ning Ding 0004"},{"@pid":"93/89","text":"Y. Charlie Hu"},{"@pid":"98/2327","text":"Ramana Rao Kompella"}]},"title":"The only constant is change: incorporating time-varying network reservations in data centers.","venue":"SIGCOMM","pages":"199-210","year":"2012","type":"Conference and Workshop Papers","access":"closed","key":"conf/sigcomm/XieDHK12","doi":"10.1145/2342356.2342397","ee":"https://doi.org/10.1145/2342356.2342397","url":"https://dblp.org/rec/conf/sigcomm/XieDHK12"},
-"url":"URL#5915612"
-},
-{
-"@score":"1",
-"@id":"5915615",
-"info":{"authors":{"author":[{"@pid":"16/6553","text":"David Zats"},{"@pid":"31/6214","text":"Tathagata Das"},{"@pid":"31/1036","text":"Prashanth Mohan"},{"@pid":"51/8165","text":"Dhruba Borthakur"},{"@pid":"k/RandyHKatz","text":"Randy H. Katz"}]},"title":"DeTail: reducing the flow completion time tail in datacenter networks.","venue":"SIGCOMM","pages":"139-150","year":"2012","type":"Conference and Workshop Papers","access":"closed","key":"conf/sigcomm/ZatsDMBK12","doi":"10.1145/2342356.2342390","ee":"https://doi.org/10.1145/2342356.2342390","url":"https://dblp.org/rec/conf/sigcomm/ZatsDMBK12"},
-"url":"URL#5915615"
-},
-{
-"@score":"1",
-"@id":"5915617",
-"info":{"authors":{"author":[{"@pid":"87/1222-1","text":"Xi Zhang 0001"},{"@pid":"44/2834","text":"Junaid Ansari"},{"@pid":"m/PetriMahonen","text":"Petri Mähönen"}]},"title":"Demo: runtime MAC reconfiguration using a meta-compiler assisted toolchain.","venue":"SIGCOMM","pages":"277-278","year":"2012","type":"Conference and Workshop Papers","access":"closed","key":"conf/sigcomm/ZhangAM12","doi":"10.1145/2342356.2342408","ee":"https://doi.org/10.1145/2342356.2342408","url":"https://dblp.org/rec/conf/sigcomm/ZhangAM12"},
-"url":"URL#5915617"
-},
-{
-"@score":"1",
-"@id":"5915618",
-"info":{"authors":{"author":[{"@pid":"55/7033","text":"Daqiang Zhang 0001"},{"@pid":"40/4747","text":"Athanasios V. Vasilakos"},{"@pid":"06/2700","text":"Haoyi Xiong"}]},"title":"Predicting location using mobile phone calls.","venue":"SIGCOMM","pages":"295-296","year":"2012","type":"Conference and Workshop Papers","access":"closed","key":"conf/sigcomm/ZhangVX12","doi":"10.1145/2342356.2342417","ee":"https://doi.org/10.1145/2342356.2342417","url":"https://dblp.org/rec/conf/sigcomm/ZhangVX12"},
-"url":"URL#5915618"
-},
-{
-"@score":"1",
-"@id":"5915619",
-"info":{"authors":{"author":[{"@pid":"117/4241","text":"Mingchen Zhao"},{"@pid":"72/1077","text":"Wenchao Zhou"},{"@pid":"14/3250","text":"Alexander J. T. Gurney"},{"@pid":"60/4358","text":"Andreas Haeberlen"},{"@pid":"57/3752","text":"Micah Sherr"},{"@pid":"75/3108","text":"Boon Thau Loo"}]},"title":"Private and verifiable interdomain routing decisions.","venue":"SIGCOMM","pages":"383-394","year":"2012","type":"Conference and Workshop Papers","access":"closed","key":"conf/sigcomm/ZhaoZGHSL12","doi":"10.1145/2342356.2342434","ee":"https://doi.org/10.1145/2342356.2342434","url":"https://dblp.org/rec/conf/sigcomm/ZhaoZGHSL12"},
-"url":"URL#5915619"
-},
-{
-"@score":"1",
-"@id":"5915620",
-"info":{"authors":{"author":[{"@pid":"24/1975","text":"Xia Zhou"},{"@pid":"60/8398","text":"Zengbin Zhang"},{"@pid":"65/8854-1","text":"Yibo Zhu 0001"},{"@pid":"97/8968","text":"Yubo Li"},{"@pid":"117/4234","text":"Saipriya Kumar"},{"@pid":"v/AminVahdat","text":"Amin Vahdat"},{"@pid":"z/BenYZhao","text":"Ben Y. Zhao"},{"@pid":"43/4261","text":"Haitao Zheng 0001"}]},"title":"Mirror mirror on the ceiling: flexible wireless links for data centers.","venue":"SIGCOMM","pages":"443-454","year":"2012","type":"Conference and Workshop Papers","access":"closed","key":"conf/sigcomm/ZhouZZLKVZZ12","doi":"10.1145/2342356.2342440","ee":"https://doi.org/10.1145/2342356.2342440","url":"https://dblp.org/rec/conf/sigcomm/ZhouZZLKVZZ12"},
-"url":"URL#5915620"
-},
-{
-"@score":"1",
-"@id":"5940609",
-"info":{"authors":{"author":[{"@pid":"71/1693","text":"Lars Eggert"},{"@pid":"57/6706","text":"Jörg Ott"},{"@pid":"p/VenkataNPadmanabhan","text":"Venkata N. Padmanabhan"},{"@pid":"v/GeorgeVarghese","text":"George Varghese"}]},"title":"ACM SIGCOMM 2012 Conference, SIGCOMM &apos;12, Helsinki, Finland - August 13 - 17, 2012","venue":"SIGCOMM","publisher":"ACM","year":"2012","type":"Editorship","key":"conf/sigcomm/2012","doi":"10.1145/2342356","ee":"https://doi.org/10.1145/2342356","url":"https://dblp.org/rec/conf/sigcomm/2012"},
-"url":"URL#5940609"
-}
+[
+  {
+    "title": "Anatomy of a large european IXP.",
+    "authors": [
+      {
+        "@pid": "13/9081",
+        "text": "Bernhard Ager"
+      },
+      {
+        "@pid": "93/1956",
+        "text": "Nikolaos Chatzis"
+      },
+      {
+        "@pid": "f/AnjaFeldmann",
+        "text": "Anja Feldmann"
+      },
+      {
+        "@pid": "13/10586",
+        "text": "Nadi Sarrar"
+      },
+      {
+        "@pid": "87/6218",
+        "text": "Steve Uhlig"
+      },
+      {
+        "@pid": "w/WalterWillinger",
+        "text": "Walter Willinger"
+      }
+    ],
+    "year": "2012",
+    "doi": "10.1145/2342356.2342393"
+  },
+  {
+    "title": "Enabling dynamic network processing with clickOS.",
+    "authors": [
+      {
+        "@pid": "49/4653-1",
+        "text": "Mohamed Ahmed 0001"
+      },
+      {
+        "@pid": "80/5046",
+        "text": "Felipe Huici"
+      },
+      {
+        "@pid": "35/6458",
+        "text": "Armin Jahanpanah"
+      }
+    ],
+    "year": "2012",
+    "doi": "10.1145/2342356.2342416"
+  },
+  {
+    "title": "Surviving failures in bandwidth-constrained datacenters.",
+    "authors": [
+      {
+        "@pid": "b/PeterBodik",
+        "text": "Peter Bodík"
+      },
+      {
+        "@pid": "65/5280",
+        "text": "Ishai Menache"
+      },
+      {
+        "@pid": "42/1518",
+        "text": "Mosharaf Chowdhury"
+      },
+      {
+        "@pid": "01/9985",
+        "text": "Pradeepkumar Mani"
+      },
+      {
+        "@pid": "65/1459",
+        "text": "David A. Maltz"
+      },
+      {
+        "@pid": "s/IonStoica",
+        "text": "Ion Stoica"
+      }
+    ],
+    "year": "2012",
+    "doi": "10.1145/2342356.2342439"
+  },
+  {
+    "title": "MultiNet: usable and secure WiFi device association.",
+    "authors": [
+      {
+        "@pid": "192/6744",
+        "text": "Anthony Brown 0001"
+      },
+      {
+        "@pid": "28/5155",
+        "text": "Richard Mortier"
+      },
+      {
+        "@pid": "r/TomRodden",
+        "text": "Tom Rodden"
+      }
+    ],
+    "year": "2012",
+    "doi": "10.1145/2342356.2342407"
+  },
+  {
+    "title": "Signposts: end-to-end networking in a world of middleboxes.",
+    "authors": [
+      {
+        "@pid": "117/4294",
+        "text": "Amir Chaudhry"
+      },
+      {
+        "@pid": "32/1528",
+        "text": "Anil Madhavapeddy"
+      },
+      {
+        "@pid": "17/8276",
+        "text": "Charalampos Rotsos"
+      },
+      {
+        "@pid": "28/5155",
+        "text": "Richard Mortier"
+      },
+      {
+        "@pid": "22/8574",
+        "text": "Andrius Aucinas"
+      },
+      {
+        "@pid": "c/JonCrowcroft",
+        "text": "Jon Crowcroft"
+      },
+      {
+        "@pid": "117/4326",
+        "text": "Sebastian Probst Eide"
+      },
+      {
+        "@pid": "69/6457",
+        "text": "Steven Hand 0001"
+      },
+      {
+        "@pid": "95/2279-2",
+        "text": "Andrew W. Moore 0002"
+      },
+      {
+        "@pid": "50/7563",
+        "text": "Narseo Vallina-Rodriguez"
+      }
+    ],
+    "year": "2012",
+    "doi": "10.1145/2342356.2342371"
+  },
+  {
+    "title": "Flashback: decoupled lightweight wireless control.",
+    "authors": [
+      {
+        "@pid": "35/10805",
+        "text": "Asaf Cidon"
+      },
+      {
+        "@pid": "75/3719",
+        "text": "Kanthi Nagaraj"
+      },
+      {
+        "@pid": "50/1133",
+        "text": "Sachin Katti"
+      },
+      {
+        "@pid": "56/2613",
+        "text": "Pramod Viswanath"
+      }
+    ],
+    "year": "2012",
+    "doi": "10.1145/2342356.2342400"
+  },
+  {
+    "title": "Perspectives on network calculus: no free lunch, but still good value.",
+    "authors": [
+      {
+        "@pid": "63/4153",
+        "text": "Florin Ciucu"
+      },
+      {
+        "@pid": "s/JensBSchmitt",
+        "text": "Jens B. Schmitt"
+      }
+    ],
+    "year": "2012",
+    "doi": "10.1145/2342356.2342426"
+  },
+  {
+    "title": "Distributed content storage for just-in-time streaming.",
+    "authors": [
+      {
+        "@pid": "97/8395",
+        "text": "Sourav Kumar Dandapat"
+      },
+      {
+        "@pid": "117/4358",
+        "text": "Sanyam Jain"
+      },
+      {
+        "@pid": "19/6964",
+        "text": "Romit Roy Choudhury"
+      },
+      {
+        "@pid": "52/6987",
+        "text": "Niloy Ganguly"
+      }
+    ],
+    "year": "2012",
+    "doi": "10.1145/2342356.2342368"
+  },
+  {
+    "title": "Measuring and fingerprinting click-spam in ad networks.",
+    "authors": [
+      {
+        "@pid": "21/7538",
+        "text": "Vacha Dave"
+      },
+      {
+        "@pid": "42/5459-2",
+        "text": "Saikat Guha 0002"
+      },
+      {
+        "@pid": "91/3045-1",
+        "text": "Yin Zhang 0001"
+      }
+    ],
+    "year": "2012",
+    "doi": "10.1145/2342356.2342394"
+  },
+  {
+    "title": "RaptorStream: boosting mobile peer-to-peer streaming with raptor codes.",
+    "authors": [
+      {
+        "@pid": "83/8081",
+        "text": "Philipp M. Eittenberger"
+      }
+    ],
+    "year": "2012",
+    "doi": "10.1145/2342356.2342415"
+  },
+  {
+    "title": "HyperDex: a distributed, searchable key-value store.",
+    "authors": [
+      {
+        "@pid": "41/8609",
+        "text": "Robert Escriva"
+      },
+      {
+        "@pid": "34/2603-1",
+        "text": "Bernard Wong 0001"
+      },
+      {
+        "@pid": "s/EminGunSirer",
+        "text": "Emin Gün Sirer"
+      }
+    ],
+    "year": "2012",
+    "doi": "10.1145/2342356.2342360"
+  },
+  {
+    "title": "A demonstration of ultra-low-latency data center optical circuit switching.",
+    "authors": [
+      {
+        "@pid": "69/7545",
+        "text": "Nathan Farrington"
+      },
+      {
+        "@pid": "09/313",
+        "text": "George Porter"
+      },
+      {
+        "@pid": "44/4862",
+        "text": "Pang-Chen Sun"
+      },
+      {
+        "@pid": "117/4329",
+        "text": "Alex Forencich"
+      },
+      {
+        "@pid": "24/296",
+        "text": "Joseph E. Ford"
+      },
+      {
+        "@pid": "30/3427",
+        "text": "Yeshaiahu Fainman"
+      },
+      {
+        "@pid": "20/8397",
+        "text": "George Papen"
+      },
+      {
+        "@pid": "v/AminVahdat",
+        "text": "Amin Vahdat"
+      }
+    ],
+    "year": "2012",
+    "doi": "10.1145/2342356.2342377"
+  },
+  {
+    "title": "A frequency adjustment architecture for energy efficient router.",
+    "authors": [
+      {
+        "@pid": "117/4299",
+        "text": "Wenliang Fu"
+      },
+      {
+        "@pid": "46/550",
+        "text": "Tian Song"
+      }
+    ],
+    "year": "2012",
+    "doi": "10.1145/2342356.2342383"
+  },
+  {
+    "title": "It&apos;s not easy being green.",
+    "authors": [
+      {
+        "@pid": "117/4352",
+        "text": "Peter Xiang Gao"
+      },
+      {
+        "@pid": "74/6860",
+        "text": "Andrew R. Curtis"
+      },
+      {
+        "@pid": "34/2603-1",
+        "text": "Bernard Wong 0001"
+      },
+      {
+        "@pid": "59/739",
+        "text": "Srinivasan Keshav"
+      }
+    ],
+    "year": "2012",
+    "doi": "10.1145/2342356.2342398"
+  },
+  {
+    "title": "Multi-resource fair queueing for packet processing.",
+    "authors": [
+      {
+        "@pid": "71/4226-2",
+        "text": "Ali Ghodsi 0002"
+      },
+      {
+        "@pid": "45/4044",
+        "text": "Vyas Sekar"
+      },
+      {
+        "@pid": "36/2133",
+        "text": "Matei Zaharia"
+      },
+      {
+        "@pid": "s/IonStoica",
+        "text": "Ion Stoica"
+      }
+    ],
+    "year": "2012",
+    "doi": "10.1145/2342356.2342358"
+  },
+  {
+    "title": "SP4: scalable programmable packet processing platform.",
+    "authors": [
+      {
+        "@pid": "50/10842",
+        "text": "Harjot Gill"
+      },
+      {
+        "@pid": "54/208",
+        "text": "Dong Lin"
+      },
+      {
+        "@pid": "117/4273",
+        "text": "Lohit Sarna"
+      },
+      {
+        "@pid": "18/2255",
+        "text": "Robert Mead"
+      },
+      {
+        "@pid": "117/4330",
+        "text": "Kenton C. T. Lee"
+      },
+      {
+        "@pid": "75/3108",
+        "text": "Boon Thau Loo"
+      }
+    ],
+    "year": "2012",
+    "doi": "10.1145/2342356.2342367"
+  },
+  {
+    "title": "Supporting network evolution and incremental deployment with XIA.",
+    "authors": [
+      {
+        "@pid": "117/4351",
+        "text": "Robert Grandl"
+      },
+      {
+        "@pid": "12/5388",
+        "text": "Dongsu Han"
+      },
+      {
+        "@pid": "09/260",
+        "text": "Suk-Bok Lee"
+      },
+      {
+        "@pid": "57/2227",
+        "text": "Hyeontaek Lim"
+      },
+      {
+        "@pid": "44/11406",
+        "text": "Michel Machado"
+      },
+      {
+        "@pid": "77/8397",
+        "text": "Matthew K. Mukerjee"
+      },
+      {
+        "@pid": "39/457",
+        "text": "David Naylor"
+      }
+    ],
+    "year": "2012",
+    "doi": "10.1145/2342356.2342410"
+  },
+  {
+    "title": "uvNIC: rapid prototyping network interface controller device drivers.",
+    "authors": [
+      {
+        "@pid": "117/4261",
+        "text": "Matthew P. Grosvenor"
+      }
+    ],
+    "year": "2012",
+    "doi": "10.1145/2342356.2342423"
+  },
+  {
+    "title": "Route shepherd: stability hints for the control plane.",
+    "authors": [
+      {
+        "@pid": "14/3250",
+        "text": "Alexander J. T. Gurney"
+      },
+      {
+        "@pid": "117/4257",
+        "text": "Xianglong Han"
+      },
+      {
+        "@pid": "37/4190-25",
+        "text": "Yang Li 0025"
+      },
+      {
+        "@pid": "75/3108",
+        "text": "Boon Thau Loo"
+      }
+    ],
+    "year": "2012",
+    "doi": "10.1145/2342356.2342375"
+  },
+  {
+    "title": "Inferring visibility: who&apos;s (not) talking to whom?",
+    "authors": [
+      {
+        "@pid": "81/8912",
+        "text": "Gonca Gürsun"
+      },
+      {
+        "@pid": "12/9876",
+        "text": "Natali Ruchansky"
+      },
+      {
+        "@pid": "t/EvimariaTerzi",
+        "text": "Evimaria Terzi"
+      },
+      {
+        "@pid": "c/MarkCrovella",
+        "text": "Mark Crovella"
+      }
+    ],
+    "year": "2012",
+    "doi": "10.1145/2342356.2342392"
+  },
+  {
+    "title": "TUBE: time-dependent pricing for mobile data.",
+    "authors": [
+      {
+        "@pid": "30/4930",
+        "text": "Sangtae Ha"
+      },
+      {
+        "@pid": "57/3852-4",
+        "text": "Soumya Sen 0004"
+      },
+      {
+        "@pid": "40/9937",
+        "text": "Carlee Joe-Wong"
+      },
+      {
+        "@pid": "117/4355",
+        "text": "Youngbin Im"
+      },
+      {
+        "@pid": "61/5309",
+        "text": "Mung Chiang"
+      }
+    ],
+    "year": "2012",
+    "doi": "10.1145/2342356.2342402"
+  },
+  {
+    "title": "Finishing flows quickly with preemptive scheduling.",
+    "authors": [
+      {
+        "@pid": "39/4858",
+        "text": "Chi-Yao Hong"
+      },
+      {
+        "@pid": "09/384",
+        "text": "Matthew Caesar 0001"
+      },
+      {
+        "@pid": "g/BrightenGodfrey",
+        "text": "Brighten Godfrey"
+      }
+    ],
+    "year": "2012",
+    "doi": "10.1145/2342356.2342389"
+  },
+  {
+    "title": "Picasso: flexible RF and spectrum slicing.",
+    "authors": [
+      {
+        "@pid": "91/9976",
+        "text": "Steven Siying Hong"
+      },
+      {
+        "@pid": "11/11410",
+        "text": "Jeffrey Mehlman"
+      },
+      {
+        "@pid": "50/1133",
+        "text": "Sachin Rajsekhar Katti"
+      }
+    ],
+    "year": "2012",
+    "doi": "10.1145/2342356.2342362"
+  },
+  {
+    "title": "Picasso: flexible RF and spectrum slicing.",
+    "authors": [
+      {
+        "@pid": "91/9976",
+        "text": "Steven Siying Hong"
+      },
+      {
+        "@pid": "11/11410",
+        "text": "Jeffrey Mehlman"
+      },
+      {
+        "@pid": "50/1133",
+        "text": "Sachin Rajsekhar Katti"
+      }
+    ],
+    "year": "2012",
+    "doi": "10.1145/2342356.2342411"
+  },
+  {
+    "title": "Blockmon: a high-performance composable network traffic measurement system.",
+    "authors": [
+      {
+        "@pid": "80/5046",
+        "text": "Felipe Huici"
+      },
+      {
+        "@pid": "73/4724",
+        "text": "Andrea Di Pietro"
+      },
+      {
+        "@pid": "56/5974",
+        "text": "Brian Trammell"
+      },
+      {
+        "@pid": "h/JoseMariaGomezHidalgo",
+        "text": "José María Gómez Hidalgo"
+      },
+      {
+        "@pid": "117/4235",
+        "text": "Daniel Martinez Ruiz"
+      },
+      {
+        "@pid": "58/1481",
+        "text": "Nico d&apos;Heureuse"
+      }
+    ],
+    "year": "2012",
+    "doi": "10.1145/2342356.2342369"
+  },
+  {
+    "title": "An OpenFlow-based energy-efficient data center approach.",
+    "authors": [
+      {
+        "@pid": "22/8852",
+        "text": "Michael Jarschel"
+      },
+      {
+        "@pid": "76/1731",
+        "text": "Rastin Pries"
+      }
+    ],
+    "year": "2012",
+    "doi": "10.1145/2342356.2342373"
+  },
+  {
+    "title": "Policy transformation in software defined networks.",
+    "authors": [
+      {
+        "@pid": "98/11186",
+        "text": "Nanxi Kang"
+      },
+      {
+        "@pid": "44/1523",
+        "text": "Joshua Reich"
+      },
+      {
+        "@pid": "r/JenniferRexford",
+        "text": "Jennifer Rexford"
+      },
+      {
+        "@pid": "53/5714-1",
+        "text": "David Walker 0001"
+      }
+    ],
+    "year": "2012",
+    "doi": "10.1145/2342356.2342424"
+  },
+  {
+    "title": "LIFEGUARD: practical repair of persistent route failures.",
+    "authors": [
+      {
+        "@pid": "66/2080",
+        "text": "Ethan Katz-Bassett"
+      },
+      {
+        "@pid": "13/4360",
+        "text": "Colin Scott"
+      },
+      {
+        "@pid": "48/6854",
+        "text": "David R. Choffnes"
+      },
+      {
+        "@pid": "80/186",
+        "text": "Ítalo Cunha"
+      },
+      {
+        "@pid": "05/5235",
+        "text": "Vytautas Valancius"
+      },
+      {
+        "@pid": "87/840",
+        "text": "Nick Feamster"
+      },
+      {
+        "@pid": "45/2026",
+        "text": "Harsha V. Madhyastha"
+      },
+      {
+        "@pid": "a/ThomasEAnderson",
+        "text": "Thomas E. Anderson"
+      },
+      {
+        "@pid": "k/AKrishnamurthy",
+        "text": "Arvind Krishnamurthy"
+      }
+    ],
+    "year": "2012",
+    "doi": "10.1145/2342356.2342435"
+  },
+  {
+    "title": "AutoNetkit: simplifying large scale, open-source network experimentation.",
+    "authors": [
+      {
+        "@pid": "41/733-2",
+        "text": "Simon Knight 0002"
+      },
+      {
+        "@pid": "117/4256",
+        "text": "Askar Jaboldinov"
+      },
+      {
+        "@pid": "62/3841",
+        "text": "Olaf Maennel"
+      },
+      {
+        "@pid": "72/1476",
+        "text": "Iain Phillips 0002"
+      },
+      {
+        "@pid": "72/6960",
+        "text": "Matthew Roughan"
+      }
+    ],
+    "year": "2012",
+    "doi": "10.1145/2342356.2342378"
+  },
+  {
+    "title": "CarSpeak: a content-centric network for autonomous driving.",
+    "authors": [
+      {
+        "@pid": "44/8737",
+        "text": "Swarun Kumar"
+      },
+      {
+        "@pid": "12/2866",
+        "text": "Lixin Shi"
+      },
+      {
+        "@pid": "91/3564",
+        "text": "Nabeel Ahmed"
+      },
+      {
+        "@pid": "80/8134",
+        "text": "Stephanie Gil"
+      },
+      {
+        "@pid": "k/DinaKatabi",
+        "text": "Dina Katabi"
+      },
+      {
+        "@pid": "r/DanielaRus",
+        "text": "Daniela Rus"
+      }
+    ],
+    "year": "2012",
+    "doi": "10.1145/2342356.2342403"
+  },
+  {
+    "title": "Reviving delay-based TCP for data centers.",
+    "authors": [
+      {
+        "@pid": "87/212",
+        "text": "Changhyun Lee"
+      },
+      {
+        "@pid": "40/503",
+        "text": "Keon Jang"
+      },
+      {
+        "@pid": "m/SueBMoon",
+        "text": "Sue B. Moon"
+      }
+    ],
+    "year": "2012",
+    "doi": "10.1145/2342356.2342385"
+  },
+  {
+    "title": "Revealing contact interval patterns in large scale urban vehicular ad hoc networks.",
+    "authors": [
+      {
+        "@pid": "93/2334-8",
+        "text": "Yong Li 0008"
+      },
+      {
+        "@pid": "46/5770",
+        "text": "Depeng Jin"
+      },
+      {
+        "@pid": "62/1272-1",
+        "text": "Pan Hui 0001"
+      },
+      {
+        "@pid": "05/365-1",
+        "text": "Li Su 0001"
+      },
+      {
+        "@pid": "44/681",
+        "text": "Lieguang Zeng"
+      }
+    ],
+    "year": "2012",
+    "doi": "10.1145/2342356.2342419"
+  },
+  {
+    "title": "FaaS: filtering IP spoofing traffic as a service.",
+    "authors": [
+      {
+        "@pid": "04/10609",
+        "text": "Bingyang Liu"
+      },
+      {
+        "@pid": "79/3662",
+        "text": "Jun Bi"
+      },
+      {
+        "@pid": "y/XiaoweiYang",
+        "text": "Xiaowei Yang 0001"
+      }
+    ],
+    "year": "2012",
+    "doi": "10.1145/2342356.2342386"
+  },
+  {
+    "title": "A case for a coordinated internet video control plane.",
+    "authors": [
+      {
+        "@pid": "81/7010",
+        "text": "Xi Liu"
+      },
+      {
+        "@pid": "49/1024",
+        "text": "Florin Dobrian"
+      },
+      {
+        "@pid": "117/4350",
+        "text": "Henry Milner"
+      },
+      {
+        "@pid": "49/8398",
+        "text": "Junchen Jiang"
+      },
+      {
+        "@pid": "45/4044",
+        "text": "Vyas Sekar"
+      },
+      {
+        "@pid": "s/IonStoica",
+        "text": "Ion Stoica"
+      },
+      {
+        "@pid": "z/HuiZhang1",
+        "text": "Hui Zhang 0001"
+      }
+    ],
+    "year": "2012",
+    "doi": "10.1145/2342356.2342431"
+  },
+  {
+    "title": "Optimizing cost and performance for content multihoming.",
+    "authors": [
+      {
+        "@pid": "117/4311",
+        "text": "Hongqiang Harry Liu"
+      },
+      {
+        "@pid": "44/6292",
+        "text": "Ye Wang"
+      },
+      {
+        "@pid": "y/YangRichardYang",
+        "text": "Yang Richard Yang"
+      },
+      {
+        "@pid": "w/HaoWang-10",
+        "text": "Hao Wang 0010"
+      },
+      {
+        "@pid": "94/1247-1",
+        "text": "Chen Tian 0001"
+      }
+    ],
+    "year": "2012",
+    "doi": "10.1145/2342356.2342432"
+  },
+  {
+    "title": "A smart pre-classifier to reduce power consumption of TCAMs for multi-dimensional packet classification.",
+    "authors": [
+      {
+        "@pid": "37/1941",
+        "text": "Yadi Ma"
+      },
+      {
+        "@pid": "345/5455-1",
+        "text": "Suman Banerjee 0001"
+      }
+    ],
+    "year": "2012",
+    "doi": "10.1145/2342356.2342428"
+  },
+  {
+    "title": "Detecting third-party addresses in traceroute IP paths.",
+    "authors": [
+      {
+        "@pid": "72/10364",
+        "text": "Pietro Marchetta"
+      },
+      {
+        "@pid": "39/781",
+        "text": "Walter de Donato"
+      },
+      {
+        "@pid": "58/1789",
+        "text": "Antonio Pescapè"
+      }
+    ],
+    "year": "2012",
+    "doi": "10.1145/2342356.2342384"
+  },
+  {
+    "title": "Fs-PGBR: a scalable and delay sensitive cloud routing protocol.",
+    "authors": [
+      {
+        "@pid": "55/7584",
+        "text": "Julien Mineraud"
+      },
+      {
+        "@pid": "56/2351",
+        "text": "Sasitharan Balasubramaniam"
+      },
+      {
+        "@pid": "11/1704",
+        "text": "Jussi Kangasharju"
+      },
+      {
+        "@pid": "01/262",
+        "text": "William Donnelly"
+      }
+    ],
+    "year": "2012",
+    "doi": "10.1145/2342356.2342420"
+  },
+  {
+    "title": "Towards SmartFlow: case studies on enhanced programmable forwarding in OpenFlow switches.",
+    "authors": [
+      {
+        "@pid": "22/2016",
+        "text": "Felician Németh"
+      },
+      {
+        "@pid": "117/4267",
+        "text": "Ádám Stipkovits"
+      },
+      {
+        "@pid": "23/1820",
+        "text": "Balázs Sonkoly"
+      },
+      {
+        "@pid": "18/4170",
+        "text": "András Gulyás"
+      }
+    ],
+    "year": "2012",
+    "doi": "10.1145/2342356.2342372"
+  },
+  {
+    "title": "Dismantling intrusion prevention systems.",
+    "authors": [
+      {
+        "@pid": "117/4252",
+        "text": "Olli-Pekka Niemi"
+      },
+      {
+        "@pid": "117/4268",
+        "text": "Antti Levomäki"
+      },
+      {
+        "@pid": "09/6049",
+        "text": "Jukka Manner"
+      }
+    ],
+    "year": "2012",
+    "doi": "10.1145/2342356.2342412"
+  },
+  {
+    "title": "On-chip networks from a networking perspective: congestion and scalability in many-core interconnects.",
+    "authors": [
+      {
+        "@pid": "13/2281",
+        "text": "George Nychis"
+      },
+      {
+        "@pid": "56/9226",
+        "text": "Chris Fallin"
+      },
+      {
+        "@pid": "m/ThomasMoscibroda",
+        "text": "Thomas Moscibroda"
+      },
+      {
+        "@pid": "m/OnurMutlu",
+        "text": "Onur Mutlu"
+      },
+      {
+        "@pid": "s/SrinivasanSeshan",
+        "text": "Srinivasan Seshan"
+      }
+    ],
+    "year": "2012",
+    "doi": "10.1145/2342356.2342436"
+  },
+  {
+    "title": "Efficiently migrating stateful middleboxes.",
+    "authors": [
+      {
+        "@pid": "117/4305",
+        "text": "Vladimir Andrei Olteanu"
+      },
+      {
+        "@pid": "62/2645",
+        "text": "Costin Raiciu"
+      }
+    ],
+    "year": "2012",
+    "doi": "10.1145/2342356.2342376"
+  },
+  {
+    "title": "namehelp: intelligent client-side DNS resolution.",
+    "authors": [
+      {
+        "@pid": "11/7447",
+        "text": "John S. Otto"
+      },
+      {
+        "@pid": "49/9975",
+        "text": "Mario A. Sánchez"
+      },
+      {
+        "@pid": "29/11081",
+        "text": "John P. Rula"
+      },
+      {
+        "@pid": "117/4240",
+        "text": "Ted Stein"
+      },
+      {
+        "@pid": "b/FabianEBustamante",
+        "text": "Fabián E. Bustamante"
+      }
+    ],
+    "year": "2012",
+    "doi": "10.1145/2342356.2342413"
+  },
+  {
+    "title": "Spinal codes.",
+    "authors": [
+      {
+        "@pid": "26/8504",
+        "text": "Jonathan Perry 0001"
+      },
+      {
+        "@pid": "116/3037",
+        "text": "Peter Iannucci"
+      },
+      {
+        "@pid": "24/4815",
+        "text": "Kermin Fleming"
+      },
+      {
+        "@pid": "b/HariBalakrishnan",
+        "text": "Hari Balakrishnan"
+      },
+      {
+        "@pid": "73/3881",
+        "text": "Devavrat Shah"
+      }
+    ],
+    "year": "2012",
+    "doi": "10.1145/2342356.2342363"
+  },
+  {
+    "title": "PaDIS emulator: an emulator to evaluate CDN-ISP collaboration.",
+    "authors": [
+      {
+        "@pid": "17/9081",
+        "text": "Ingmar Poese"
+      },
+      {
+        "@pid": "35/9081",
+        "text": "Benjamin Frank"
+      },
+      {
+        "@pid": "41/733-2",
+        "text": "Simon Knight 0002"
+      },
+      {
+        "@pid": "117/4263",
+        "text": "Niklas Semmler"
+      },
+      {
+        "@pid": "88/6355",
+        "text": "Georgios Smaragdakis"
+      }
+    ],
+    "year": "2012",
+    "doi": "10.1145/2342356.2342370"
+  },
+  {
+    "title": "FairCloud: sharing the network in cloud computing.",
+    "authors": [
+      {
+        "@pid": "p/LucianPopa2",
+        "text": "Lucian Popa 0002"
+      },
+      {
+        "@pid": "78/6715-1",
+        "text": "Gautam Kumar 0001"
+      },
+      {
+        "@pid": "42/1518",
+        "text": "Mosharaf Chowdhury"
+      },
+      {
+        "@pid": "k/AKrishnamurthy",
+        "text": "Arvind Krishnamurthy"
+      },
+      {
+        "@pid": "68/5579",
+        "text": "Sylvia Ratnasamy"
+      },
+      {
+        "@pid": "s/IonStoica",
+        "text": "Ion Stoica"
+      }
+    ],
+    "year": "2012",
+    "doi": "10.1145/2342356.2342396"
+  },
+  {
+    "title": "JMB: scaling wireless capacity with user demands.",
+    "authors": [
+      {
+        "@pid": "54/75",
+        "text": "Hariharan Shankar Rahul"
+      },
+      {
+        "@pid": "44/8737",
+        "text": "Swarun Kumar"
+      },
+      {
+        "@pid": "k/DinaKatabi",
+        "text": "Dina Katabi"
+      }
+    ],
+    "year": "2012",
+    "doi": "10.1145/2342356.2342401"
+  },
+  {
+    "title": "Abstractions for network update.",
+    "authors": [
+      {
+        "@pid": "89/11406",
+        "text": "Mark Reitblatt"
+      },
+      {
+        "@pid": "15/3253",
+        "text": "Nate Foster"
+      },
+      {
+        "@pid": "r/JenniferRexford",
+        "text": "Jennifer Rexford"
+      },
+      {
+        "@pid": "31/10028",
+        "text": "Cole Schlesinger"
+      },
+      {
+        "@pid": "53/5714-1",
+        "text": "David Walker 0001"
+      }
+    ],
+    "year": "2012",
+    "doi": "10.1145/2342356.2342427"
+  },
+  {
+    "title": "Energino: energy saving tips for your wireless network.",
+    "authors": [
+      {
+        "@pid": "04/2612",
+        "text": "Roberto Riggio"
+      },
+      {
+        "@pid": "23/5738",
+        "text": "Cigdem Sengul"
+      },
+      {
+        "@pid": "11/9676",
+        "text": "Karina Mabell Gomez"
+      },
+      {
+        "@pid": "37/5947",
+        "text": "Tinku Rasheed"
+      }
+    ],
+    "year": "2012",
+    "doi": "10.1145/2342356.2342406"
+  },
+  {
+    "title": "SmartDiet: offloading popular apps to save energy.",
+    "authors": [
+      {
+        "@pid": "41/10547",
+        "text": "Aki Saarinen"
+      },
+      {
+        "@pid": "78/3796",
+        "text": "Matti Siekkinen"
+      },
+      {
+        "@pid": "54/5385-1",
+        "text": "Yu Xiao 0001"
+      },
+      {
+        "@pid": "38/1107",
+        "text": "Jukka K. Nurminen"
+      },
+      {
+        "@pid": "65/10543",
+        "text": "Matti Kemppainen"
+      },
+      {
+        "@pid": "62/1272-1",
+        "text": "Pan Hui 0001"
+      }
+    ],
+    "year": "2012",
+    "doi": "10.1145/2342356.2342418"
+  },
+  {
+    "title": "Making middleboxes someone else&apos;s problem: network processing as a cloud service.",
+    "authors": [
+      {
+        "@pid": "37/8465",
+        "text": "Justine Sherry"
+      },
+      {
+        "@pid": "47/11303",
+        "text": "Shaddi Hasan"
+      },
+      {
+        "@pid": "13/4360",
+        "text": "Colin Scott"
+      },
+      {
+        "@pid": "k/AKrishnamurthy",
+        "text": "Arvind Krishnamurthy"
+      },
+      {
+        "@pid": "68/5579",
+        "text": "Sylvia Ratnasamy"
+      },
+      {
+        "@pid": "45/4044",
+        "text": "Vyas Sekar"
+      }
+    ],
+    "year": "2012",
+    "doi": "10.1145/2342356.2342359"
+  },
+  {
+    "title": "Network-aware service placement in a distributed cloud environment.",
+    "authors": [
+      {
+        "@pid": "31/2767",
+        "text": "Moritz Steiner"
+      },
+      {
+        "@pid": "117/4238",
+        "text": "Bob Gaglianello"
+      },
+      {
+        "@pid": "89/1365",
+        "text": "Vijay K. Gurbani"
+      },
+      {
+        "@pid": "29/1947",
+        "text": "Volker Hilt"
+      },
+      {
+        "@pid": "73/6714",
+        "text": "William D. Roome"
+      },
+      {
+        "@pid": "74/925",
+        "text": "Michael Scharf"
+      },
+      {
+        "@pid": "38/6613",
+        "text": "Thomas Voith"
+      }
+    ],
+    "year": "2012",
+    "doi": "10.1145/2342356.2342366"
+  },
+  {
+    "title": "Accelerating last-mile web performance with popularity-based prefetching.",
+    "authors": [
+      {
+        "@pid": "47/8093",
+        "text": "Srikanth Sundaresan"
+      },
+      {
+        "@pid": "39/231",
+        "text": "Nazanin Magharei"
+      },
+      {
+        "@pid": "87/840",
+        "text": "Nick Feamster"
+      },
+      {
+        "@pid": "64/4885",
+        "text": "Renata Teixeira"
+      }
+    ],
+    "year": "2012",
+    "doi": "10.1145/2342356.2342421"
+  },
+  {
+    "title": "Demo: programming enterprise WLANs with odin.",
+    "authors": [
+      {
+        "@pid": "206/4530",
+        "text": "P. Lalith Suresh"
+      },
+      {
+        "@pid": "117/4342",
+        "text": "Julius Schulz-Zander"
+      },
+      {
+        "@pid": "29/3280",
+        "text": "Ruben Merz"
+      },
+      {
+        "@pid": "f/AnjaFeldmann",
+        "text": "Anja Feldmann"
+      }
+    ],
+    "year": "2012",
+    "doi": "10.1145/2342356.2342409"
+  },
+  {
+    "title": "ShadowStream: performance evaluation as a capability in production internet live streaming networks.",
+    "authors": [
+      {
+        "@pid": "94/1247-1",
+        "text": "Chen Tian 0001"
+      },
+      {
+        "@pid": "33/2282",
+        "text": "Richard Alimi"
+      },
+      {
+        "@pid": "y/YangRichardYang",
+        "text": "Yang Richard Yang"
+      },
+      {
+        "@pid": "205/8812-2",
+        "text": "David Zhang 0002"
+      }
+    ],
+    "year": "2012",
+    "doi": "10.1145/2342356.2342430"
+  },
+  {
+    "title": "User-level data center tomography.",
+    "authors": [
+      {
+        "@pid": "117/4327",
+        "text": "Neil Alexander Twigg"
+      },
+      {
+        "@pid": "92/883",
+        "text": "Marwan Fayed"
+      },
+      {
+        "@pid": "87/3859",
+        "text": "Colin Perkins"
+      },
+      {
+        "@pid": "49/1051",
+        "text": "Dimitrios P. Pezaros"
+      },
+      {
+        "@pid": "75/803",
+        "text": "Posco Tso"
+      }
+    ],
+    "year": "2012",
+    "doi": "10.1145/2342356.2342380"
+  },
+  {
+    "title": "Deadline-aware datacenter tcp (D2TCP).",
+    "authors": [
+      {
+        "@pid": "18/8397",
+        "text": "Balajee Vamanan"
+      },
+      {
+        "@pid": "28/1110",
+        "text": "Jahangir Hasan"
+      },
+      {
+        "@pid": "25/4266",
+        "text": "T. N. Vijaykumar"
+      }
+    ],
+    "year": "2012",
+    "doi": "10.1145/2342356.2342388"
+  },
+  {
+    "title": "Scalable software defined network controllers.",
+    "authors": [
+      {
+        "@pid": "21/1818",
+        "text": "Andreas Voellmy"
+      },
+      {
+        "@pid": "56/7062",
+        "text": "Junchang Wang"
+      }
+    ],
+    "year": "2012",
+    "doi": "10.1145/2342356.2342414"
+  },
+  {
+    "title": "Towards detecting BGP route hijacking using the RPKI.",
+    "authors": [
+      {
+        "@pid": "91/5978",
+        "text": "Matthias Wählisch"
+      },
+      {
+        "@pid": "62/3841",
+        "text": "Olaf Maennel"
+      },
+      {
+        "@pid": "s/TCSchmidt",
+        "text": "Thomas C. Schmidt"
+      }
+    ],
+    "year": "2012",
+    "doi": "10.1145/2342356.2342381"
+  },
+  {
+    "title": "Bulk of interest: performance measurement of content-centric routing.",
+    "authors": [
+      {
+        "@pid": "91/5978",
+        "text": "Matthias Wählisch"
+      },
+      {
+        "@pid": "s/TCSchmidt",
+        "text": "Thomas C. Schmidt"
+      },
+      {
+        "@pid": "69/11469",
+        "text": "Markus Vahlenkamp"
+      }
+    ],
+    "year": "2012",
+    "doi": "10.1145/2342356.2342379"
+  },
+  {
+    "title": "First insights from a mobile honeypot.",
+    "authors": [
+      {
+        "@pid": "91/5978",
+        "text": "Matthias Wählisch"
+      },
+      {
+        "@pid": "89/11467",
+        "text": "Sebastian Trapp"
+      },
+      {
+        "@pid": "08/2957",
+        "text": "Christian Keil"
+      },
+      {
+        "@pid": "117/4313",
+        "text": "Jochen Schönfelder"
+      },
+      {
+        "@pid": "s/TCSchmidt",
+        "text": "Thomas C. Schmidt"
+      },
+      {
+        "@pid": "s/JochenHSchiller",
+        "text": "Jochen H. Schiller"
+      }
+    ],
+    "year": "2012",
+    "doi": "10.1145/2342356.2342422"
+  },
+  {
+    "title": "Vitamin C for your smartphone: the SKIMS approach for cooperativeand lightweight security at mobiles.",
+    "authors": [
+      {
+        "@pid": "91/5978",
+        "text": "Matthias Wählisch"
+      },
+      {
+        "@pid": "89/11467",
+        "text": "Sebastian Trapp"
+      },
+      {
+        "@pid": "s/JochenHSchiller",
+        "text": "Jochen H. Schiller"
+      },
+      {
+        "@pid": "77/10606",
+        "text": "Benjamin Jochheim"
+      },
+      {
+        "@pid": "117/4280",
+        "text": "Theodor Nolte"
+      },
+      {
+        "@pid": "s/TCSchmidt",
+        "text": "Thomas C. Schmidt"
+      },
+      {
+        "@pid": "03/5308",
+        "text": "Osman Ugus"
+      },
+      {
+        "@pid": "85/1000",
+        "text": "Dirk Westhoff"
+      },
+      {
+        "@pid": "117/4295",
+        "text": "Martin Kutscher"
+      },
+      {
+        "@pid": "117/4290",
+        "text": "Matthias Küster"
+      },
+      {
+        "@pid": "08/2957",
+        "text": "Christian Keil"
+      },
+      {
+        "@pid": "117/4313",
+        "text": "Jochen Schönfelder"
+      }
+    ],
+    "year": "2012",
+    "doi": "10.1145/2342356.2342405"
+  },
+  {
+    "title": "Reduction-based analysis of BGP systems with BGPVerif.",
+    "authors": [
+      {
+        "@pid": "29/4271",
+        "text": "Anduo Wang"
+      },
+      {
+        "@pid": "14/3250",
+        "text": "Alexander J. T. Gurney"
+      },
+      {
+        "@pid": "117/4257",
+        "text": "Xianglong Han"
+      },
+      {
+        "@pid": "117/4337",
+        "text": "Jinyan Cao"
+      },
+      {
+        "@pid": "t/CarolynLTalcott",
+        "text": "Carolyn L. Talcott"
+      },
+      {
+        "@pid": "75/3108",
+        "text": "Boon Thau Loo"
+      },
+      {
+        "@pid": "39/3354",
+        "text": "Andre Scedrov"
+      }
+    ],
+    "year": "2012",
+    "doi": "10.1145/2342356.2342374"
+  },
+  {
+    "title": "Efficient and reliable low-power backscatter networks.",
+    "authors": [
+      {
+        "@pid": "69/393-12",
+        "text": "Jue Wang 0012"
+      },
+      {
+        "@pid": "13/8398",
+        "text": "Haitham Hassanieh"
+      },
+      {
+        "@pid": "k/DinaKatabi",
+        "text": "Dina Katabi"
+      },
+      {
+        "@pid": "i/PiotrIndyk",
+        "text": "Piotr Indyk"
+      }
+    ],
+    "year": "2012",
+    "doi": "10.1145/2342356.2342364"
+  },
+  {
+    "title": "Choice as a principle in network architecture.",
+    "authors": [
+      {
+        "@pid": "10/5241",
+        "text": "Tilman Wolf"
+      },
+      {
+        "@pid": "g/JimGriffioen",
+        "text": "James Griffioen"
+      },
+      {
+        "@pid": "99/4063",
+        "text": "Kenneth L. Calvert"
+      },
+      {
+        "@pid": "47/955",
+        "text": "Rudra Dutta"
+      },
+      {
+        "@pid": "49/1085",
+        "text": "George N. Rouskas"
+      },
+      {
+        "@pid": "69/5132",
+        "text": "Ilia Baldine"
+      },
+      {
+        "@pid": "19/1070",
+        "text": "Anna Nagurney"
+      }
+    ],
+    "year": "2012",
+    "doi": "10.1145/2342356.2342382"
+  },
+  {
+    "title": "NetPilot: automating datacenter network failure mitigation.",
+    "authors": [
+      {
+        "@pid": "13/5235",
+        "text": "Xin Wu"
+      },
+      {
+        "@pid": "33/5490",
+        "text": "Daniel Turner"
+      },
+      {
+        "@pid": "44/7268",
+        "text": "Chao-Chih Chen"
+      },
+      {
+        "@pid": "65/1459",
+        "text": "David A. Maltz"
+      },
+      {
+        "@pid": "y/XiaoweiYang",
+        "text": "Xiaowei Yang 0001"
+      },
+      {
+        "@pid": "61/2443",
+        "text": "Lihua Yuan"
+      },
+      {
+        "@pid": "73/1844-5",
+        "text": "Ming Zhang 0005"
+      }
+    ],
+    "year": "2012",
+    "doi": "10.1145/2342356.2342438"
+  },
+  {
+    "title": "The only constant is change: incorporating time-varying network reservations in data centers.",
+    "authors": [
+      {
+        "@pid": "38/7733",
+        "text": "Di Xie"
+      },
+      {
+        "@pid": "04/4910-4",
+        "text": "Ning Ding 0004"
+      },
+      {
+        "@pid": "93/89",
+        "text": "Y. Charlie Hu"
+      },
+      {
+        "@pid": "98/2327",
+        "text": "Ramana Rao Kompella"
+      }
+    ],
+    "year": "2012",
+    "doi": "10.1145/2342356.2342397"
+  },
+  {
+    "title": "DeTail: reducing the flow completion time tail in datacenter networks.",
+    "authors": [
+      {
+        "@pid": "16/6553",
+        "text": "David Zats"
+      },
+      {
+        "@pid": "31/6214",
+        "text": "Tathagata Das"
+      },
+      {
+        "@pid": "31/1036",
+        "text": "Prashanth Mohan"
+      },
+      {
+        "@pid": "51/8165",
+        "text": "Dhruba Borthakur"
+      },
+      {
+        "@pid": "k/RandyHKatz",
+        "text": "Randy H. Katz"
+      }
+    ],
+    "year": "2012",
+    "doi": "10.1145/2342356.2342390"
+  },
+  {
+    "title": "Demo: runtime MAC reconfiguration using a meta-compiler assisted toolchain.",
+    "authors": [
+      {
+        "@pid": "87/1222-1",
+        "text": "Xi Zhang 0001"
+      },
+      {
+        "@pid": "44/2834",
+        "text": "Junaid Ansari"
+      },
+      {
+        "@pid": "m/PetriMahonen",
+        "text": "Petri Mähönen"
+      }
+    ],
+    "year": "2012",
+    "doi": "10.1145/2342356.2342408"
+  },
+  {
+    "title": "Predicting location using mobile phone calls.",
+    "authors": [
+      {
+        "@pid": "55/7033",
+        "text": "Daqiang Zhang 0001"
+      },
+      {
+        "@pid": "40/4747",
+        "text": "Athanasios V. Vasilakos"
+      },
+      {
+        "@pid": "06/2700",
+        "text": "Haoyi Xiong"
+      }
+    ],
+    "year": "2012",
+    "doi": "10.1145/2342356.2342417"
+  },
+  {
+    "title": "Private and verifiable interdomain routing decisions.",
+    "authors": [
+      {
+        "@pid": "117/4241",
+        "text": "Mingchen Zhao"
+      },
+      {
+        "@pid": "72/1077",
+        "text": "Wenchao Zhou"
+      },
+      {
+        "@pid": "14/3250",
+        "text": "Alexander J. T. Gurney"
+      },
+      {
+        "@pid": "60/4358",
+        "text": "Andreas Haeberlen"
+      },
+      {
+        "@pid": "57/3752",
+        "text": "Micah Sherr"
+      },
+      {
+        "@pid": "75/3108",
+        "text": "Boon Thau Loo"
+      }
+    ],
+    "year": "2012",
+    "doi": "10.1145/2342356.2342434"
+  },
+  {
+    "title": "Mirror mirror on the ceiling: flexible wireless links for data centers.",
+    "authors": [
+      {
+        "@pid": "24/1975",
+        "text": "Xia Zhou"
+      },
+      {
+        "@pid": "60/8398",
+        "text": "Zengbin Zhang"
+      },
+      {
+        "@pid": "65/8854-1",
+        "text": "Yibo Zhu 0001"
+      },
+      {
+        "@pid": "97/8968",
+        "text": "Yubo Li"
+      },
+      {
+        "@pid": "117/4234",
+        "text": "Saipriya Kumar"
+      },
+      {
+        "@pid": "v/AminVahdat",
+        "text": "Amin Vahdat"
+      },
+      {
+        "@pid": "z/BenYZhao",
+        "text": "Ben Y. Zhao"
+      },
+      {
+        "@pid": "43/4261",
+        "text": "Haitao Zheng 0001"
+      }
+    ],
+    "year": "2012",
+    "doi": "10.1145/2342356.2342440"
+  },
+  {
+    "title": "ACM SIGCOMM 2012 Conference, SIGCOMM &apos;12, Helsinki, Finland - August 13 - 17, 2012",
+    "authors": [
+      {
+        "@pid": "71/1693",
+        "text": "Lars Eggert"
+      },
+      {
+        "@pid": "57/6706",
+        "text": "Jörg Ott"
+      },
+      {
+        "@pid": "p/VenkataNPadmanabhan",
+        "text": "Venkata N. Padmanabhan"
+      },
+      {
+        "@pid": "v/GeorgeVarghese",
+        "text": "George Varghese"
+      }
+    ],
+    "year": "2012",
+    "doi": "10.1145/2342356"
+  }
 ]
-}
-}
-}

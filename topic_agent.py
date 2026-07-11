@@ -132,7 +132,12 @@ def select_candidates(df: pd.DataFrame, constraints: dict[str, int],
         )
         keyword_mask |= title_hit & ~already_correct
 
-    mask = low_conf | rule_violates | keyword_mask
+    # Newly-added papers that have never been through the agent (blank
+    # agent_topics) must be classified so a new data year doesn't silently
+    # fall back to raw NMF labels. EXCLUDE rows are already handled upstream.
+    unclassified = df["agent_topics"].str.strip() == ""
+
+    mask = low_conf | rule_violates | keyword_mask | unclassified
     candidates = df[mask].copy()
 
     # Build human-readable reason tags (may combine multiple)
@@ -142,6 +147,7 @@ def select_candidates(df: pd.DataFrame, constraints: dict[str, int],
         if low_conf[idx]:       parts.append("low_confidence")
         if rule_violates[idx]:  parts.append("rule_violation")
         if keyword_mask[idx]:   parts.append("keyword_trigger")
+        if unclassified[idx]:   parts.append("unclassified")
         reasons.append("+".join(parts))
     candidates["_reason"] = reasons
 
