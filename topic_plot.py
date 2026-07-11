@@ -122,7 +122,7 @@ mpl_colors = (
 
 # ── 4. Static: heatmap ───────────────────────────────────────────────────────
 
-fig, ax = plt.subplots(figsize=(17, 10))
+fig, ax = plt.subplots(figsize=(20, 12))
 sns.heatmap(
     pivot_top_norm.T,
     ax=ax, cmap="YlOrRd",
@@ -131,10 +131,13 @@ sns.heatmap(
     xticklabels=True, yticklabels=True, vmin=0,
 )
 ax.set_title("SIGCOMM Topic Landscape Over Time  (1990–2025)",
-             fontsize=14, pad=12, fontweight="bold")
-ax.set_xlabel("Year", fontsize=10)
-ax.tick_params(axis="x", labelsize=7.5, rotation=45)
-ax.tick_params(axis="y", labelsize=8.5)
+             fontsize=22, pad=16, fontweight="bold")
+ax.set_xlabel("Year", fontsize=16)
+ax.tick_params(axis="x", labelsize=13, rotation=45)
+ax.tick_params(axis="y", labelsize=14)
+cbar = ax.collections[0].colorbar
+cbar.ax.tick_params(labelsize=12)
+cbar.set_label("Fraction of year's papers", fontsize=14)
 plt.tight_layout()
 plt.savefig("sigcomm_topic_heatmap.png", dpi=150, bbox_inches="tight")
 print("\nSaved: sigcomm_topic_heatmap.png")
